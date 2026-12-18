@@ -1,0 +1,2583 @@
+table,variant,neighbours,S,direction,index,stated_order,stated_valid_for_n_greater_than,status,proved_order,holds_from_n,window_proof_from_n,automaton_states,lumped_states,coefficients_compared_with_oeis,independent_check
+A297823,equal,king,1 2 3,column,1,2,,stated,2,3,4,4,2,yes,pass
+A297823,equal,king,1 2 3,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A297823,equal,king,1 2 3,column,3,9,11,stated,9,12,12,50,13,no,pass
+A297823,equal,king,1 2 3,column,4,18,21,stated,18,22,22,152,34,no,pass
+A297823,equal,king,1 2 3,column,5,49,55,stated,49,56,56,459,84,no,pass
+A297823,equal,king,1 2 3,column,6,98,107,stated,98,108,108,1385,195,no,pass
+A297858,equal,king,1 2 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A297858,equal,king,1 2 4,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A297858,equal,king,1 2 4,column,3,8,9,stated,8,10,10,49,12,yes,pass
+A297858,equal,king,1 2 4,column,4,32,37,stated,32,38,38,172,44,no,pass
+A297858,equal,king,1 2 4,column,5,76,81,stated,76,82,82,537,102,no,pass
+A297858,equal,king,1 2 4,column,6,,,new,260,266,266,1916,332,no,pass
+A297889,equal,king,0 1 2 4,column,1,1,,stated,1,2,3,4,1,yes,pass
+A297889,equal,king,0 1 2 4,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A297889,equal,king,0 1 2 4,column,3,10,11,stated,10,12,12,51,14,no,pass
+A297889,equal,king,0 1 2 4,column,4,30,34,stated,30,35,35,181,43,no,pass
+A297889,equal,king,0 1 2 4,column,5,86,91,stated,86,92,92,595,114,no,pass
+A297889,equal,king,0 1 2 4,column,6,,,new,263,271,271,2015,348,no,pass
+A297907,equal,king,0 1 3 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A297907,equal,king,0 1 3 4,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A297907,equal,king,0 1 3 4,column,3,12,13,stated,12,14,14,43,13,no,pass
+A297907,equal,king,0 1 3 4,column,4,48,51,stated,48,52,52,206,56,no,pass
+A297907,equal,king,0 1 3 4,column,5,,,new,130,133,133,700,156,no,pass
+A297907,equal,king,0 1 3 4,column,6,,,new,482,487,487,2843,615,no,pass
+A297915,equal,king,0 2 3 4,column,1,1,,stated,1,2,3,2,1,yes,pass
+A297915,equal,king,0 2 3 4,column,2,4,,stated,4,5,6,12,4,yes,pass
+A297915,equal,king,0 2 3 4,column,3,13,15,stated,13,16,16,62,17,no,pass
+A297915,equal,king,0 2 3 4,column,4,50,53,stated,50,54,54,242,60,no,pass
+A297915,equal,king,0 2 3 4,column,5,,,new,165,169,169,942,219,no,pass
+A297915,equal,king,0 2 3 4,column,6,,,new,617,622,622,3666,829,no,pass
+A297923,equal,king,1 2 3 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A297923,equal,king,1 2 3 4,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A297923,equal,king,1 2 3 4,column,3,9,12,stated,9,13,13,62,13,no,pass
+A297923,equal,king,1 2 3 4,column,4,31,34,stated,31,35,35,242,46,no,pass
+A297923,equal,king,1 2 3 4,column,5,,,new,110,114,114,942,182,no,pass
+A297923,equal,king,1 2 3 4,column,6,,,new,408,412,412,3666,688,no,pass
+A297943,equal,king,0 2 3 5,column,1,1,,stated,1,2,3,2,1,yes,pass
+A297943,equal,king,0 2 3 5,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A297943,equal,king,0 2 3 5,column,3,16,17,stated,16,18,18,60,19,no,pass
+A297943,equal,king,0 2 3 5,column,4,57,59,stated,57,60,60,241,65,no,pass
+A297943,equal,king,0 2 3 5,column,5,,,new,204,213,213,972,233,no,pass
+A297943,equal,king,0 2 3 5,column,6,,,new,857,861,861,3838,927,no,pass
+A297951,equal,king,1 2 3 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A297951,equal,king,1 2 3 5,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A297951,equal,king,1 2 3 5,column,3,20,21,stated,20,22,22,64,20,no,pass
+A297951,equal,king,1 2 3 5,column,4,66,69,stated,66,70,70,255,72,no,pass
+A297951,equal,king,1 2 3 5,column,5,,,new,226,229,229,1004,247,no,pass
+A297951,equal,king,1 2 3 5,column,6,,,new,935,939,939,3992,994,no,pass
+A297959,equal,king,1 2 4 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A297959,equal,king,1 2 4 5,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A297959,equal,king,1 2 4 5,column,3,12,13,stated,12,14,14,57,14,no,pass
+A297959,equal,king,1 2 4 5,column,4,62,65,stated,62,66,66,242,68,no,pass
+A297959,equal,king,1 2 4 5,column,5,,,new,204,208,208,958,241,no,pass
+A297959,equal,king,1 2 4 5,column,6,,,new,787,792,792,3796,957,no,pass
+A297978,equal,king,2 3 4 5,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A297978,equal,king,2 3 4 5,column,2,3,,stated,3,4,5,12,3,yes,pass
+A297978,equal,king,2 3 4 5,column,3,13,15,stated,13,16,16,64,16,no,pass
+A297978,equal,king,2 3 4 5,column,4,46,49,stated,46,50,50,256,57,no,pass
+A297978,equal,king,2 3 4 5,column,5,,,new,178,182,182,1024,222,no,pass
+A297978,equal,king,2 3 4 5,column,6,,,new,667,672,672,4096,877,no,pass
+A297993,equal,king,1 2 3 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A297993,equal,king,1 2 3 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A297993,equal,king,1 2 3 6,column,3,11,13,stated,11,14,14,54,14,no,pass
+A297993,equal,king,1 2 3 6,column,4,24,27,stated,24,28,28,168,40,no,pass
+A297993,equal,king,1 2 3 6,column,5,99,104,stated,99,105,105,715,146,no,pass
+A297993,equal,king,1 2 3 6,column,6,,,new,157,174,174,2132,350,no,pass
+A298055,equal,king,1 2 4 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298055,equal,king,1 2 4 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298055,equal,king,1 2 4 6,column,3,18,19,stated,18,20,20,62,19,no,pass
+A298055,equal,king,1 2 4 6,column,4,72,73,stated,72,74,74,256,72,no,pass
+A298055,equal,king,1 2 4 6,column,5,,,new,143,147,147,878,186,no,pass
+A298055,equal,king,1 2 4 6,column,6,,,new,980,986,986,4024,1020,no,pass
+A298093,equal,king,1 2 4 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298093,equal,king,1 2 4 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298093,equal,king,1 2 4 7,column,3,8,9,stated,8,10,10,49,12,yes,pass
+A298093,equal,king,1 2 4 7,column,4,35,40,stated,35,41,41,178,45,no,pass
+A298093,equal,king,1 2 4 7,column,5,82,86,stated,82,87,87,552,105,no,pass
+A298093,equal,king,1 2 4 7,column,6,,,new,282,288,288,1977,348,no,pass
+A298154,equal,king,0 1 3 4 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298154,equal,king,0 1 3 4 5 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298154,equal,king,0 1 3 4 5 8,column,3,18,19,stated,18,20,20,64,19,no,pass
+A298154,equal,king,0 1 3 4 5 8,column,4,66,68,stated,66,69,69,256,71,no,pass
+A298154,equal,king,0 1 3 4 5 8,column,5,,,new,228,232,232,1024,254,no,pass
+A298154,equal,king,0 1 3 4 5 8,column,6,,,new,935,939,939,4096,1033,no,pass
+A298195,equal,king,0 1 2 3 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A298195,equal,king,0 1 2 3 5,column,2,5,,stated,5,6,7,16,5,yes,pass
+A298195,equal,king,0 1 2 3 5,column,3,17,19,stated,17,20,20,64,18,no,pass
+A298195,equal,king,0 1 2 3 5,column,4,64,66,stated,64,67,67,255,67,no,pass
+A298195,equal,king,0 1 2 3 5,column,5,,,new,217,221,221,1012,245,no,pass
+A298195,equal,king,0 1 2 3 5,column,6,,,new,885,890,890,4020,962,no,pass
+A298221,equal,king,0 1 2 4 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A298221,equal,king,0 1 2 4 5,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298221,equal,king,0 1 2 4 5,column,3,14,15,stated,14,16,16,59,16,no,pass
+A298221,equal,king,0 1 2 4 5,column,4,62,65,stated,62,66,66,242,67,no,pass
+A298221,equal,king,0 1 2 4 5,column,5,,,new,203,207,207,958,242,no,pass
+A298221,equal,king,0 1 2 4 5,column,6,,,new,791,796,796,3796,957,no,pass
+A298230,equal,king,0 1 3 4 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298230,equal,king,0 1 3 4 5,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298230,equal,king,0 1 3 4 5,column,3,18,19,stated,18,20,20,64,19,no,pass
+A298230,equal,king,0 1 3 4 5,column,4,66,68,stated,66,69,69,256,71,no,pass
+A298230,equal,king,0 1 3 4 5,column,5,,,new,225,229,229,1024,252,no,pass
+A298230,equal,king,0 1 3 4 5,column,6,,,new,928,931,931,4096,1030,no,pass
+A298240,equal,king,0 2 3 4 5,column,1,1,,stated,1,2,3,2,1,yes,pass
+A298240,equal,king,0 2 3 4 5,column,2,3,,stated,3,4,5,12,3,yes,pass
+A298240,equal,king,0 2 3 4 5,column,3,13,15,stated,13,16,16,64,17,no,pass
+A298240,equal,king,0 2 3 4 5,column,4,47,49,stated,47,50,50,256,61,no,pass
+A298240,equal,king,0 2 3 4 5,column,5,,,new,183,187,187,1024,236,no,pass
+A298240,equal,king,0 2 3 4 5,column,6,,,new,690,695,695,4096,926,no,pass
+A298280,equal,king,1 2 3 4 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298280,equal,king,1 2 3 4 5,column,2,3,4,stated,3,5,5,16,3,yes,pass
+A298280,equal,king,1 2 3 4 5,column,3,10,11,stated,10,12,12,64,12,no,pass
+A298280,equal,king,1 2 3 4 5,column,4,30,32,stated,30,33,33,256,39,no,pass
+A298280,equal,king,1 2 3 4 5,column,5,92,96,stated,92,97,97,1024,142,no,pass
+A298280,equal,king,1 2 3 4 5,column,6,,,new,325,330,330,4096,517,no,pass
+A298287,equal,king,0 1 2 3 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A298287,equal,king,0 1 2 3 6,column,2,5,,stated,5,6,7,16,5,yes,pass
+A298287,equal,king,0 1 2 3 6,column,3,11,12,stated,11,13,13,54,12,no,pass
+A298287,equal,king,0 1 2 3 6,column,4,24,27,stated,24,28,28,198,39,no,pass
+A298287,equal,king,0 1 2 3 6,column,5,,,new,105,111,111,763,148,no,pass
+A298287,equal,king,0 1 2 3 6,column,6,,,new,185,196,196,2413,380,no,pass
+A298294,equal,king,0 1 2 4 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A298294,equal,king,0 1 2 4 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298294,equal,king,0 1 2 4 6,column,3,17,19,stated,17,20,20,64,18,no,pass
+A298294,equal,king,0 1 2 4 6,column,4,67,70,stated,67,71,71,256,70,no,pass
+A298294,equal,king,0 1 2 4 6,column,5,,,new,147,152,152,904,185,no,pass
+A298294,equal,king,0 1 2 4 6,column,6,,,new,914,919,919,4096,1004,no,pass
+A298320,equal,king,0 1 3 4 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298320,equal,king,0 1 3 4 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298320,equal,king,0 1 3 4 6,column,3,17,18,stated,17,19,19,56,17,no,pass
+A298320,equal,king,0 1 3 4 6,column,4,71,72,stated,71,73,73,256,72,no,pass
+A298320,equal,king,0 1 3 4 6,column,5,,,new,230,233,233,1024,251,no,pass
+A298320,equal,king,0 1 3 4 6,column,6,,,new,954,957,957,4096,1036,no,pass
+A298328,equal,king,0 2 3 4 6,column,1,1,,stated,1,2,3,2,1,yes,pass
+A298328,equal,king,0 2 3 4 6,column,2,4,,stated,4,5,6,12,4,yes,pass
+A298328,equal,king,0 2 3 4 6,column,3,19,20,stated,19,21,21,64,19,no,pass
+A298328,equal,king,0 2 3 4 6,column,4,67,68,stated,67,69,69,256,72,no,pass
+A298328,equal,king,0 2 3 4 6,column,5,,,new,250,252,252,1024,260,no,pass
+A298328,equal,king,0 2 3 4 6,column,6,,,new,1043,1046,1046,4096,1054,no,pass
+A298337,equal,king,1 2 3 4 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298337,equal,king,1 2 3 4 6,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A298337,equal,king,1 2 3 4 6,column,3,13,15,stated,13,16,16,64,16,no,pass
+A298337,equal,king,1 2 3 4 6,column,4,48,50,stated,48,51,51,256,60,no,pass
+A298337,equal,king,1 2 3 4 6,column,5,,,new,195,198,198,1024,243,no,pass
+A298337,equal,king,1 2 3 4 6,column,6,,,new,781,786,786,4096,975,no,pass
+A298382,equal,king,0 2 3 5 6,column,1,1,,stated,1,2,3,2,1,yes,pass
+A298382,equal,king,0 2 3 5 6,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A298382,equal,king,0 2 3 5 6,column,3,17,18,stated,17,19,19,60,19,no,pass
+A298382,equal,king,0 2 3 5 6,column,4,71,72,stated,71,73,73,256,72,no,pass
+A298382,equal,king,0 2 3 5 6,column,5,,,new,241,243,243,1024,260,no,pass
+A298382,equal,king,0 2 3 5 6,column,6,,,new,1041,1044,1044,4096,1055,no,pass
+A298389,equal,king,1 2 3 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298389,equal,king,1 2 3 5 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298389,equal,king,1 2 3 5 6,column,3,20,21,stated,20,22,22,64,20,no,pass
+A298389,equal,king,1 2 3 5 6,column,4,69,71,stated,69,72,72,256,72,no,pass
+A298389,equal,king,1 2 3 5 6,column,5,,,new,245,247,247,1024,258,no,pass
+A298389,equal,king,1 2 3 5 6,column,6,,,new,1050,1054,1054,4096,1055,no,pass
+A298396,equal,king,1 2 4 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298396,equal,king,1 2 4 5 6,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A298396,equal,king,1 2 4 5 6,column,3,15,17,stated,15,18,18,62,18,no,pass
+A298396,equal,king,1 2 4 5 6,column,4,68,71,stated,68,72,72,256,72,no,pass
+A298396,equal,king,1 2 4 5 6,column,5,,,new,235,239,239,1024,258,no,pass
+A298396,equal,king,1 2 4 5 6,column,6,,,new,961,965,965,4096,1050,no,pass
+A298454,equal,king,1 3 4 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298454,equal,king,1 3 4 5 6,column,2,5,,stated,5,6,7,16,5,yes,pass
+A298454,equal,king,1 3 4 5 6,column,3,17,18,stated,17,19,19,64,19,no,pass
+A298454,equal,king,1 3 4 5 6,column,4,53,56,stated,53,57,57,256,62,no,pass
+A298454,equal,king,1 3 4 5 6,column,5,,,new,200,204,204,1024,243,no,pass
+A298454,equal,king,1 3 4 5 6,column,6,,,new,776,779,779,4096,972,no,pass
+A298461,equal,king,2 3 4 5 6,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A298461,equal,king,2 3 4 5 6,column,2,3,,stated,3,4,5,12,3,yes,pass
+A298461,equal,king,2 3 4 5 6,column,3,13,15,stated,13,16,16,64,16,no,pass
+A298461,equal,king,2 3 4 5 6,column,4,37,38,stated,37,39,39,256,49,no,pass
+A298461,equal,king,2 3 4 5 6,column,5,,,new,118,122,122,1024,161,no,pass
+A298461,equal,king,2 3 4 5 6,column,6,,,new,389,393,393,4096,589,no,pass
+A298494,equal,king,0 1 2 4 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A298494,equal,king,0 1 2 4 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298494,equal,king,0 1 2 4 7,column,3,11,12,stated,11,13,13,53,15,no,pass
+A298494,equal,king,0 1 2 4 7,column,4,41,43,stated,41,44,44,194,49,no,pass
+A298494,equal,king,0 1 2 4 7,column,5,,,new,113,118,118,649,135,no,pass
+A298494,equal,king,0 1 2 4 7,column,6,,,new,299,307,307,2184,396,no,pass
+A298501,equal,king,0 1 3 4 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298501,equal,king,0 1 3 4 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298501,equal,king,0 1 3 4 7,column,3,15,16,stated,15,17,17,50,16,no,pass
+A298501,equal,king,0 1 3 4 7,column,4,51,54,stated,51,55,55,208,59,no,pass
+A298501,equal,king,0 1 3 4 7,column,5,,,new,146,149,149,754,174,no,pass
+A298501,equal,king,0 1 3 4 7,column,6,,,new,546,551,551,3011,669,no,pass
+A298508,equal,king,0 2 3 4 7,column,1,1,,stated,1,2,3,2,1,yes,pass
+A298508,equal,king,0 2 3 4 7,column,2,4,,stated,4,5,6,12,4,yes,pass
+A298508,equal,king,0 2 3 4 7,column,3,16,18,stated,16,19,19,64,19,no,pass
+A298508,equal,king,0 2 3 4 7,column,4,58,61,stated,58,62,62,256,67,no,pass
+A298508,equal,king,0 2 3 4 7,column,5,,,new,194,198,198,1006,242,no,pass
+A298508,equal,king,0 2 3 4 7,column,6,,,new,683,687,687,3882,892,no,pass
+A298547,equal,king,1 2 3 4 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298547,equal,king,1 2 3 4 7,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A298547,equal,king,1 2 3 4 7,column,3,12,13,stated,12,14,14,64,15,no,pass
+A298547,equal,king,1 2 3 4 7,column,4,36,39,stated,36,40,40,248,50,no,pass
+A298547,equal,king,1 2 3 4 7,column,5,,,new,131,135,135,990,198,no,pass
+A298547,equal,king,1 2 3 4 7,column,6,,,new,464,468,468,3880,746,no,pass
+A298554,equal,king,0 2 3 5 7,column,1,1,,stated,1,2,3,2,1,yes,pass
+A298554,equal,king,0 2 3 5 7,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A298554,equal,king,0 2 3 5 7,column,3,19,20,stated,19,21,21,64,20,no,pass
+A298554,equal,king,0 2 3 5 7,column,4,72,73,stated,72,74,74,255,72,no,pass
+A298554,equal,king,0 2 3 5 7,column,5,,,new,217,221,221,1004,243,no,pass
+A298554,equal,king,0 2 3 5 7,column,6,,,new,1039,1043,1043,4095,1056,no,pass
+A298560,equal,king,1 2 3 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298560,equal,king,1 2 3 5 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298560,equal,king,1 2 3 5 7,column,3,20,21,stated,20,22,22,64,20,no,pass
+A298560,equal,king,1 2 3 5 7,column,4,67,70,stated,67,71,71,255,72,no,pass
+A298560,equal,king,1 2 3 5 7,column,5,,,new,226,230,230,1018,253,no,pass
+A298560,equal,king,1 2 3 5 7,column,6,,,new,1017,1021,1021,4095,1052,no,pass
+A298575,equal,king,0 2 4 5 7,column,1,1,,stated,1,2,3,2,1,yes,pass
+A298575,equal,king,0 2 4 5 7,column,2,4,,stated,4,5,6,12,4,yes,pass
+A298575,equal,king,0 2 4 5 7,column,3,9,,stated,9,10,11,28,9,yes,pass
+A298575,equal,king,0 2 4 5 7,column,4,32,33,stated,32,34,34,132,37,no,pass
+A298575,equal,king,0 2 4 5 7,column,5,,,new,121,123,123,560,142,no,pass
+A298575,equal,king,0 2 4 5 7,column,6,,,new,481,484,484,2174,530,no,pass
+A298582,equal,king,1 2 4 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298582,equal,king,1 2 4 5 7,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A298582,equal,king,1 2 4 5 7,column,3,14,15,stated,14,16,16,59,15,no,pass
+A298582,equal,king,1 2 4 5 7,column,4,68,69,stated,68,70,70,256,72,no,pass
+A298582,equal,king,1 2 4 5 7,column,5,,,new,225,228,228,1024,260,no,pass
+A298582,equal,king,1 2 4 5 7,column,6,,,new,911,915,915,4096,1051,no,pass
+A298622,equal,king,1 3 4 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298622,equal,king,1 3 4 5 7,column,2,5,,stated,5,6,7,16,5,yes,pass
+A298622,equal,king,1 3 4 5 7,column,3,19,20,stated,19,21,21,64,20,no,pass
+A298622,equal,king,1 3 4 5 7,column,4,64,65,stated,64,66,66,256,69,no,pass
+A298622,equal,king,1 3 4 5 7,column,5,,,new,242,246,246,1024,255,no,pass
+A298622,equal,king,1 3 4 5 7,column,6,,,new,1002,1005,1005,4096,1049,no,pass
+A298629,equal,king,2 3 4 5 7,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A298629,equal,king,2 3 4 5 7,column,2,3,,stated,3,4,5,12,3,yes,pass
+A298629,equal,king,2 3 4 5 7,column,3,11,12,stated,11,13,13,64,16,no,pass
+A298629,equal,king,2 3 4 5 7,column,4,48,,stated,48,49,50,256,57,no,pass
+A298629,equal,king,2 3 4 5 7,column,5,,,new,186,190,190,1024,230,no,pass
+A298629,equal,king,2 3 4 5 7,column,6,,,new,732,736,736,4096,929,no,pass
+A298653,equal,king,1 2 3 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298653,equal,king,1 2 3 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298653,equal,king,1 2 3 6 7,column,3,11,13,stated,11,14,14,54,14,no,pass
+A298653,equal,king,1 2 3 6 7,column,4,24,27,stated,24,28,28,168,40,no,pass
+A298653,equal,king,1 2 3 6 7,column,5,,,new,101,108,108,743,153,no,pass
+A298653,equal,king,1 2 3 6 7,column,6,,,new,266,274,274,2530,441,no,pass
+A298660,equal,king,1 2 4 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298660,equal,king,1 2 4 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298660,equal,king,1 2 4 6 7,column,3,18,19,stated,18,20,20,62,19,no,pass
+A298660,equal,king,1 2 4 6 7,column,4,72,73,stated,72,74,74,256,72,no,pass
+A298660,equal,king,1 2 4 6 7,column,5,,,new,180,189,189,954,224,no,pass
+A298660,equal,king,1 2 4 6 7,column,6,,,new,1005,1009,1009,4048,1031,no,pass
+A298727,equal,king,0 2 3 5 8,column,1,1,,stated,1,2,3,2,1,yes,pass
+A298727,equal,king,0 2 3 5 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A298727,equal,king,0 2 3 5 8,column,3,17,18,stated,17,19,19,60,19,no,pass
+A298727,equal,king,0 2 3 5 8,column,4,58,60,stated,58,61,61,241,65,no,pass
+A298727,equal,king,0 2 3 5 8,column,5,,,new,214,219,219,978,235,no,pass
+A298727,equal,king,0 2 3 5 8,column,6,,,new,876,880,880,3854,933,no,pass
+A298770,equal,king,1 2 3 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298770,equal,king,1 2 3 5 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298770,equal,king,1 2 3 5 8,column,3,19,20,stated,19,21,21,64,20,no,pass
+A298770,equal,king,1 2 3 5 8,column,4,66,69,stated,66,70,70,255,72,no,pass
+A298770,equal,king,1 2 3 5 8,column,5,,,new,230,233,233,1010,249,no,pass
+A298770,equal,king,1 2 3 5 8,column,6,,,new,942,946,946,4008,1000,no,pass
+A298775,equal,king,1 2 4 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298775,equal,king,1 2 4 5 8,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A298775,equal,king,1 2 4 5 8,column,3,12,13,stated,12,14,14,57,14,no,pass
+A298775,equal,king,1 2 4 5 8,column,4,62,65,stated,62,66,66,242,68,no,pass
+A298775,equal,king,1 2 4 5 8,column,5,,,new,204,208,208,958,241,no,pass
+A298775,equal,king,1 2 4 5 8,column,6,,,new,790,795,795,3800,959,no,pass
+A298834,equal,king,1 3 4 5 8,column,2,5,,stated,5,6,7,16,5,no,pass
+A298834,equal,king,1 3 4 5 8,column,3,19,20,stated,19,21,21,64,20,no,pass
+A298834,equal,king,1 3 4 5 8,column,4,63,65,stated,63,66,66,256,69,no,pass
+A298841,equal,king,2 3 4 5 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A298841,equal,king,2 3 4 5 8,column,2,3,,stated,3,4,5,12,3,yes,pass
+A298841,equal,king,2 3 4 5 8,column,3,12,14,stated,12,15,15,64,16,no,pass
+A298841,equal,king,2 3 4 5 8,column,4,45,48,stated,45,49,49,256,57,no,pass
+A298841,equal,king,2 3 4 5 8,column,5,,,new,180,184,184,1024,224,no,pass
+A298841,equal,king,2 3 4 5 8,column,6,,,new,681,685,685,4096,887,no,pass
+A298846,equal,king,1 2 3 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298846,equal,king,1 2 3 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A298846,equal,king,1 2 3 6 8,column,3,11,13,stated,11,14,14,54,14,no,pass
+A298846,equal,king,1 2 3 6 8,column,4,24,27,stated,24,28,28,168,40,no,pass
+A298846,equal,king,1 2 3 6 8,column,5,,,new,100,106,106,725,148,no,pass
+A298846,equal,king,1 2 3 6 8,column,6,,,new,174,184,184,2207,360,no,pass
+A298888,equal,king,1 2 4 6 8,column,2,5,6,stated,5,7,7,16,5,no,pass
+A298888,equal,king,1 2 4 6 8,column,3,18,19,stated,18,20,20,62,19,no,pass
+A298888,equal,king,1 2 4 6 8,column,4,72,73,stated,72,74,74,256,72,no,pass
+A298924,equal,king,1 3 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A298924,equal,king,1 3 5 7 8,column,2,3,,stated,3,4,5,16,4,yes,pass
+A298924,equal,king,1 3 5 7 8,column,3,8,,stated,8,9,10,40,8,yes,pass
+A298924,equal,king,1 3 5 7 8,column,4,8,,stated,8,9,10,50,12,yes,pass
+A298924,equal,king,1 3 5 7 8,column,5,8,11,stated,8,12,12,188,17,yes,pass
+A298924,equal,king,1 3 5 7 8,column,6,,,new,130,131,132,842,174,no,pass
+A298970,equal,king,0 1 2 3 4 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A298970,equal,king,0 1 2 3 4 5,column,2,1,,stated,1,2,3,16,1,yes,pass
+A298970,equal,king,0 1 2 3 4 5,column,3,8,,stated,8,9,10,64,8,no,pass
+A298970,equal,king,0 1 2 3 4 5,column,4,23,,stated,23,24,25,256,24,no,pass
+A298970,equal,king,0 1 2 3 4 5,column,5,75,,stated,75,76,77,1024,96,no,pass
+A298970,equal,king,0 1 2 3 4 5,column,6,,,new,267,268,269,4096,357,no,pass
+A299001,equal,king,0 1 2 3 4 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299001,equal,king,0 1 2 3 4 6,column,2,3,,stated,3,4,5,16,3,yes,pass
+A299001,equal,king,0 1 2 3 4 6,column,3,10,11,stated,10,12,12,64,13,no,pass
+A299001,equal,king,0 1 2 3 4 6,column,4,37,38,stated,37,39,39,256,50,no,pass
+A299001,equal,king,0 1 2 3 4 6,column,5,,,new,160,163,163,1024,207,no,pass
+A299001,equal,king,0 1 2 3 4 6,column,6,,,new,628,630,630,4096,833,no,pass
+A299008,equal,king,0 1 2 3 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299008,equal,king,0 1 2 3 5 6,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299008,equal,king,0 1 2 3 5 6,column,3,18,19,stated,18,20,20,64,18,no,pass
+A299008,equal,king,0 1 2 3 5 6,column,4,65,66,stated,65,67,67,256,67,no,pass
+A299008,equal,king,0 1 2 3 5 6,column,5,,,new,241,243,243,1024,253,no,pass
+A299008,equal,king,0 1 2 3 5 6,column,6,,,new,979,983,983,4096,1014,no,pass
+A299015,equal,king,0 1 2 4 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299015,equal,king,0 1 2 4 5 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299015,equal,king,0 1 2 4 5 6,column,3,16,17,stated,16,18,18,64,17,no,pass
+A299015,equal,king,0 1 2 4 5 6,column,4,66,70,stated,66,71,71,256,72,no,pass
+A299015,equal,king,0 1 2 4 5 6,column,5,,,new,230,234,234,1024,260,no,pass
+A299015,equal,king,0 1 2 4 5 6,column,6,,,new,962,966,966,4096,1050,no,pass
+A299052,equal,king,0 1 3 4 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299052,equal,king,0 1 3 4 5 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299052,equal,king,0 1 3 4 5 6,column,3,17,18,stated,17,19,19,64,19,no,pass
+A299052,equal,king,0 1 3 4 5 6,column,4,55,58,stated,55,59,59,256,65,no,pass
+A299052,equal,king,0 1 3 4 5 6,column,5,,,new,205,209,209,1024,244,no,pass
+A299052,equal,king,0 1 3 4 5 6,column,6,,,new,783,786,786,4096,980,no,pass
+A299060,equal,king,0 2 3 4 5 6,column,1,1,,stated,1,2,3,2,1,yes,pass
+A299060,equal,king,0 2 3 4 5 6,column,2,3,,stated,3,4,5,12,3,yes,pass
+A299060,equal,king,0 2 3 4 5 6,column,3,14,16,stated,14,17,17,64,17,no,pass
+A299060,equal,king,0 2 3 4 5 6,column,4,38,39,stated,38,40,40,256,52,no,pass
+A299060,equal,king,0 2 3 4 5 6,column,5,,,new,128,132,132,1024,183,no,pass
+A299060,equal,king,0 2 3 4 5 6,column,6,,,new,421,425,425,4096,661,no,pass
+A299067,equal,king,1 2 3 4 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299067,equal,king,1 2 3 4 5 6,column,2,3,4,stated,3,5,5,16,3,yes,pass
+A299067,equal,king,1 2 3 4 5 6,column,3,9,10,stated,9,11,11,64,9,no,pass
+A299067,equal,king,1 2 3 4 5 6,column,4,22,23,stated,22,24,24,256,26,no,pass
+A299067,equal,king,1 2 3 4 5 6,column,5,62,64,stated,62,65,65,1024,85,no,pass
+A299067,equal,king,1 2 3 4 5 6,column,6,,,new,180,186,186,4096,270,no,pass
+A299081,equal,king,0 1 2 3 4 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299081,equal,king,0 1 2 3 4 7,column,2,3,,stated,3,4,5,16,3,yes,pass
+A299081,equal,king,0 1 2 3 4 7,column,3,10,11,stated,10,12,12,64,12,no,pass
+A299081,equal,king,0 1 2 3 4 7,column,4,30,31,stated,30,32,32,256,39,no,pass
+A299081,equal,king,0 1 2 3 4 7,column,5,,,new,115,118,118,1006,167,no,pass
+A299081,equal,king,0 1 2 3 4 7,column,6,,,new,428,431,431,3918,632,no,pass
+A299089,equal,king,0 1 2 3 5 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299089,equal,king,0 1 2 3 5 7,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299089,equal,king,0 1 2 3 5 7,column,3,17,19,stated,17,20,20,64,18,no,pass
+A299089,equal,king,0 1 2 3 5 7,column,4,64,66,stated,64,67,67,255,67,no,pass
+A299089,equal,king,0 1 2 3 5 7,column,5,,,new,212,216,216,1018,244,no,pass
+A299089,equal,king,0 1 2 3 5 7,column,6,,,new,949,953,953,4095,1006,no,pass
+A299097,equal,king,0 1 2 4 5 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299097,equal,king,0 1 2 4 5 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299097,equal,king,0 1 2 4 5 7,column,3,16,17,stated,16,18,18,61,17,no,pass
+A299097,equal,king,0 1 2 4 5 7,column,4,68,69,stated,68,70,70,256,71,no,pass
+A299097,equal,king,0 1 2 4 5 7,column,5,,,new,227,230,230,1024,260,no,pass
+A299097,equal,king,0 1 2 4 5 7,column,6,,,new,923,927,927,4096,1050,no,pass
+A299128,equal,king,0 1 3 4 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299128,equal,king,0 1 3 4 5 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299128,equal,king,0 1 3 4 5 7,column,3,18,19,stated,18,20,20,64,19,no,pass
+A299128,equal,king,0 1 3 4 5 7,column,4,66,68,stated,66,69,69,256,71,no,pass
+A299128,equal,king,0 1 3 4 5 7,column,5,,,new,243,247,247,1024,258,no,pass
+A299128,equal,king,0 1 3 4 5 7,column,6,,,new,1004,1007,1007,4096,1052,no,pass
+A299135,equal,king,0 2 3 4 5 7,column,1,1,,stated,1,2,3,2,1,yes,pass
+A299135,equal,king,0 2 3 4 5 7,column,2,3,,stated,3,4,5,12,3,yes,pass
+A299135,equal,king,0 2 3 4 5 7,column,3,12,14,stated,12,15,15,64,17,no,pass
+A299135,equal,king,0 2 3 4 5 7,column,4,49,51,stated,49,52,52,256,61,no,pass
+A299135,equal,king,0 2 3 4 5 7,column,5,,,new,199,203,203,1024,244,no,pass
+A299135,equal,king,0 2 3 4 5 7,column,6,,,new,783,787,787,4096,980,no,pass
+A299142,equal,king,1 2 3 4 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299142,equal,king,1 2 3 4 5 7,column,2,3,4,stated,3,5,5,16,3,yes,pass
+A299142,equal,king,1 2 3 4 5 7,column,3,10,11,stated,10,12,12,64,12,no,pass
+A299142,equal,king,1 2 3 4 5 7,column,4,33,34,stated,33,35,35,256,40,no,pass
+A299142,equal,king,1 2 3 4 5 7,column,5,,,new,122,127,127,1024,154,no,pass
+A299142,equal,king,1 2 3 4 5 7,column,6,,,new,432,436,436,4096,590,no,pass
+A299180,equal,king,0 1 2 3 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299180,equal,king,0 1 2 3 6 7,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299180,equal,king,0 1 2 3 6 7,column,3,11,12,stated,11,13,13,54,12,no,pass
+A299180,equal,king,0 1 2 3 6 7,column,4,22,28,stated,22,29,29,198,39,no,pass
+A299180,equal,king,0 1 2 3 6 7,column,5,,,new,108,114,114,791,156,no,pass
+A299180,equal,king,0 1 2 3 6 7,column,6,,,new,288,296,296,2808,465,no,pass
+A299187,equal,king,0 1 2 4 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299187,equal,king,0 1 2 4 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299187,equal,king,0 1 2 4 6 7,column,3,17,19,stated,17,20,20,64,18,no,pass
+A299187,equal,king,0 1 2 4 6 7,column,4,67,70,stated,67,71,71,256,70,no,pass
+A299187,equal,king,0 1 2 4 6 7,column,5,,,new,192,197,197,960,227,no,pass
+A299187,equal,king,0 1 2 4 6 7,column,6,,,new,970,974,974,4096,1028,no,pass
+A299194,equal,king,0 1 3 4 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299194,equal,king,0 1 3 4 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299194,equal,king,0 1 3 4 6 7,column,3,17,18,stated,17,19,19,56,17,no,pass
+A299194,equal,king,0 1 3 4 6 7,column,4,69,70,stated,69,71,71,256,72,no,pass
+A299194,equal,king,0 1 3 4 6 7,column,5,,,new,218,222,222,1024,252,no,pass
+A299194,equal,king,0 1 3 4 6 7,column,6,,,new,968,971,971,4096,1046,no,pass
+A299221,equal,king,0 2 3 4 6 7,column,1,1,,stated,1,2,3,2,1,yes,pass
+A299221,equal,king,0 2 3 4 6 7,column,2,4,,stated,4,5,6,12,4,yes,pass
+A299221,equal,king,0 2 3 4 6 7,column,3,19,20,stated,19,21,21,64,19,no,pass
+A299221,equal,king,0 2 3 4 6 7,column,4,66,68,stated,66,69,69,256,72,no,pass
+A299221,equal,king,0 2 3 4 6 7,column,5,,,new,250,252,252,1024,260,no,pass
+A299221,equal,king,0 2 3 4 6 7,column,6,,,new,1050,1053,1053,4096,1055,no,pass
+A299228,equal,king,1 2 3 4 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299228,equal,king,1 2 3 4 6 7,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A299228,equal,king,1 2 3 4 6 7,column,3,14,16,stated,14,17,17,64,16,no,pass
+A299228,equal,king,1 2 3 4 6 7,column,4,49,51,stated,49,52,52,256,60,no,pass
+A299228,equal,king,1 2 3 4 6 7,column,5,,,new,197,200,200,1024,243,no,pass
+A299228,equal,king,1 2 3 4 6 7,column,6,,,new,787,792,792,4096,975,no,pass
+A299249,equal,king,0 2 3 5 6 7,column,1,1,,stated,1,2,3,2,1,yes,pass
+A299249,equal,king,0 2 3 5 6 7,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A299249,equal,king,0 2 3 5 6 7,column,3,19,20,stated,19,21,21,64,20,no,pass
+A299249,equal,king,0 2 3 5 6 7,column,4,72,73,stated,72,74,74,256,72,no,pass
+A299249,equal,king,0 2 3 5 6 7,column,5,,,new,246,248,248,1024,260,no,pass
+A299249,equal,king,0 2 3 5 6 7,column,6,,,new,1052,1054,1054,4096,1056,no,pass
+A299307,equal,king,1 2 3 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299307,equal,king,1 2 3 5 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299307,equal,king,1 2 3 5 6 7,column,3,20,21,stated,20,22,22,64,20,no,pass
+A299307,equal,king,1 2 3 5 6 7,column,4,68,70,stated,68,71,71,256,72,no,pass
+A299307,equal,king,1 2 3 5 6 7,column,5,,,new,248,251,251,1024,260,no,pass
+A299307,equal,king,1 2 3 5 6 7,column,6,,,new,1051,1055,1055,4096,1055,no,pass
+A299314,equal,king,1 2 4 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299314,equal,king,1 2 4 5 6 7,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A299314,equal,king,1 2 4 5 6 7,column,3,16,17,stated,16,18,18,62,19,no,pass
+A299314,equal,king,1 2 4 5 6 7,column,4,62,66,stated,62,67,67,256,69,no,pass
+A299314,equal,king,1 2 4 5 6 7,column,5,,,new,221,225,225,1024,251,no,pass
+A299314,equal,king,1 2 4 5 6 7,column,6,,,new,897,901,901,4096,1012,no,pass
+A299334,equal,king,2 3 4 5 6 7,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A299334,equal,king,2 3 4 5 6 7,column,2,3,,stated,3,4,5,12,3,yes,pass
+A299334,equal,king,2 3 4 5 6 7,column,3,12,14,stated,12,15,15,64,15,no,pass
+A299334,equal,king,2 3 4 5 6 7,column,4,27,28,stated,27,29,29,256,39,no,pass
+A299334,equal,king,2 3 4 5 6 7,column,5,76,79,stated,76,80,80,1024,119,no,pass
+A299334,equal,king,2 3 4 5 6 7,column,6,,,new,215,219,219,4096,395,no,pass
+A299345,equal,king,0 1 2 3 5 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299345,equal,king,0 1 2 3 5 8,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299345,equal,king,0 1 2 3 5 8,column,3,16,18,stated,16,19,19,64,18,no,pass
+A299345,equal,king,0 1 2 3 5 8,column,4,64,65,stated,64,66,66,255,67,no,pass
+A299345,equal,king,0 1 2 3 5 8,column,5,,,new,222,225,225,1014,246,no,pass
+A299345,equal,king,0 1 2 3 5 8,column,6,,,new,896,900,900,4028,966,no,pass
+A299350,equal,king,0 1 2 4 5 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299350,equal,king,0 1 2 4 5 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299350,equal,king,0 1 2 4 5 8,column,3,14,15,stated,14,16,16,59,16,no,pass
+A299350,equal,king,0 1 2 4 5 8,column,4,62,65,stated,62,66,66,242,67,no,pass
+A299350,equal,king,0 1 2 4 5 8,column,5,,,new,203,207,207,958,242,no,pass
+A299350,equal,king,0 1 2 4 5 8,column,6,,,new,794,799,799,3800,959,no,pass
+A299359,equal,king,0 1 2 3 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299359,equal,king,0 1 2 3 6 8,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299359,equal,king,0 1 2 3 6 8,column,3,11,12,stated,11,13,13,54,12,no,pass
+A299359,equal,king,0 1 2 3 6 8,column,4,24,27,stated,24,28,28,198,39,no,pass
+A299359,equal,king,0 1 2 3 6 8,column,5,,,new,105,111,111,771,150,no,pass
+A299359,equal,king,0 1 2 3 6 8,column,6,,,new,199,207,207,2486,396,no,pass
+A299366,equal,king,0 2 3 4 5 8,column,1,1,,stated,1,2,3,2,1,yes,pass
+A299366,equal,king,0 2 3 4 5 8,column,2,3,,stated,3,4,5,12,3,yes,pass
+A299366,equal,king,0 2 3 4 5 8,column,3,12,14,stated,12,15,15,64,17,no,pass
+A299366,equal,king,0 2 3 4 5 8,column,4,46,48,stated,46,49,49,256,61,no,pass
+A299366,equal,king,0 2 3 4 5 8,column,5,,,new,185,189,189,1024,238,no,pass
+A299366,equal,king,0 2 3 4 5 8,column,6,,,new,703,708,708,4096,934,no,pass
+A299373,equal,king,1 2 3 4 5 8,column,2,3,4,stated,3,5,5,16,3,no,pass
+A299373,equal,king,1 2 3 4 5 8,column,3,10,11,stated,10,12,12,64,12,no,pass
+A299373,equal,king,1 2 3 4 5 8,column,4,31,32,stated,31,33,33,256,39,no,pass
+A299388,equal,king,0 1 2 4 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299388,equal,king,0 1 2 4 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299388,equal,king,0 1 2 4 6 8,column,3,17,19,stated,17,20,20,64,18,no,pass
+A299388,equal,king,0 1 2 4 6 8,column,4,67,70,stated,67,71,71,256,70,no,pass
+A299388,equal,king,0 1 2 4 6 8,column,5,,,new,146,151,151,904,185,no,pass
+A299388,equal,king,0 1 2 4 6 8,column,6,,,new,913,918,918,4096,1005,no,pass
+A299393,equal,king,0 1 3 4 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299393,equal,king,0 1 3 4 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299393,equal,king,0 1 3 4 6 8,column,3,17,18,stated,17,19,19,56,17,no,pass
+A299393,equal,king,0 1 3 4 6 8,column,4,71,72,stated,71,73,73,256,72,no,pass
+A299393,equal,king,0 1 3 4 6 8,column,5,,,new,227,230,230,1024,251,no,pass
+A299393,equal,king,0 1 3 4 6 8,column,6,,,new,960,963,963,4096,1045,no,pass
+A299398,equal,king,1 2 3 4 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299398,equal,king,1 2 3 4 6 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A299398,equal,king,1 2 3 4 6 8,column,3,13,15,stated,13,16,16,64,16,no,pass
+A299398,equal,king,1 2 3 4 6 8,column,4,48,50,stated,48,51,51,256,60,no,pass
+A299398,equal,king,1 2 3 4 6 8,column,5,,,new,195,198,198,1024,243,no,pass
+A299398,equal,king,1 2 3 4 6 8,column,6,,,new,776,781,781,4096,975,no,pass
+A299451,equal,king,0 1 3 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299451,equal,king,0 1 3 5 6 8,column,2,3,4,stated,3,5,5,16,4,yes,pass
+A299451,equal,king,0 1 3 5 6 8,column,3,18,19,stated,18,20,20,64,20,no,pass
+A299451,equal,king,0 1 3 5 6 8,column,4,62,63,stated,62,64,64,224,62,no,pass
+A299451,equal,king,0 1 3 5 6 8,column,5,,,new,154,158,158,788,178,no,pass
+A299451,equal,king,0 1 3 5 6 8,column,6,,,new,960,964,964,3918,988,no,pass
+A299458,equal,king,0 2 3 5 6 8,column,2,4,5,stated,4,6,6,12,4,no,pass
+A299458,equal,king,0 2 3 5 6 8,column,3,18,19,stated,18,20,20,60,19,no,pass
+A299458,equal,king,0 2 3 5 6 8,column,4,70,71,stated,70,72,72,256,72,no,pass
+A299465,equal,king,1 2 3 5 6 8,column,2,5,6,stated,5,7,7,16,5,no,pass
+A299465,equal,king,1 2 3 5 6 8,column,3,20,21,stated,20,22,22,64,20,no,pass
+A299465,equal,king,1 2 3 5 6 8,column,4,69,71,stated,69,72,72,256,72,no,pass
+A299514,equal,king,1 2 4 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299514,equal,king,1 2 4 5 6 8,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A299514,equal,king,1 2 4 5 6 8,column,3,15,17,stated,15,18,18,62,18,no,pass
+A299514,equal,king,1 2 4 5 6 8,column,4,68,70,stated,68,71,71,256,72,no,pass
+A299514,equal,king,1 2 4 5 6 8,column,5,,,new,236,240,240,1024,258,no,pass
+A299514,equal,king,1 2 4 5 6 8,column,6,,,new,963,967,967,4096,1051,no,pass
+A299521,equal,king,0 3 4 5 6 8,column,2,4,5,stated,4,6,6,12,4,no,pass
+A299521,equal,king,0 3 4 5 6 8,column,3,12,13,stated,12,14,14,48,14,no,pass
+A299521,equal,king,0 3 4 5 6 8,column,4,34,36,stated,34,37,37,179,40,no,pass
+A299528,equal,king,1 3 4 5 6 8,column,2,5,,stated,5,6,7,16,5,no,pass
+A299528,equal,king,1 3 4 5 6 8,column,3,17,18,stated,17,19,19,64,19,no,pass
+A299528,equal,king,1 3 4 5 6 8,column,4,53,56,stated,53,57,57,256,62,no,pass
+A299554,equal,king,2 3 4 5 6 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A299554,equal,king,2 3 4 5 6 8,column,2,3,,stated,3,4,5,12,3,yes,pass
+A299554,equal,king,2 3 4 5 6 8,column,3,13,15,stated,13,16,16,64,16,no,pass
+A299554,equal,king,2 3 4 5 6 8,column,4,37,38,stated,37,39,39,256,49,no,pass
+A299554,equal,king,2 3 4 5 6 8,column,5,,,new,121,125,125,1024,163,no,pass
+A299554,equal,king,2 3 4 5 6 8,column,6,,,new,407,411,411,4096,599,no,pass
+A299561,equal,king,0 2 3 5 7 8,column,1,1,,stated,1,2,3,2,1,yes,pass
+A299561,equal,king,0 2 3 5 7 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A299561,equal,king,0 2 3 5 7 8,column,3,19,20,stated,19,21,21,64,20,no,pass
+A299561,equal,king,0 2 3 5 7 8,column,4,72,73,stated,72,74,74,255,72,no,pass
+A299561,equal,king,0 2 3 5 7 8,column,5,,,new,227,231,231,1008,249,no,pass
+A299561,equal,king,0 2 3 5 7 8,column,6,,,new,1046,1048,1048,4095,1056,no,pass
+A299567,equal,king,1 2 3 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299567,equal,king,1 2 3 5 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299567,equal,king,1 2 3 5 7 8,column,3,19,20,stated,19,21,21,64,20,no,pass
+A299567,equal,king,1 2 3 5 7 8,column,4,67,70,stated,67,71,71,255,72,no,pass
+A299567,equal,king,1 2 3 5 7 8,column,5,,,new,234,238,238,1018,254,no,pass
+A299567,equal,king,1 2 3 5 7 8,column,6,,,new,1022,1026,1026,4095,1052,no,pass
+A299574,equal,king,1 2 4 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299574,equal,king,1 2 4 5 7 8,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A299574,equal,king,1 2 4 5 7 8,column,3,14,15,stated,14,16,16,59,15,no,pass
+A299574,equal,king,1 2 4 5 7 8,column,4,67,68,stated,67,69,69,256,72,no,pass
+A299574,equal,king,1 2 4 5 7 8,column,5,,,new,219,222,222,1024,260,no,pass
+A299574,equal,king,1 2 4 5 7 8,column,6,,,new,908,911,911,4096,1051,no,pass
+A299581,equal,king,0 3 4 5 7 8,column,2,4,5,stated,4,6,6,12,4,no,pass
+A299581,equal,king,0 3 4 5 7 8,column,3,9,13,stated,9,14,14,43,13,no,pass
+A299581,equal,king,0 3 4 5 7 8,column,4,34,,stated,34,35,36,156,37,no,pass
+A299588,equal,king,1 3 4 5 7 8,column,2,5,,stated,5,6,7,16,5,no,pass
+A299588,equal,king,1 3 4 5 7 8,column,3,19,20,stated,19,21,21,64,20,no,pass
+A299588,equal,king,1 3 4 5 7 8,column,4,64,65,stated,64,66,66,256,69,no,pass
+A299595,unequal,hva,0 1 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299595,unequal,hva,0 1 4,column,2,5,6,stated,5,7,7,5,5,yes,pass
+A299595,unequal,hva,0 1 4,column,3,5,8,stated,5,9,9,9,8,yes,pass
+A299595,unequal,hva,0 1 4,column,4,,,new,6,10,10,17,13,no,pass
+A299595,unequal,hva,0 1 4,column,5,,,new,6,10,10,29,16,no,pass
+A299602,equal,king,2 3 4 5 7 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A299602,equal,king,2 3 4 5 7 8,column,2,3,,stated,3,4,5,12,3,yes,pass
+A299602,equal,king,2 3 4 5 7 8,column,3,13,15,stated,13,16,16,64,16,no,pass
+A299602,equal,king,2 3 4 5 7 8,column,4,48,,stated,48,49,50,256,57,no,pass
+A299602,equal,king,2 3 4 5 7 8,column,5,,,new,186,190,190,1024,230,no,pass
+A299602,equal,king,2 3 4 5 7 8,column,6,,,new,733,737,737,4096,929,no,pass
+A299607,equal,king,1 2 3 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299607,equal,king,1 2 3 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299607,equal,king,1 2 3 6 7 8,column,3,11,13,stated,11,14,14,54,14,no,pass
+A299607,equal,king,1 2 3 6 7 8,column,4,24,27,stated,24,28,28,168,40,no,pass
+A299607,equal,king,1 2 3 6 7 8,column,5,,,new,100,107,107,745,151,no,pass
+A299607,equal,king,1 2 3 6 7 8,column,6,,,new,251,259,259,2546,429,no,pass
+A299612,equal,king,1 2 4 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299612,equal,king,1 2 4 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299612,equal,king,1 2 4 6 7 8,column,3,18,19,stated,18,20,20,62,19,no,pass
+A299612,equal,king,1 2 4 6 7 8,column,4,72,73,stated,72,74,74,256,72,no,pass
+A299612,equal,king,1 2 4 6 7 8,column,5,,,new,180,189,189,954,224,no,pass
+A299612,equal,king,1 2 4 6 7 8,column,6,,,new,1006,1010,1010,4048,1030,no,pass
+A299654,equal,king,0 1 2 3 4 5 6,column,2,1,,stated,1,2,3,16,1,no,pass
+A299654,equal,king,0 1 2 3 4 5 6,column,3,5,,stated,5,6,7,64,5,no,pass
+A299654,equal,king,0 1 2 3 4 5 6,column,4,14,,stated,14,15,16,256,14,no,pass
+A299654,equal,king,0 1 2 3 4 5 6,column,5,31,,stated,31,32,33,1024,45,no,pass
+A299654,equal,king,0 1 2 3 4 5 6,column,6,89,,stated,89,90,91,4096,139,no,pass
+A299661,equal,king,0 1 2 3 4 5 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299661,equal,king,0 1 2 3 4 5 7,column,2,1,,stated,1,2,3,16,1,yes,pass
+A299661,equal,king,0 1 2 3 4 5 7,column,3,8,,stated,8,9,10,64,8,no,pass
+A299661,equal,king,0 1 2 3 4 5 7,column,4,24,,stated,24,25,26,256,27,no,pass
+A299661,equal,king,0 1 2 3 4 5 7,column,5,89,,stated,89,90,91,1024,113,no,pass
+A299661,equal,king,0 1 2 3 4 5 7,column,6,,,new,319,320,321,4096,436,no,pass
+A299668,equal,king,0 1 2 3 4 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299668,equal,king,0 1 2 3 4 6 7,column,2,3,,stated,3,4,5,16,3,yes,pass
+A299668,equal,king,0 1 2 3 4 6 7,column,3,11,12,stated,11,13,13,64,13,no,pass
+A299668,equal,king,0 1 2 3 4 6 7,column,4,38,39,stated,38,40,40,256,50,no,pass
+A299668,equal,king,0 1 2 3 4 6 7,column,5,,,new,162,165,165,1024,207,no,pass
+A299668,equal,king,0 1 2 3 4 6 7,column,6,,,new,633,635,635,4096,833,no,pass
+A299675,equal,king,0 1 2 3 5 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299675,equal,king,0 1 2 3 5 6 7,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299675,equal,king,0 1 2 3 5 6 7,column,3,18,19,stated,18,20,20,64,18,no,pass
+A299675,equal,king,0 1 2 3 5 6 7,column,4,65,66,stated,65,67,67,256,67,no,pass
+A299675,equal,king,0 1 2 3 5 6 7,column,5,,,new,240,243,243,1024,253,no,pass
+A299675,equal,king,0 1 2 3 5 6 7,column,6,,,new,983,987,987,4096,1016,no,pass
+A299682,equal,king,0 1 2 4 5 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299682,equal,king,0 1 2 4 5 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299682,equal,king,0 1 2 4 5 6 7,column,3,16,17,stated,16,18,18,64,18,no,pass
+A299682,equal,king,0 1 2 4 5 6 7,column,4,61,64,stated,61,65,65,256,69,no,pass
+A299682,equal,king,0 1 2 4 5 6 7,column,5,,,new,216,220,220,1024,252,no,pass
+A299682,equal,king,0 1 2 4 5 6 7,column,6,,,new,893,898,898,4096,1014,no,pass
+A299689,equal,king,0 1 3 4 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299689,equal,king,0 1 3 4 5 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299689,equal,king,0 1 3 4 5 6 7,column,3,15,17,stated,15,18,18,64,18,no,pass
+A299689,equal,king,0 1 3 4 5 6 7,column,4,44,46,stated,44,47,47,256,57,no,pass
+A299689,equal,king,0 1 3 4 5 6 7,column,5,,,new,166,169,169,1024,212,no,pass
+A299689,equal,king,0 1 3 4 5 6 7,column,6,,,new,574,577,577,4096,803,no,pass
+A299721,equal,king,0 2 3 4 5 6 7,column,1,1,,stated,1,2,3,2,1,yes,pass
+A299721,equal,king,0 2 3 4 5 6 7,column,2,3,,stated,3,4,5,12,3,yes,pass
+A299721,equal,king,0 2 3 4 5 6 7,column,3,12,14,stated,12,15,15,64,15,no,pass
+A299721,equal,king,0 2 3 4 5 6 7,column,4,29,30,stated,29,31,31,256,40,no,pass
+A299721,equal,king,0 2 3 4 5 6 7,column,5,83,86,stated,83,87,87,1024,130,no,pass
+A299721,equal,king,0 2 3 4 5 6 7,column,6,,,new,241,245,245,4096,420,no,pass
+A299728,equal,king,1 2 3 4 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299728,equal,king,1 2 3 4 5 6 7,column,2,3,4,stated,3,5,5,16,3,yes,pass
+A299728,equal,king,1 2 3 4 5 6 7,column,3,6,7,stated,6,8,8,64,8,yes,pass
+A299728,equal,king,1 2 3 4 5 6 7,column,4,16,17,stated,16,18,18,256,17,no,pass
+A299728,equal,king,1 2 3 4 5 6 7,column,5,39,40,stated,39,41,41,1024,45,no,pass
+A299728,equal,king,1 2 3 4 5 6 7,column,6,92,93,stated,92,94,94,4096,108,no,pass
+A299740,equal,king,0 1 2 3 4 5 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299740,equal,king,0 1 2 3 4 5 8,column,2,1,,stated,1,2,3,16,1,yes,pass
+A299740,equal,king,0 1 2 3 4 5 8,column,3,8,,stated,8,9,10,64,8,no,pass
+A299740,equal,king,0 1 2 3 4 5 8,column,4,24,,stated,24,25,26,256,25,no,pass
+A299740,equal,king,0 1 2 3 4 5 8,column,5,79,,stated,79,80,81,1024,100,no,pass
+A299740,equal,king,0 1 2 3 4 5 8,column,6,,,new,279,280,281,4096,371,no,pass
+A299746,equal,king,0 1 2 3 4 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299746,equal,king,0 1 2 3 4 6 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A299746,equal,king,0 1 2 3 4 6 8,column,3,10,11,stated,10,12,12,64,13,no,pass
+A299746,equal,king,0 1 2 3 4 6 8,column,4,37,38,stated,37,39,39,256,50,no,pass
+A299746,equal,king,0 1 2 3 4 6 8,column,5,,,new,161,164,164,1024,207,no,pass
+A299746,equal,king,0 1 2 3 4 6 8,column,6,,,new,626,628,628,4096,833,no,pass
+A299753,equal,king,0 1 2 3 5 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299753,equal,king,0 1 2 3 5 6 8,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299753,equal,king,0 1 2 3 5 6 8,column,3,18,19,stated,18,20,20,64,18,no,pass
+A299753,equal,king,0 1 2 3 5 6 8,column,4,65,66,stated,65,67,67,256,67,no,pass
+A299753,equal,king,0 1 2 3 5 6 8,column,5,,,new,241,243,243,1024,253,no,pass
+A299753,equal,king,0 1 2 3 5 6 8,column,6,,,new,980,984,984,4096,1014,no,pass
+A299806,equal,king,0 1 2 4 5 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299806,equal,king,0 1 2 4 5 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299806,equal,king,0 1 2 4 5 6 8,column,3,16,17,stated,16,18,18,64,17,no,pass
+A299806,equal,king,0 1 2 4 5 6 8,column,4,66,70,stated,66,71,71,256,72,no,pass
+A299806,equal,king,0 1 2 4 5 6 8,column,5,,,new,231,235,235,1024,260,no,pass
+A299806,equal,king,0 1 2 4 5 6 8,column,6,,,new,963,967,967,4096,1051,no,pass
+A299814,equal,king,0 1 3 4 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299814,equal,king,0 1 3 4 5 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299814,equal,king,0 1 3 4 5 6 8,column,3,17,18,stated,17,19,19,64,19,no,pass
+A299814,equal,king,0 1 3 4 5 6 8,column,4,55,58,stated,55,59,59,256,65,no,pass
+A299814,equal,king,0 1 3 4 5 6 8,column,5,,,new,208,212,212,1024,246,no,pass
+A299814,equal,king,0 1 3 4 5 6 8,column,6,,,new,797,800,800,4096,989,no,pass
+A299821,equal,king,0 2 3 4 5 6 8,column,2,3,,stated,3,4,5,12,3,no,pass
+A299821,equal,king,0 2 3 4 5 6 8,column,3,14,16,stated,14,17,17,64,17,no,pass
+A299821,equal,king,0 2 3 4 5 6 8,column,4,38,39,stated,38,40,40,256,52,no,pass
+A299839,equal,king,1 2 3 4 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299839,equal,king,1 2 3 4 5 6 8,column,2,3,4,stated,3,5,5,16,3,yes,pass
+A299839,equal,king,1 2 3 4 5 6 8,column,3,9,10,stated,9,11,11,64,9,no,pass
+A299839,equal,king,1 2 3 4 5 6 8,column,4,22,23,stated,22,24,24,256,26,no,pass
+A299839,equal,king,1 2 3 4 5 6 8,column,5,68,69,stated,68,70,70,1024,87,no,pass
+A299839,equal,king,1 2 3 4 5 6 8,column,6,,,new,193,199,199,4096,284,no,pass
+A299844,equal,king,0 1 2 3 4 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299844,equal,king,0 1 2 3 4 7 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A299844,equal,king,0 1 2 3 4 7 8,column,3,10,11,stated,10,12,12,64,12,no,pass
+A299844,equal,king,0 1 2 3 4 7 8,column,4,30,31,stated,30,32,32,256,39,no,pass
+A299844,equal,king,0 1 2 3 4 7 8,column,5,,,new,117,120,120,1014,170,no,pass
+A299844,equal,king,0 1 2 3 4 7 8,column,6,,,new,434,437,437,3982,642,no,pass
+A299852,equal,king,0 1 2 3 5 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299852,equal,king,0 1 2 3 5 7 8,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299852,equal,king,0 1 2 3 5 7 8,column,3,16,18,stated,16,19,19,64,18,no,pass
+A299852,equal,king,0 1 2 3 5 7 8,column,4,64,66,stated,64,67,67,255,67,no,pass
+A299852,equal,king,0 1 2 3 5 7 8,column,5,,,new,221,225,225,1018,245,no,pass
+A299852,equal,king,0 1 2 3 5 7 8,column,6,,,new,955,959,959,4095,1009,no,pass
+A299879,equal,king,0 1 2 4 5 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299879,equal,king,0 1 2 4 5 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299879,equal,king,0 1 2 4 5 7 8,column,3,16,17,stated,16,18,18,61,17,no,pass
+A299879,equal,king,0 1 2 4 5 7 8,column,4,67,68,stated,67,69,69,256,71,no,pass
+A299879,equal,king,0 1 2 4 5 7 8,column,5,,,new,223,226,226,1024,260,no,pass
+A299879,equal,king,0 1 2 4 5 7 8,column,6,,,new,923,925,925,4096,1050,no,pass
+A299886,equal,king,0 1 3 4 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299886,equal,king,0 1 3 4 5 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299886,equal,king,0 1 3 4 5 7 8,column,3,18,19,stated,18,20,20,64,19,no,pass
+A299886,equal,king,0 1 3 4 5 7 8,column,4,66,68,stated,66,69,69,256,71,no,pass
+A299886,equal,king,0 1 3 4 5 7 8,column,5,,,new,245,249,249,1024,258,no,pass
+A299886,equal,king,0 1 3 4 5 7 8,column,6,,,new,1004,1007,1007,4096,1052,no,pass
+A299893,equal,king,0 2 3 4 5 7 8,column,1,1,,stated,1,2,3,2,1,yes,pass
+A299893,equal,king,0 2 3 4 5 7 8,column,2,3,,stated,3,4,5,12,3,yes,pass
+A299893,equal,king,0 2 3 4 5 7 8,column,3,13,15,stated,13,16,16,64,17,no,pass
+A299893,equal,king,0 2 3 4 5 7 8,column,4,49,51,stated,49,52,52,256,61,no,pass
+A299893,equal,king,0 2 3 4 5 7 8,column,5,,,new,199,203,203,1024,244,no,pass
+A299893,equal,king,0 2 3 4 5 7 8,column,6,,,new,784,788,788,4096,980,no,pass
+A299937,equal,king,1 2 3 4 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A299937,equal,king,1 2 3 4 5 7 8,column,2,3,4,stated,3,5,5,16,3,yes,pass
+A299937,equal,king,1 2 3 4 5 7 8,column,3,10,11,stated,10,12,12,64,12,no,pass
+A299937,equal,king,1 2 3 4 5 7 8,column,4,33,34,stated,33,35,35,256,40,no,pass
+A299937,equal,king,1 2 3 4 5 7 8,column,5,,,new,122,127,127,1024,154,no,pass
+A299937,equal,king,1 2 3 4 5 7 8,column,6,,,new,433,437,437,4096,590,no,pass
+A299942,equal,king,0 1 2 3 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299942,equal,king,0 1 2 3 6 7 8,column,2,5,,stated,5,6,7,16,5,yes,pass
+A299942,equal,king,0 1 2 3 6 7 8,column,3,11,12,stated,11,13,13,54,12,no,pass
+A299942,equal,king,0 1 2 3 6 7 8,column,4,22,28,stated,22,29,29,198,39,no,pass
+A299942,equal,king,0 1 2 3 6 7 8,column,5,,,new,109,115,115,793,155,no,pass
+A299942,equal,king,0 1 2 3 6 7 8,column,6,,,new,276,284,284,2824,455,no,pass
+A299948,equal,king,0 1 2 4 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A299948,equal,king,0 1 2 4 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A299948,equal,king,0 1 2 4 6 7 8,column,3,17,19,stated,17,20,20,64,18,no,pass
+A299948,equal,king,0 1 2 4 6 7 8,column,4,67,70,stated,67,71,71,256,70,no,pass
+A299948,equal,king,0 1 2 4 6 7 8,column,5,,,new,192,197,197,960,227,no,pass
+A299948,equal,king,0 1 2 4 6 7 8,column,6,,,new,966,970,970,4096,1028,no,pass
+A300030,equal,king,0 1 3 4 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300030,equal,king,0 1 3 4 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A300030,equal,king,0 1 3 4 6 7 8,column,3,17,18,stated,17,19,19,56,17,no,pass
+A300030,equal,king,0 1 3 4 6 7 8,column,4,69,70,stated,69,71,71,256,72,no,pass
+A300030,equal,king,0 1 3 4 6 7 8,column,5,,,new,222,226,226,1024,252,no,pass
+A300030,equal,king,0 1 3 4 6 7 8,column,6,,,new,964,967,967,4096,1046,no,pass
+A300035,equal,king,0 2 3 4 6 7 8,column,1,1,,stated,1,2,3,2,1,yes,pass
+A300035,equal,king,0 2 3 4 6 7 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A300035,equal,king,0 2 3 4 6 7 8,column,3,19,20,stated,19,21,21,64,19,no,pass
+A300035,equal,king,0 2 3 4 6 7 8,column,4,66,68,stated,66,69,69,256,72,no,pass
+A300035,equal,king,0 2 3 4 6 7 8,column,5,,,new,250,252,252,1024,260,no,pass
+A300035,equal,king,0 2 3 4 6 7 8,column,6,,,new,1050,1053,1053,4096,1055,no,pass
+A300040,equal,king,1 2 3 4 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300040,equal,king,1 2 3 4 6 7 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A300040,equal,king,1 2 3 4 6 7 8,column,3,14,16,stated,14,17,17,64,16,no,pass
+A300040,equal,king,1 2 3 4 6 7 8,column,4,49,51,stated,49,52,52,256,60,no,pass
+A300040,equal,king,1 2 3 4 6 7 8,column,5,,,new,197,200,200,1024,243,no,pass
+A300040,equal,king,1 2 3 4 6 7 8,column,6,,,new,787,792,792,4096,975,no,pass
+A300089,equal,king,0 1 3 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300089,equal,king,0 1 3 5 6 7 8,column,2,3,4,stated,3,5,5,16,4,yes,pass
+A300089,equal,king,0 1 3 5 6 7 8,column,3,20,21,stated,20,22,22,64,20,no,pass
+A300089,equal,king,0 1 3 5 6 7 8,column,4,59,61,stated,59,62,62,224,61,no,pass
+A300089,equal,king,0 1 3 5 6 7 8,column,5,,,new,162,165,165,834,188,no,pass
+A300089,equal,king,0 1 3 5 6 7 8,column,6,,,new,948,951,951,4064,1002,no,pass
+A300096,equal,king,0 2 3 5 6 7 8,column,1,1,,stated,1,2,3,2,1,yes,pass
+A300096,equal,king,0 2 3 5 6 7 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A300096,equal,king,0 2 3 5 6 7 8,column,3,19,20,stated,19,21,21,64,20,no,pass
+A300096,equal,king,0 2 3 5 6 7 8,column,4,71,72,stated,71,73,73,256,72,no,pass
+A300096,equal,king,0 2 3 5 6 7 8,column,5,,,new,243,245,245,1024,258,no,pass
+A300096,equal,king,0 2 3 5 6 7 8,column,6,,,new,1044,1046,1046,4096,1052,no,pass
+A300108,equal,king,1 2 3 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300108,equal,king,1 2 3 5 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A300108,equal,king,1 2 3 5 6 7 8,column,3,20,21,stated,20,22,22,64,20,no,pass
+A300108,equal,king,1 2 3 5 6 7 8,column,4,67,69,stated,67,70,70,256,72,no,pass
+A300108,equal,king,1 2 3 5 6 7 8,column,5,,,new,246,249,249,1024,259,no,pass
+A300108,equal,king,1 2 3 5 6 7 8,column,6,,,new,1045,1049,1049,4096,1052,no,pass
+A300115,equal,king,1 2 4 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300115,equal,king,1 2 4 5 6 7 8,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A300115,equal,king,1 2 4 5 6 7 8,column,3,16,17,stated,16,18,18,62,19,no,pass
+A300115,equal,king,1 2 4 5 6 7 8,column,4,56,60,stated,56,61,61,256,67,no,pass
+A300115,equal,king,1 2 4 5 6 7 8,column,5,,,new,210,214,214,1024,243,no,pass
+A300115,equal,king,1 2 4 5 6 7 8,column,6,,,new,838,842,842,4096,967,no,pass
+A300146,equal,king,1 3 4 5 6 7 8,column,2,5,,stated,5,6,7,16,5,no,pass
+A300146,equal,king,1 3 4 5 6 7 8,column,3,15,17,stated,15,18,18,64,18,no,pass
+A300146,equal,king,1 3 4 5 6 7 8,column,4,40,42,stated,40,43,43,256,54,no,pass
+A300175,equal,king,2 3 4 5 6 7 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A300175,equal,king,2 3 4 5 6 7 8,column,2,3,,stated,3,4,5,12,3,yes,pass
+A300175,equal,king,2 3 4 5 6 7 8,column,3,11,13,stated,11,14,14,64,14,no,pass
+A300175,equal,king,2 3 4 5 6 7 8,column,4,25,26,stated,25,27,27,256,36,no,pass
+A300175,equal,king,2 3 4 5 6 7 8,column,5,66,69,stated,66,70,70,1024,103,no,pass
+A300175,equal,king,2 3 4 5 6 7 8,column,6,,,new,171,175,175,4096,326,no,pass
+A300208,equal,king,0 1 2 3 4 5 6 8,column,2,1,,stated,1,2,3,16,1,no,pass
+A300208,equal,king,0 1 2 3 4 5 6 8,column,3,5,,stated,5,6,7,64,5,no,pass
+A300208,equal,king,0 1 2 3 4 5 6 8,column,4,15,,stated,15,16,17,256,15,no,pass
+A300208,equal,king,0 1 2 3 4 5 6 8,column,5,38,,stated,38,39,40,1024,51,no,pass
+A300215,equal,king,0 1 2 3 4 5 7 8,column,2,1,,stated,1,2,3,16,1,no,pass
+A300215,equal,king,0 1 2 3 4 5 7 8,column,3,8,,stated,8,9,10,64,8,yes,pass
+A300215,equal,king,0 1 2 3 4 5 7 8,column,4,24,,stated,24,25,26,256,27,yes,pass
+A300215,equal,king,0 1 2 3 4 5 7 8,column,5,89,,stated,89,90,91,1024,113,no,pass
+A300215,equal,king,0 1 2 3 4 5 7 8,column,6,,,new,319,320,321,4096,436,no,pass
+A300215,equal,king,0 1 2 3 4 5 7 8,column,7,,,new,1166,1167,1168,16384,1694,no,pass
+A300259,equal,king,0 1 2 3 4 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A300259,equal,king,0 1 2 3 4 6 7 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A300259,equal,king,0 1 2 3 4 6 7 8,column,3,11,12,stated,11,13,13,64,13,no,pass
+A300259,equal,king,0 1 2 3 4 6 7 8,column,4,38,39,stated,38,40,40,256,50,no,pass
+A300259,equal,king,0 1 2 3 4 6 7 8,column,5,,,new,162,165,165,1024,207,no,pass
+A300259,equal,king,0 1 2 3 4 6 7 8,column,6,,,new,633,635,635,4096,833,no,pass
+A300267,equal,king,0 1 2 3 5 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A300267,equal,king,0 1 2 3 5 6 7 8,column,2,5,,stated,5,6,7,16,5,yes,pass
+A300267,equal,king,0 1 2 3 5 6 7 8,column,3,18,19,stated,18,20,20,64,18,no,pass
+A300267,equal,king,0 1 2 3 5 6 7 8,column,4,64,66,stated,64,67,67,256,67,no,pass
+A300267,equal,king,0 1 2 3 5 6 7 8,column,5,,,new,238,242,242,1024,253,no,pass
+A300267,equal,king,0 1 2 3 5 6 7 8,column,6,,,new,979,983,983,4096,1015,no,pass
+A300314,equal,king,0 1 2 4 5 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A300314,equal,king,0 1 2 4 5 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A300314,equal,king,0 1 2 4 5 6 7 8,column,3,16,17,stated,16,18,18,64,18,no,pass
+A300314,equal,king,0 1 2 4 5 6 7 8,column,4,55,59,stated,55,60,60,256,67,no,pass
+A300314,equal,king,0 1 2 4 5 6 7 8,column,5,,,new,206,210,210,1024,244,no,pass
+A300314,equal,king,0 1 2 4 5 6 7 8,column,6,,,new,834,840,840,4096,969,no,pass
+A300321,equal,king,0 1 3 4 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300321,equal,king,0 1 3 4 5 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A300321,equal,king,0 1 3 4 5 6 7 8,column,3,15,17,stated,15,18,18,64,18,no,pass
+A300321,equal,king,0 1 3 4 5 6 7 8,column,4,40,43,stated,40,44,44,256,55,no,pass
+A300321,equal,king,0 1 3 4 5 6 7 8,column,5,,,new,146,149,149,1024,200,no,pass
+A300321,equal,king,0 1 3 4 5 6 7 8,column,6,,,new,499,503,503,4096,738,no,pass
+A300342,equal,king,0 2 3 4 5 6 7 8,column,1,1,,stated,1,2,3,2,1,yes,pass
+A300342,equal,king,0 2 3 4 5 6 7 8,column,2,3,,stated,3,4,5,12,3,yes,pass
+A300342,equal,king,0 2 3 4 5 6 7 8,column,3,11,13,stated,11,14,14,64,14,no,pass
+A300342,equal,king,0 2 3 4 5 6 7 8,column,4,25,26,stated,25,27,27,256,36,no,pass
+A300342,equal,king,0 2 3 4 5 6 7 8,column,5,66,69,stated,66,70,70,1024,111,no,pass
+A300342,equal,king,0 2 3 4 5 6 7 8,column,6,,,new,178,182,182,4096,341,no,pass
+A300372,equal,hva,2 3,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A300372,equal,hva,2 3,column,2,4,,stated,4,5,6,10,5,yes,pass
+A300372,equal,hva,2 3,column,3,14,,stated,14,15,16,40,16,no,pass
+A300372,equal,hva,2 3,column,4,43,45,stated,43,46,46,170,61,no,pass
+A300372,equal,hva,2 3,column,5,,,new,121,128,128,644,221,no,pass
+A300380,equal,hva,0 2 3,column,1,1,,stated,1,2,3,2,1,yes,pass
+A300380,equal,hva,0 2 3,column,2,7,,stated,7,8,9,14,7,yes,pass
+A300380,equal,hva,0 2 3,column,3,23,25,stated,23,26,26,53,26,no,pass
+A300380,equal,hva,0 2 3,column,4,80,82,stated,80,83,83,207,89,no,pass
+A300380,equal,hva,0 2 3,column,5,,,new,268,272,272,790,322,no,pass
+A300427,equal,hva,1 2 3,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300427,equal,hva,1 2 3,column,2,6,7,stated,6,8,8,16,6,yes,pass
+A300427,equal,hva,1 2 3,column,3,13,14,stated,13,15,15,60,19,no,pass
+A300427,equal,hva,1 2 3,column,4,47,49,stated,47,50,50,228,66,no,pass
+A300427,equal,hva,1 2 3,column,5,,,new,128,132,132,864,236,no,pass
+A300435,equal,hva,1 2 4,column,2,5,,stated,5,6,7,14,7,no,pass
+A300435,equal,hva,1 2 4,column,3,31,,stated,31,32,33,62,31,no,pass
+A300465,equal,hva,2 3 4,column,2,3,,stated,3,4,5,10,4,no,pass
+A300465,equal,hva,2 3 4,column,3,15,,stated,15,16,17,50,18,no,pass
+A300465,equal,hva,2 3 4,column,4,52,54,stated,52,55,55,210,71,no,pass
+A300472,equal,hva,0 1 2 3,column,2,4,,stated,4,5,6,16,4,no,pass
+A300472,equal,hva,0 1 2 3,column,3,7,,stated,7,8,9,60,10,yes,pass
+A300472,equal,hva,0 1 2 3,column,4,22,,stated,22,23,24,228,33,yes,pass
+A300472,equal,hva,0 1 2 3,column,5,58,59,stated,58,60,60,864,118,yes,pass
+A300472,equal,hva,0 1 2 3,column,6,,,new,167,170,170,3276,420,no,pass
+A300472,equal,hva,0 1 2 3,column,7,,,new,514,517,517,12420,1492,no,pass
+A300498,equal,hva,0 1 2 4,column,1,1,,stated,1,2,3,4,1,yes,pass
+A300498,equal,hva,0 1 2 4,column,2,6,,stated,6,7,8,14,6,yes,pass
+A300498,equal,hva,0 1 2 4,column,3,24,25,stated,24,26,26,62,27,no,pass
+A300498,equal,hva,0 1 2 4,column,4,83,86,stated,83,87,87,242,103,no,pass
+A300498,equal,hva,0 1 2 4,column,5,,,new,293,300,300,960,396,no,pass
+A300498,equal,hva,0 1 2 4,column,6,,,new,1075,1083,1083,3787,1521,no,pass
+A300506,equal,hva,0 1 3 4,column,2,7,,stated,7,8,9,16,7,yes,pass
+A300506,equal,hva,0 1 3 4,column,3,26,31,stated,26,32,32,58,31,yes,pass
+A300506,equal,hva,0 1 3 4,column,4,93,103,stated,93,104,104,239,116,yes,pass
+A300506,equal,hva,0 1 3 4,column,5,,,new,376,384,384,965,455,no,pass
+A300506,equal,hva,0 1 3 4,column,6,,,new,1422,1432,1432,3855,1784,no,pass
+A300539,equal,hva,0 2 3 4,column,2,6,,stated,6,7,8,14,6,no,pass
+A300539,equal,hva,0 2 3 4,column,3,22,24,stated,22,25,25,62,26,no,pass
+A300539,equal,hva,0 2 3 4,column,4,75,78,stated,75,79,79,254,106,no,pass
+A300539,equal,hva,0 2 3 4,column,5,,,new,262,267,267,1022,424,no,pass
+A300539,equal,hva,0 2 3 4,column,6,,,new,925,931,931,4094,1686,no,pass
+A300546,equal,hva,1 2 3 4,column,2,4,5,stated,4,6,6,16,4,no,pass
+A300546,equal,hva,1 2 3 4,column,3,8,10,stated,8,11,11,64,14,no,pass
+A300546,equal,hva,1 2 3 4,column,4,41,42,stated,41,43,43,256,50,no,pass
+A300605,equal,hva,0 2 3 5,column,1,1,,stated,1,2,3,2,1,yes,pass
+A300605,equal,hva,0 2 3 5,column,2,7,,stated,7,8,9,14,7,yes,pass
+A300605,equal,hva,0 2 3 5,column,3,30,31,stated,30,32,32,62,31,no,pass
+A300605,equal,hva,0 2 3 5,column,4,,,new,127,128,129,254,127,no,pass
+A300605,equal,hva,0 2 3 5,column,5,,,new,511,513,513,1022,511,no,pass
+A300612,equal,hva,1 2 3 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300612,equal,hva,1 2 3 5,column,2,6,7,stated,6,8,8,16,6,yes,pass
+A300612,equal,hva,1 2 3 5,column,3,17,18,stated,17,19,19,64,24,no,pass
+A300612,equal,hva,1 2 3 5,column,4,72,73,stated,72,74,74,256,96,no,pass
+A300612,equal,hva,1 2 3 5,column,5,,,new,235,242,242,1024,383,no,pass
+A300646,equal,hva,2 3 4 5,column,2,3,,stated,3,4,5,10,4,no,pass
+A300646,equal,hva,2 3 4 5,column,3,15,,stated,15,16,17,50,18,no,pass
+A300646,equal,hva,2 3 4 5,column,4,49,,stated,49,50,51,210,62,no,pass
+A300646,equal,hva,2 3 4 5,column,5,,,new,144,148,148,850,221,no,pass
+A300646,equal,hva,2 3 4 5,column,6,,,new,438,442,442,3410,796,no,pass
+A300682,equal,hva,0 2 3 6,column,1,1,,stated,1,2,3,2,1,yes,pass
+A300682,equal,hva,0 2 3 6,column,2,7,,stated,7,8,9,14,7,yes,pass
+A300682,equal,hva,0 2 3 6,column,3,23,26,stated,23,27,27,54,27,no,pass
+A300682,equal,hva,0 2 3 6,column,4,82,84,stated,82,85,85,213,91,no,pass
+A300682,equal,hva,0 2 3 6,column,5,,,new,275,279,279,808,331,no,pass
+A300689,equal,hva,1 2 3 6,column,2,6,7,stated,6,8,8,16,6,no,pass
+A300689,equal,hva,1 2 3 6,column,3,14,15,stated,14,16,16,62,19,no,pass
+A300689,equal,hva,1 2 3 6,column,4,47,49,stated,47,50,50,234,68,no,pass
+A300769,equal,hva,1 2 4 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A300769,equal,hva,1 2 4 6,column,2,5,,stated,5,6,7,14,7,yes,pass
+A300769,equal,hva,1 2 4 6,column,3,31,,stated,31,32,33,62,31,no,pass
+A300769,equal,hva,1 2 4 6,column,4,,,new,125,126,127,252,126,no,pass
+A300769,equal,hva,1 2 4 6,column,5,,,new,509,511,511,1018,509,no,pass
+A300776,equal,hva,2 3 4 6,column,2,3,,stated,3,4,5,10,4,no,pass
+A300776,equal,hva,2 3 4 6,column,3,15,,stated,15,16,17,50,18,no,pass
+A300776,equal,hva,2 3 4 6,column,4,56,57,stated,56,58,58,210,71,no,pass
+A300776,equal,hva,2 3 4 6,column,5,,,new,176,179,179,850,280,no,pass
+A300776,equal,hva,2 3 4 6,column,6,,,new,587,590,590,3410,1109,no,pass
+A300804,equal,hva,0 1 2 3 4,column,2,1,,stated,1,2,3,16,1,no,pass
+A300804,equal,hva,0 1 2 3 4,column,3,3,,stated,3,4,5,64,4,no,pass
+A300804,equal,hva,0 1 2 3 4,column,4,11,,stated,11,12,13,256,16,no,pass
+A300804,equal,hva,0 1 2 3 4,column,5,27,29,stated,27,30,30,1024,56,no,pass
+A300804,equal,hva,0 1 2 3 4,column,6,85,87,stated,85,88,88,4096,190,no,pass
+A300811,equal,hva,0 1 2 3 5,column,2,4,,stated,4,5,6,16,4,no,pass
+A300811,equal,hva,0 1 2 3 5,column,3,13,,stated,13,14,15,64,15,yes,pass
+A300811,equal,hva,0 1 2 3 5,column,4,40,,stated,40,41,42,256,59,yes,pass
+A300811,equal,hva,0 1 2 3 5,column,5,,,new,122,126,126,1024,235,no,pass
+A300811,equal,hva,0 1 2 3 5,column,6,,,new,410,415,415,4096,920,no,pass
+A300881,equal,hva,0 1 2 4 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A300881,equal,hva,0 1 2 4 5,column,2,6,,stated,6,7,8,14,6,yes,pass
+A300881,equal,hva,0 1 2 4 5,column,3,25,26,stated,25,27,27,64,28,no,pass
+A300881,equal,hva,0 1 2 4 5,column,4,97,98,stated,97,99,99,254,110,no,pass
+A300881,equal,hva,0 1 2 4 5,column,5,,,new,383,386,386,1024,446,no,pass
+A300881,equal,hva,0 1 2 4 5,column,6,,,new,1492,1495,1495,4094,1785,no,pass
+A300888,equal,hva,0 1 3 4 5,column,2,7,,stated,7,8,9,16,7,no,pass
+A300888,equal,hva,0 1 3 4 5,column,3,21,25,stated,21,26,26,64,29,yes,pass
+A300888,equal,hva,0 1 3 4 5,column,4,96,100,stated,96,101,101,256,118,yes,pass
+A300888,equal,hva,0 1 3 4 5,column,5,,,new,326,334,334,1024,464,no,pass
+A300888,equal,hva,0 1 3 4 5,column,6,,,new,1241,1248,1248,4096,1845,no,pass
+A300923,equal,hva,0 2 3 4 5,column,2,,,new,6,7,8,14,6,no,pass
+A300923,equal,hva,0 2 3 4 5,column,3,21,22,stated,21,23,23,62,24,no,pass
+A300923,equal,hva,0 2 3 4 5,column,4,66,68,stated,66,69,69,254,88,no,pass
+A300923,equal,hva,0 2 3 4 5,column,5,,,new,207,213,213,1022,315,no,pass
+A300923,equal,hva,0 2 3 4 5,column,6,,,new,669,676,676,4094,1134,no,pass
+A300930,equal,hva,1 2 3 4 5,column,2,4,5,stated,4,6,6,16,4,no,pass
+A300930,equal,hva,1 2 3 4 5,column,3,8,10,stated,8,11,11,64,11,no,pass
+A300930,equal,hva,1 2 3 4 5,column,4,26,27,stated,26,28,28,256,31,no,pass
+A300930,equal,hva,1 2 3 4 5,column,5,64,67,stated,64,68,68,1024,88,no,pass
+A300937,equal,hva,0 1 2 4 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A300937,equal,hva,0 1 2 4 6,column,2,6,,stated,6,7,8,14,6,yes,pass
+A300937,equal,hva,0 1 2 4 6,column,3,24,25,stated,24,26,26,62,27,no,pass
+A300937,equal,hva,0 1 2 4 6,column,4,95,96,stated,95,97,97,252,109,no,pass
+A300937,equal,hva,0 1 2 4 6,column,5,,,new,380,383,383,1018,441,no,pass
+A300937,equal,hva,0 1 2 4 6,column,6,,,new,1487,1490,1490,4086,1771,no,pass
+A300944,equal,hva,0 1 3 4 6,column,2,7,,stated,7,8,9,16,7,no,pass
+A300944,equal,hva,0 1 3 4 6,column,3,31,32,stated,31,33,33,64,32,yes,pass
+A300944,equal,hva,0 1 3 4 6,column,4,,,new,128,130,130,256,128,no,pass
+A300944,equal,hva,0 1 3 4 6,column,5,,,new,512,514,514,1024,512,no,pass
+A300944,equal,hva,0 1 3 4 6,column,6,,,new,2048,2049,2050,4096,2048,no,pass
+A300966,equal,hva,0 2 3 4 6,column,2,6,,stated,6,7,8,14,6,no,pass
+A300966,equal,hva,0 2 3 4 6,column,3,22,24,stated,22,25,25,62,26,no,pass
+A300966,equal,hva,0 2 3 4 6,column,4,75,78,stated,75,79,79,254,106,no,pass
+A300966,equal,hva,0 2 3 4 6,column,5,,,new,264,269,269,1022,426,no,pass
+A300966,equal,hva,0 2 3 4 6,column,6,,,new,968,973,973,4094,1706,no,pass
+A300973,equal,hva,1 2 3 4 6,column,2,4,5,stated,4,6,6,16,4,no,pass
+A300973,equal,hva,1 2 3 4 6,column,3,9,11,stated,9,12,12,64,14,no,pass
+A300973,equal,hva,1 2 3 4 6,column,4,41,42,stated,41,43,43,256,52,no,pass
+A301323,equal,hva,0 1 2 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A301323,equal,hva,0 1 2 5 6,column,2,6,,stated,6,7,8,14,6,yes,pass
+A301323,equal,hva,0 1 2 5 6,column,3,6,8,stated,6,9,9,41,14,yes,pass
+A301323,equal,hva,0 1 2 5 6,column,4,10,13,stated,10,14,14,122,28,yes,pass
+A301323,equal,hva,0 1 2 5 6,column,5,14,16,stated,14,17,17,364,58,no,pass
+A301323,equal,hva,0 1 2 5 6,column,6,15,19,stated,15,20,20,1070,120,no,pass
+A301323,equal,hva,0 1 2 5 6,column,7,23,28,stated,23,29,29,3108,229,no,pass
+A301330,equal,hva,0 2 3 5 6,column,1,1,,stated,1,2,3,2,1,yes,pass
+A301330,equal,hva,0 2 3 5 6,column,2,7,,stated,7,8,9,14,7,yes,pass
+A301330,equal,hva,0 2 3 5 6,column,3,28,29,stated,28,30,30,62,31,no,pass
+A301330,equal,hva,0 2 3 5 6,column,4,,,new,127,128,129,254,127,no,pass
+A301330,equal,hva,0 2 3 5 6,column,5,,,new,511,513,513,1022,511,no,pass
+A301330,equal,hva,0 2 3 5 6,column,6,,,new,2047,2049,2049,4094,2047,no,pass
+A301354,equal,hva,1 2 3 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A301354,equal,hva,1 2 3 5 6,column,2,6,7,stated,6,8,8,16,6,yes,pass
+A301354,equal,hva,1 2 3 5 6,column,3,18,20,stated,18,21,21,64,24,no,pass
+A301354,equal,hva,1 2 3 5 6,column,4,72,73,stated,72,74,74,256,96,no,pass
+A301354,equal,hva,1 2 3 5 6,column,5,,,new,242,247,247,1024,383,no,pass
+A301400,equal,hva,2 3 4 5 6,column,2,3,,stated,3,4,5,10,4,no,pass
+A301400,equal,hva,2 3 4 5 6,column,3,15,,stated,15,16,17,50,17,yes,pass
+A301400,equal,hva,2 3 4 5 6,column,4,45,,stated,45,46,47,210,56,yes,pass
+A301400,equal,hva,2 3 4 5 6,column,5,,,new,123,127,127,850,189,no,pass
+A301400,equal,hva,2 3 4 5 6,column,6,,,new,351,356,356,3410,638,no,pass
+A301407,equal,hva,0 1 2 3 4 5,column,2,1,,stated,1,2,3,16,1,no,pass
+A301407,equal,hva,0 1 2 3 4 5,column,3,2,,stated,2,3,4,64,3,no,pass
+A301407,equal,hva,0 1 2 3 4 5,column,4,5,,stated,5,6,7,256,8,no,pass
+A301407,equal,hva,0 1 2 3 4 5,column,5,8,9,stated,8,10,10,1024,20,no,pass
+A301407,equal,hva,0 1 2 3 4 5,column,6,22,23,stated,22,24,24,4096,50,no,pass
+A301407,equal,hva,0 1 2 3 4 5,column,7,45,47,stated,45,48,48,16384,126,no,pass
+A301443,equal,hva,0 1 2 3 4 6,column,2,1,,stated,1,2,3,16,1,no,pass
+A301443,equal,hva,0 1 2 3 4 6,column,3,3,,stated,3,4,5,64,4,no,pass
+A301443,equal,hva,0 1 2 3 4 6,column,4,11,,stated,11,12,13,256,18,no,pass
+A301443,equal,hva,0 1 2 3 4 6,column,5,31,,stated,31,32,33,1024,65,no,pass
+A301443,equal,hva,0 1 2 3 4 6,column,6,97,98,stated,97,99,99,4096,227,no,pass
+A301450,equal,hva,0 1 2 3 5 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A301450,equal,hva,0 1 2 3 5 6,column,3,13,,stated,13,14,15,64,15,no,pass
+A301450,equal,hva,0 1 2 3 5 6,column,4,40,,stated,40,41,42,256,59,no,pass
+A301491,equal,hva,0 1 2 4 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A301491,equal,hva,0 1 2 4 5 6,column,2,6,,stated,6,7,8,14,6,yes,pass
+A301491,equal,hva,0 1 2 4 5 6,column,3,24,25,stated,24,26,26,64,28,no,pass
+A301491,equal,hva,0 1 2 4 5 6,column,4,89,91,stated,89,92,92,254,109,no,pass
+A301491,equal,hva,0 1 2 4 5 6,column,5,,,new,333,338,338,1024,442,no,pass
+A301491,equal,hva,0 1 2 4 5 6,column,6,,,new,1263,1269,1269,4094,1767,no,pass
+A301498,equal,hva,0 1 3 4 5 6,column,2,7,,stated,7,8,9,16,7,no,pass
+A301498,equal,hva,0 1 3 4 5 6,column,3,19,23,stated,19,24,24,64,28,yes,pass
+A301498,equal,hva,0 1 3 4 5 6,column,4,77,81,stated,77,82,82,256,109,yes,pass
+A301498,equal,hva,0 1 3 4 5 6,column,5,,,new,252,260,260,1024,420,no,pass
+A301498,equal,hva,0 1 3 4 5 6,column,6,,,new,900,907,907,4096,1630,no,pass
+A301531,equal,hva,0 2 3 4 5 6,column,2,6,,stated,6,7,8,14,6,no,pass
+A301531,equal,hva,0 2 3 4 5 6,column,3,20,21,stated,20,22,22,62,23,no,pass
+A301531,equal,hva,0 2 3 4 5 6,column,4,60,62,stated,60,63,63,254,80,no,pass
+A301531,equal,hva,0 2 3 4 5 6,column,5,,,new,175,181,181,1022,268,no,pass
+A301531,equal,hva,0 2 3 4 5 6,column,6,,,new,529,536,536,4094,904,no,pass
+A301541,equal,hv,0 1 3,column,2,5,,stated,5,6,7,14,5,no,pass
+A301541,equal,hv,0 1 3,column,3,20,,stated,20,21,22,64,20,no,pass
+A301541,equal,hv,0 1 3,column,4,62,,stated,62,63,64,254,67,no,pass
+A301608,equal,hv,0 2 3,column,2,5,,stated,5,6,7,14,5,no,pass
+A301608,equal,hv,0 2 3,column,3,18,,stated,18,19,20,62,19,no,pass
+A301608,equal,hv,0 2 3,column,4,66,,stated,66,67,68,254,71,no,pass
+A301615,equal,hv,1 2 3,column,2,4,,stated,4,5,6,16,4,no,pass
+A301615,equal,hv,1 2 3,column,3,10,,stated,10,11,12,64,10,no,pass
+A301615,equal,hv,1 2 3,column,4,20,21,stated,20,22,22,256,25,no,pass
+A301615,equal,hv,1 2 3,column,5,68,69,stated,68,70,70,1024,70,no,pass
+A301662,equal,hv,0 1 4,column,2,3,,stated,3,4,5,10,4,no,pass
+A301662,equal,hv,0 1 4,column,3,4,,stated,4,5,6,26,6,no,pass
+A301662,equal,hv,0 1 4,column,4,5,,stated,5,6,7,66,7,yes,pass
+A301662,equal,hv,0 1 4,column,5,11,,stated,11,12,13,168,13,yes,pass
+A301662,equal,hv,0 1 4,column,6,18,,stated,18,19,20,428,21,yes,pass
+A301662,equal,hv,0 1 4,column,7,31,,stated,31,32,33,1090,38,no,pass
+A301669,equal,hv,1 2 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A301669,equal,hv,1 2 4,column,2,4,,stated,4,5,6,16,6,yes,pass
+A301669,equal,hv,1 2 4,column,3,20,,stated,20,21,22,64,20,no,pass
+A301669,equal,hv,1 2 4,column,4,70,,stated,70,71,72,256,72,no,pass
+A301669,equal,hv,1 2 4,column,5,,,new,272,273,274,1024,272,no,pass
+A301784,equal,hv,0 1 2 3,column,2,1,,stated,1,2,3,16,1,no,pass
+A301784,equal,hv,0 1 2 3,column,3,2,,stated,2,3,4,64,2,no,pass
+A301784,equal,hv,0 1 2 3,column,4,4,,stated,4,5,6,256,4,no,pass
+A301784,equal,hv,0 1 2 3,column,5,8,,stated,8,9,10,1024,9,yes,pass
+A301784,equal,hv,0 1 2 3,column,6,20,,stated,20,21,22,4096,21,yes,pass
+A301784,equal,hv,0 1 2 3,column,7,46,,stated,46,47,48,16384,51,no,pass
+A301790,equal,ha,0 1,column,2,2,,stated,2,3,4,12,3,no,pass
+A301790,equal,ha,0 1,column,3,1,,stated,1,2,3,28,4,no,pass
+A301790,equal,ha,0 1,column,4,4,,stated,4,5,6,68,7,no,pass
+A301790,equal,ha,0 1,column,5,4,,stated,4,5,6,164,10,no,pass
+A301790,equal,ha,0 1,column,6,6,,stated,6,7,8,396,15,no,pass
+A301790,equal,ha,0 1,column,7,6,,stated,6,7,8,956,23,no,pass
+A301790,equal,ha,0 1,row,2,3,5,stated,3,6,6,11,6,no,pass
+A301790,equal,ha,0 1,row,3,3,5,stated,3,6,6,29,8,no,pass
+A301790,equal,ha,0 1,row,4,3,5,stated,3,6,6,80,15,no,pass
+A301790,equal,ha,0 1,row,5,3,5,stated,3,6,6,221,25,no,pass
+A301790,equal,ha,0 1,row,6,3,6,stated,3,7,7,623,44,no,pass
+A301790,equal,ha,0 1,row,7,3,7,stated,3,8,8,1772,78,no,pass
+A301823,equal,ha,1 2,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A301823,equal,ha,1 2,column,2,2,,stated,2,3,4,12,3,yes,pass
+A301823,equal,ha,1 2,column,3,1,,stated,1,2,3,32,4,yes,pass
+A301823,equal,ha,1 2,column,4,5,,stated,5,6,7,112,12,yes,pass
+A301823,equal,ha,1 2,column,5,5,7,stated,5,8,8,416,29,yes,pass
+A301823,equal,ha,1 2,column,6,16,17,stated,16,18,18,1476,86,no,pass
+A301823,equal,ha,1 2,column,7,26,28,stated,26,29,29,5182,260,no,pass
+A301823,equal,ha,1 2,row,1,2,,stated,2,3,4,4,2,yes,pass
+A301823,equal,ha,1 2,row,2,3,,stated,3,4,5,16,8,yes,pass
+A301823,equal,ha,1 2,row,3,14,18,stated,14,19,19,64,29,no,pass
+A301823,equal,ha,1 2,row,4,66,72,stated,66,73,73,256,112,no,pass
+A301841,equal,ha,0 1 2,column,1,1,,stated,1,2,3,4,1,yes,pass
+A301841,equal,ha,0 1 2,column,2,1,,stated,1,2,3,16,1,yes,pass
+A301841,equal,ha,0 1 2,column,3,2,3,stated,2,4,4,56,4,yes,pass
+A301841,equal,ha,0 1 2,column,4,5,6,stated,5,7,7,200,11,yes,pass
+A301841,equal,ha,0 1 2,column,5,11,13,stated,11,14,14,712,31,no,pass
+A301841,equal,ha,0 1 2,column,6,25,27,stated,25,28,28,2536,89,no,pass
+A301841,equal,ha,0 1 2,column,7,53,56,stated,53,57,57,9032,256,no,pass
+A301841,equal,ha,0 1 2,row,1,1,,stated,1,2,3,4,1,yes,pass
+A301841,equal,ha,0 1 2,row,2,4,6,stated,4,7,7,16,6,yes,pass
+A301841,equal,ha,0 1 2,row,3,12,14,stated,12,15,15,64,20,no,pass
+A301841,equal,ha,0 1 2,row,4,35,38,stated,35,39,39,256,76,no,pass
+A301841,equal,ha,0 1 2,row,5,99,104,stated,99,105,105,1024,300,no,pass
+A301884,equal,ha,0 1 3,column,2,2,,stated,2,3,4,12,3,no,pass
+A301884,equal,ha,0 1 3,column,3,3,,stated,3,4,5,48,6,no,pass
+A301884,equal,ha,0 1 3,column,4,8,,stated,8,9,10,160,16,no,pass
+A301884,equal,ha,0 1 3,column,5,7,9,stated,7,10,10,578,43,no,pass
+A301884,equal,ha,0 1 3,column,6,32,33,stated,32,34,34,2380,154,no,pass
+A301884,equal,ha,0 1 3,column,7,52,54,stated,52,55,55,9502,521,no,pass
+A301884,equal,ha,0 1 3,row,2,7,,stated,7,8,9,14,7,no,pass
+A301884,equal,ha,0 1 3,row,3,24,25,stated,24,26,26,64,32,no,pass
+A301884,equal,ha,0 1 3,row,4,,,new,120,122,122,254,127,no,pass
+A301884,equal,ha,0 1 3,row,5,,,new,382,384,384,1024,512,no,pass
+A301884,equal,ha,0 1 3,row,6,,,new,2038,2040,2040,4094,2047,no,pass
+A301906,equal,ha,0 2 3,column,2,1,,stated,1,2,3,2,2,no,pass
+A301906,equal,ha,0 2 3,column,3,3,,stated,3,4,5,16,5,no,pass
+A301906,equal,ha,0 2 3,column,4,4,,stated,4,5,6,28,10,no,pass
+A301906,equal,ha,0 2 3,column,5,5,6,stated,5,7,7,146,37,no,pass
+A301906,equal,ha,0 2 3,column,6,20,21,stated,20,22,22,486,86,no,pass
+A301906,equal,ha,0 2 3,column,7,30,33,stated,30,34,34,2108,292,no,pass
+A301906,equal,ha,0 2 3,row,2,5,,stated,5,6,7,14,7,no,pass
+A301906,equal,ha,0 2 3,row,3,30,31,stated,30,32,32,62,31,no,pass
+A301951,equal,ha,1 2 3,column,2,2,,stated,2,3,4,12,3,no,pass
+A301951,equal,ha,1 2 3,column,3,3,,stated,3,4,5,48,5,no,pass
+A301951,equal,ha,1 2 3,column,4,6,,stated,6,7,8,192,11,no,pass
+A301951,equal,ha,1 2 3,column,5,13,15,stated,13,16,16,768,30,no,pass
+A301951,equal,ha,1 2 3,column,6,26,28,stated,26,29,29,3072,88,no,pass
+A301951,equal,ha,1 2 3,column,7,43,47,stated,43,48,48,12288,264,no,pass
+A301951,equal,ha,1 2 3,row,2,4,6,stated,4,7,7,16,6,no,pass
+A301951,equal,ha,1 2 3,row,3,10,12,stated,10,13,13,64,24,no,pass
+A301951,equal,ha,1 2 3,row,4,36,40,stated,36,41,41,256,96,no,pass
+A301964,equal,ha,0 1 4,column,2,2,,stated,2,3,4,12,3,no,pass
+A301964,equal,ha,0 1 4,column,3,3,,stated,3,4,5,32,5,no,pass
+A301964,equal,ha,0 1 4,column,4,3,4,stated,3,5,5,80,9,no,pass
+A301964,equal,ha,0 1 4,column,5,6,8,stated,6,9,9,204,16,no,pass
+A301964,equal,ha,0 1 4,column,6,11,12,stated,11,13,13,520,34,no,pass
+A301964,equal,ha,0 1 4,column,7,14,17,stated,14,18,18,1324,69,no,pass
+A301964,equal,ha,0 1 4,row,2,3,5,stated,3,6,6,11,6,no,pass
+A301964,equal,ha,0 1 4,row,3,4,6,stated,4,7,7,33,10,no,pass
+A301964,equal,ha,0 1 4,row,4,7,9,stated,7,10,10,104,23,no,pass
+A301964,equal,ha,0 1 4,row,5,14,17,stated,14,18,18,308,51,no,pass
+A301964,equal,ha,0 1 4,row,6,27,32,stated,27,33,33,923,122,no,pass
+A301964,equal,ha,0 1 4,row,7,47,52,stated,47,53,53,2725,283,no,pass
+A301999,equal,ha,1 2 4,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A301999,equal,ha,1 2 4,column,2,2,,stated,2,3,4,12,3,yes,pass
+A301999,equal,ha,1 2 4,column,3,3,,stated,3,4,5,48,7,yes,pass
+A301999,equal,ha,1 2 4,column,4,3,,stated,3,4,5,152,17,yes,pass
+A301999,equal,ha,1 2 4,column,5,11,12,stated,11,13,13,692,64,no,pass
+A301999,equal,ha,1 2 4,column,6,32,33,stated,32,34,34,2748,233,no,pass
+A301999,equal,ha,1 2 4,column,7,52,54,stated,52,55,55,10932,883,no,pass
+A301999,equal,ha,1 2 4,row,1,2,,stated,2,3,4,4,2,yes,pass
+A301999,equal,ha,1 2 4,row,2,3,,stated,3,4,5,16,8,yes,pass
+A301999,equal,ha,1 2 4,row,3,20,,stated,20,21,22,64,32,no,pass
+A302010,equal,ha,0 1 2 3,column,2,1,,stated,1,2,3,16,1,no,pass
+A302010,equal,ha,0 1 2 3,column,3,2,,stated,2,3,4,64,2,no,pass
+A302010,equal,ha,0 1 2 3,column,4,4,,stated,4,5,6,256,5,no,pass
+A302010,equal,ha,0 1 2 3,column,5,6,,stated,6,7,8,1024,11,no,pass
+A302010,equal,ha,0 1 2 3,column,6,10,12,stated,10,13,13,4096,29,no,pass
+A302010,equal,ha,0 1 2 3,column,7,17,19,stated,17,20,20,16384,76,no,pass
+A302010,equal,ha,0 1 2 3,row,2,,,new,1,2,3,16,1,no,pass
+A302010,equal,ha,0 1 2 3,row,3,,,new,2,3,4,64,4,no,pass
+A302010,equal,ha,0 1 2 3,row,4,,,new,4,7,7,256,14,no,pass
+A302010,equal,ha,0 1 2 3,row,5,,,new,12,16,16,1024,48,no,pass
+A302010,equal,ha,0 1 2 3,row,6,,,new,32,37,37,4096,164,no,pass
+A302069,equal,ha,0 1 2 4,column,1,1,,stated,1,2,3,4,1,yes,pass
+A302069,equal,ha,0 1 2 4,column,2,1,,stated,1,2,3,16,1,yes,pass
+A302069,equal,ha,0 1 2 4,column,3,2,3,stated,2,4,4,64,4,yes,pass
+A302069,equal,ha,0 1 2 4,column,4,5,6,stated,5,7,7,256,16,yes,pass
+A302069,equal,ha,0 1 2 4,column,5,11,13,stated,11,14,14,1024,53,no,pass
+A302069,equal,ha,0 1 2 4,column,6,25,27,stated,25,28,28,4096,181,no,pass
+A302069,equal,ha,0 1 2 4,column,7,53,56,stated,53,57,57,16384,627,no,pass
+A302069,equal,ha,0 1 2 4,row,1,1,,stated,1,2,3,4,1,yes,pass
+A302069,equal,ha,0 1 2 4,row,2,4,6,stated,4,7,7,16,6,yes,pass
+A302069,equal,ha,0 1 2 4,row,3,15,18,stated,15,19,19,64,24,no,pass
+A302069,equal,ha,0 1 2 4,row,4,53,58,stated,53,59,59,256,96,no,pass
+A302081,equal,ha,0 1 3 4,column,2,2,,stated,2,3,4,12,3,no,pass
+A302081,equal,ha,0 1 3 4,column,3,3,,stated,3,4,5,48,7,no,pass
+A302081,equal,ha,0 1 3 4,column,4,8,,stated,8,9,10,160,18,no,pass
+A302081,equal,ha,0 1 3 4,column,5,7,9,stated,7,10,10,600,51,no,pass
+A302081,equal,ha,0 1 3 4,column,6,32,33,stated,32,34,34,2476,189,no,pass
+A302081,equal,ha,0 1 3 4,column,7,52,54,stated,52,55,55,9904,699,no,pass
+A302081,equal,ha,0 1 3 4,row,2,7,,stated,7,8,9,14,7,no,pass
+A302081,equal,ha,0 1 3 4,row,3,26,27,stated,26,28,28,64,32,no,pass
+A302081,equal,ha,0 1 3 4,row,4,92,93,stated,92,94,94,254,127,no,pass
+A302081,equal,ha,0 1 3 4,row,5,,,new,382,384,384,1024,512,no,pass
+A302081,equal,ha,0 1 3 4,row,6,,,new,1524,1526,1526,4094,2047,no,pass
+A302150,equal,ha,0 2 3 4,column,2,1,,stated,1,2,3,2,2,no,pass
+A302150,equal,ha,0 2 3 4,column,3,3,,stated,3,4,5,16,5,no,pass
+A302150,equal,ha,0 2 3 4,column,4,2,3,stated,2,4,4,36,6,no,pass
+A302150,equal,ha,0 2 3 4,column,5,12,,stated,12,13,14,192,36,no,pass
+A302150,equal,ha,0 2 3 4,column,6,7,9,stated,7,10,10,644,59,no,pass
+A302150,equal,ha,0 2 3 4,column,7,51,54,stated,51,55,55,2816,279,no,pass
+A302150,equal,ha,0 2 3 4,row,2,5,,stated,5,6,7,14,7,no,pass
+A302150,equal,ha,0 2 3 4,row,3,25,27,stated,25,28,28,62,29,no,pass
+A302150,equal,ha,0 2 3 4,row,4,85,89,stated,85,90,90,254,117,no,pass
+A302163,equal,hda,0 1 3,column,2,5,,stated,5,6,7,14,5,no,pass
+A302163,equal,hda,0 1 3,column,3,7,11,stated,7,12,12,40,13,no,pass
+A302163,equal,hda,0 1 3,column,4,15,19,stated,15,20,20,89,21,no,pass
+A302163,equal,hda,0 1 3,column,5,12,15,stated,12,16,16,180,26,no,pass
+A302163,equal,hda,0 1 3,column,6,15,26,stated,15,27,27,406,52,no,pass
+A302163,equal,hda,0 1 3,column,7,27,39,stated,27,40,40,899,82,no,pass
+A302163,equal,hda,0 1 3,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302163,equal,hda,0 1 3,row,3,4,6,stated,4,7,7,35,10,no,pass
+A302163,equal,hda,0 1 3,row,4,22,23,stated,22,24,24,117,32,no,pass
+A302163,equal,hda,0 1 3,row,5,36,40,stated,36,41,41,380,61,no,pass
+A302163,equal,hda,0 1 3,row,6,35,45,stated,35,46,46,642,78,no,pass
+A302163,equal,hda,0 1 3,row,7,80,89,stated,80,90,90,1658,175,no,pass
+A302212,equal,hda,0 2 3,column,2,5,,stated,5,6,7,13,5,no,pass
+A302212,equal,hda,0 2 3,column,3,9,,stated,9,10,11,36,10,no,pass
+A302212,equal,hda,0 2 3,column,4,28,32,stated,28,33,33,145,34,no,pass
+A302212,equal,hda,0 2 3,column,5,37,41,stated,37,42,42,457,63,no,pass
+A302212,equal,hda,0 2 3,row,2,4,5,stated,4,6,6,12,4,no,pass
+A302212,equal,hda,0 2 3,row,3,19,20,stated,19,21,21,64,20,no,pass
+A302212,equal,hda,0 2 3,row,4,61,62,stated,61,63,63,248,67,no,pass
+A302224,equal,hda,1 2 3,column,2,4,,stated,4,5,6,16,4,no,pass
+A302224,equal,hda,1 2 3,column,3,11,,stated,11,12,13,60,14,no,pass
+A302224,equal,hda,1 2 3,column,4,30,34,stated,30,35,35,226,45,no,pass
+A302224,equal,hda,1 2 3,column,5,92,97,stated,92,98,98,846,143,no,pass
+A302224,equal,hda,1 2 3,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302224,equal,hda,1 2 3,row,3,15,17,stated,15,18,18,64,18,no,pass
+A302224,equal,hda,1 2 3,row,4,54,58,stated,54,59,59,256,67,no,pass
+A302265,equal,hda,0 1 2 3,column,2,,,new,1,2,3,16,1,no,pass
+A302265,equal,hda,0 1 2 3,column,3,5,6,stated,5,7,7,60,8,no,pass
+A302265,equal,hda,0 1 2 3,column,4,17,18,stated,17,19,19,226,28,no,pass
+A302265,equal,hda,0 1 2 3,column,5,70,71,stated,70,72,72,846,107,no,pass
+A302265,equal,hda,0 1 2 3,column,6,,,new,262,266,266,3171,405,no,pass
+A302265,equal,hda,0 1 2 3,row,2,,,new,4,5,6,16,4,no,pass
+A302265,equal,hda,0 1 2 3,row,3,,,new,12,14,14,64,14,no,pass
+A302265,equal,hda,0 1 2 3,row,4,,,new,44,46,46,256,53,no,pass
+A302265,equal,hda,0 1 2 3,row,5,,,new,191,194,194,1024,228,no,pass
+A302265,equal,hda,0 1 2 3,row,6,,,new,824,826,826,4096,932,no,pass
+A302278,equal,hda,1 2 4,column,2,4,,stated,4,5,6,16,6,no,pass
+A302278,equal,hda,1 2 4,column,3,18,,stated,18,19,20,64,18,no,pass
+A302278,equal,hda,1 2 4,column,4,72,73,stated,72,74,74,256,72,no,pass
+A302278,equal,hda,1 2 4,row,2,4,5,stated,4,6,6,16,5,no,pass
+A302278,equal,hda,1 2 4,row,3,16,18,stated,16,19,19,58,18,no,pass
+A302278,equal,hda,1 2 4,row,4,64,66,stated,64,67,67,243,68,no,pass
+A302309,equal,hda,0 1 3 4,column,2,5,,stated,5,6,7,14,5,no,pass
+A302309,equal,hda,0 1 3 4,column,3,13,16,stated,13,17,17,52,16,no,pass
+A302309,equal,hda,0 1 3 4,column,4,60,61,stated,60,62,62,240,65,no,pass
+A302309,equal,hda,0 1 3 4,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302309,equal,hda,0 1 3 4,row,3,15,16,stated,15,17,17,56,16,no,pass
+A302309,equal,hda,0 1 3 4,row,4,61,64,stated,61,65,65,248,69,no,pass
+A302322,equal,hda,0 1 2 4,column,2,4,,stated,4,5,6,16,4,no,pass
+A302322,equal,hda,0 1 2 4,column,3,14,,stated,14,15,16,64,15,no,pass
+A302322,equal,hda,0 1 2 4,column,4,48,49,stated,48,50,50,256,55,no,pass
+A302322,equal,hda,0 1 2 4,row,2,3,4,stated,3,5,5,16,5,no,pass
+A302322,equal,hda,0 1 2 4,row,3,14,15,stated,14,16,16,60,16,no,pass
+A302322,equal,hda,0 1 2 4,row,4,57,58,stated,57,59,59,243,64,no,pass
+A302367,equal,hda,0 2 3 4,column,1,1,,stated,1,2,3,4,1,yes,pass
+A302367,equal,hda,0 2 3 4,column,2,5,,stated,5,6,7,13,5,yes,pass
+A302367,equal,hda,0 2 3 4,column,3,12,,stated,12,13,14,48,14,no,pass
+A302367,equal,hda,0 2 3 4,column,4,50,53,stated,50,54,54,243,55,no,pass
+A302367,equal,hda,0 2 3 4,column,5,,,new,110,115,115,865,159,no,pass
+A302367,equal,hda,0 2 3 4,row,1,1,,stated,1,2,3,2,1,yes,pass
+A302367,equal,hda,0 2 3 4,row,2,4,,stated,4,5,6,12,4,yes,pass
+A302367,equal,hda,0 2 3 4,row,3,16,18,stated,16,19,19,64,19,no,pass
+A302367,equal,hda,0 2 3 4,row,4,63,66,stated,63,67,67,256,72,no,pass
+A302381,equal,hda,1 2 3 4,column,2,4,,stated,4,5,6,16,4,no,pass
+A302381,equal,hda,1 2 3 4,column,3,11,,stated,11,12,13,64,11,no,pass
+A302381,equal,hda,1 2 3 4,column,4,26,,stated,26,27,28,256,29,no,pass
+A302381,equal,hda,1 2 3 4,column,5,84,86,stated,84,87,87,1024,105,no,pass
+A302381,equal,hda,1 2 3 4,row,2,4,5,stated,4,6,6,16,4,no,pass
+A302381,equal,hda,1 2 3 4,row,3,14,15,stated,14,16,16,64,15,no,pass
+A302381,equal,hda,1 2 3 4,row,4,42,43,stated,42,44,44,256,56,no,pass
+A302415,equal,hda,0 1 2 5,column,2,4,,stated,4,5,6,16,4,no,pass
+A302415,equal,hda,0 1 2 5,column,3,13,,stated,13,14,15,64,15,no,pass
+A302415,equal,hda,0 1 2 5,column,4,31,33,stated,31,34,34,211,39,no,pass
+A302415,equal,hda,0 1 2 5,column,5,66,73,stated,66,74,74,642,99,no,pass
+A302415,equal,hda,0 1 2 5,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302415,equal,hda,0 1 2 5,row,3,5,9,stated,5,10,10,48,10,no,pass
+A302415,equal,hda,0 1 2 5,row,4,16,21,stated,16,22,22,176,29,no,pass
+A302415,equal,hda,0 1 2 5,row,5,31,39,stated,31,40,40,657,82,no,pass
+A302415,equal,hda,0 1 2 5,row,6,79,86,stated,79,87,87,2304,207,no,pass
+A302427,equal,hda,0 1 3 5,column,2,5,,stated,5,6,7,14,5,no,pass
+A302427,equal,hda,0 1 3 5,column,3,4,9,stated,4,10,10,44,11,no,pass
+A302427,equal,hda,0 1 3 5,column,4,42,43,stated,42,44,44,144,42,no,pass
+A302427,equal,hda,0 1 3 5,column,5,21,24,stated,21,25,25,288,38,no,pass
+A302427,equal,hda,0 1 3 5,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302427,equal,hda,0 1 3 5,row,3,18,19,stated,18,20,20,52,18,no,pass
+A302427,equal,hda,0 1 3 5,row,4,68,69,stated,68,70,70,256,70,no,pass
+A302460,equal,hda,0 2 3 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A302460,equal,hda,0 2 3 5,column,2,5,,stated,5,6,7,13,5,yes,pass
+A302460,equal,hda,0 2 3 5,column,3,12,,stated,12,13,14,48,14,no,pass
+A302460,equal,hda,0 2 3 5,column,4,71,72,stated,71,73,73,254,71,no,pass
+A302460,equal,hda,0 2 3 5,column,5,,,new,126,129,129,806,152,no,pass
+A302460,equal,hda,0 2 3 5,row,1,1,,stated,1,2,3,2,1,yes,pass
+A302460,equal,hda,0 2 3 5,row,2,4,5,stated,4,6,6,12,4,yes,pass
+A302460,equal,hda,0 2 3 5,row,3,19,20,stated,19,21,21,64,20,no,pass
+A302460,equal,hda,0 2 3 5,row,4,71,72,stated,71,73,73,256,72,no,pass
+A302472,equal,hda,1 2 3 5,column,2,4,,stated,4,5,6,16,4,no,pass
+A302472,equal,hda,1 2 3 5,column,3,14,,stated,14,15,16,64,15,no,pass
+A302472,equal,hda,1 2 3 5,column,4,43,44,stated,43,45,45,256,52,no,pass
+A302472,equal,hda,1 2 3 5,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302472,equal,hda,1 2 3 5,row,3,19,21,stated,19,22,22,64,20,no,pass
+A302472,equal,hda,1 2 3 5,row,4,63,66,stated,63,67,67,256,72,no,pass
+A302515,equal,hda,0 1 4 5,column,2,3,,stated,3,4,5,10,4,no,pass
+A302515,equal,hda,0 1 4 5,column,3,4,7,stated,4,8,8,22,7,no,pass
+A302515,equal,hda,0 1 4 5,column,4,7,10,stated,7,11,11,46,11,no,pass
+A302515,equal,hda,0 1 4 5,column,5,9,11,stated,9,12,12,85,13,no,pass
+A302515,equal,hda,0 1 4 5,column,6,8,12,stated,8,13,13,180,22,no,pass
+A302515,equal,hda,0 1 4 5,column,7,15,21,stated,15,22,22,390,37,no,pass
+A302515,equal,hda,0 1 4 5,row,2,3,5,stated,3,6,6,12,4,no,pass
+A302515,equal,hda,0 1 4 5,row,3,4,7,stated,4,8,8,30,8,no,pass
+A302515,equal,hda,0 1 4 5,row,4,7,10,stated,7,11,11,66,14,no,pass
+A302515,equal,hda,0 1 4 5,row,5,13,17,stated,13,18,18,162,28,no,pass
+A302515,equal,hda,0 1 4 5,row,6,23,29,stated,23,30,30,365,51,no,pass
+A302515,equal,hda,0 1 4 5,row,7,50,55,stated,50,56,56,832,95,no,pass
+A302528,equal,hda,1 2 4 5,column,2,4,,stated,4,5,6,16,6,no,pass
+A302528,equal,hda,1 2 4 5,column,3,18,,stated,18,19,20,64,18,no,pass
+A302528,equal,hda,1 2 4 5,column,4,72,,stated,72,73,74,256,72,no,pass
+A302528,equal,hda,1 2 4 5,row,2,4,5,stated,4,6,6,16,5,no,pass
+A302528,equal,hda,1 2 4 5,row,3,15,17,stated,15,18,18,60,18,no,pass
+A302528,equal,hda,1 2 4 5,row,4,68,69,stated,68,70,70,256,72,no,pass
+A302623,equal,hda,0 1 2 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A302623,equal,hda,0 1 2 6,column,3,9,11,stated,9,12,12,44,11,no,pass
+A302623,equal,hda,0 1 2 6,column,4,8,10,stated,8,11,11,119,18,no,pass
+A302623,equal,hda,0 1 2 6,column,5,15,20,stated,15,21,21,334,34,no,pass
+A302623,equal,hda,0 1 2 6,column,6,21,27,stated,21,28,28,937,64,no,pass
+A302623,equal,hda,0 1 2 6,column,7,35,43,stated,35,44,44,2639,128,no,pass
+A302623,equal,hda,0 1 2 6,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302623,equal,hda,0 1 2 6,row,3,4,8,stated,4,9,9,45,10,no,pass
+A302623,equal,hda,0 1 2 6,row,4,8,11,stated,8,12,12,147,20,no,pass
+A302623,equal,hda,0 1 2 6,row,5,16,21,stated,16,22,22,508,40,no,pass
+A302623,equal,hda,0 1 2 6,row,6,29,35,stated,29,36,36,1701,84,no,pass
+A302623,equal,hda,0 1 2 6,row,7,51,62,stated,51,63,63,5764,193,no,pass
+A302635,equal,hda,0 1 3 6,column,2,5,,stated,5,6,7,14,5,no,pass
+A302635,equal,hda,0 1 3 6,column,3,9,13,stated,9,14,14,42,14,no,pass
+A302635,equal,hda,0 1 3 6,column,4,21,25,stated,21,26,26,101,27,no,pass
+A302635,equal,hda,0 1 3 6,column,5,29,32,stated,29,33,33,218,41,no,pass
+A302635,equal,hda,0 1 3 6,column,6,54,65,stated,54,66,66,544,88,no,pass
+A302635,equal,hda,0 1 3 6,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302635,equal,hda,0 1 3 6,row,3,5,7,stated,5,8,8,36,10,no,pass
+A302635,equal,hda,0 1 3 6,row,4,22,23,stated,22,24,24,125,32,no,pass
+A302635,equal,hda,0 1 3 6,row,5,63,64,stated,63,65,65,464,87,no,pass
+A302635,equal,hda,0 1 3 6,row,6,81,86,stated,81,87,87,899,136,no,pass
+A302670,equal,hda,1 2 3 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A302670,equal,hda,1 2 3 6,column,3,14,,stated,14,15,16,64,15,no,pass
+A302670,equal,hda,1 2 3 6,column,4,32,35,stated,32,36,36,238,48,no,pass
+A302670,equal,hda,1 2 3 6,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302670,equal,hda,1 2 3 6,row,3,15,17,stated,15,18,18,64,18,no,pass
+A302670,equal,hda,1 2 3 6,row,4,54,58,stated,54,59,59,256,67,no,pass
+A302680,equal,hda,0 1 4 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A302680,equal,hda,0 1 4 6,column,2,3,,stated,3,4,5,10,4,yes,pass
+A302680,equal,hda,0 1 4 6,column,3,2,5,stated,2,6,6,22,7,yes,pass
+A302680,equal,hda,0 1 4 6,column,4,4,8,stated,4,9,9,40,10,yes,pass
+A302680,equal,hda,0 1 4 6,column,5,5,10,stated,5,11,11,43,11,yes,pass
+A302680,equal,hda,0 1 4 6,column,6,6,12,stated,6,13,13,91,16,yes,pass
+A302680,equal,hda,0 1 4 6,column,7,12,19,stated,12,20,20,186,27,no,pass
+A302680,equal,hda,0 1 4 6,row,1,2,,stated,2,3,4,4,2,yes,pass
+A302680,equal,hda,0 1 4 6,row,2,3,5,stated,3,6,6,12,4,yes,pass
+A302680,equal,hda,0 1 4 6,row,3,4,7,stated,4,8,8,26,8,yes,pass
+A302680,equal,hda,0 1 4 6,row,4,7,11,stated,7,12,12,56,13,yes,pass
+A302680,equal,hda,0 1 4 6,row,5,11,16,stated,11,17,17,119,21,no,pass
+A302680,equal,hda,0 1 4 6,row,6,17,23,stated,17,24,24,250,34,no,pass
+A302680,equal,hda,0 1 4 6,row,7,31,38,stated,31,39,39,524,59,no,pass
+A302728,equal,hda,1 2 4 6,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A302728,equal,hda,1 2 4 6,column,2,4,,stated,4,5,6,16,6,yes,pass
+A302728,equal,hda,1 2 4 6,column,3,16,,stated,16,17,18,64,16,no,pass
+A302728,equal,hda,1 2 4 6,column,4,72,73,stated,72,74,74,256,72,no,pass
+A302728,equal,hda,1 2 4 6,column,5,,,new,109,113,113,902,147,no,pass
+A302728,equal,hda,1 2 4 6,row,1,2,,stated,2,3,4,4,2,yes,pass
+A302728,equal,hda,1 2 4 6,row,2,4,5,stated,4,6,6,16,5,yes,pass
+A302728,equal,hda,1 2 4 6,row,3,16,18,stated,16,19,19,58,18,no,pass
+A302728,equal,hda,1 2 4 6,row,4,68,69,stated,68,70,70,249,71,no,pass
+A302736,equal,hda,0 1 2 3 4,column,3,5,,stated,5,6,7,64,5,no,pass
+A302741,equal,hda,0 1 2 3 4,column,2,1,,stated,1,2,3,16,1,no,pass
+A302741,equal,hda,0 1 2 3 4,column,3,5,,stated,5,6,7,64,5,no,pass
+A302741,equal,hda,0 1 2 3 4,column,4,15,,stated,15,16,17,256,17,no,pass
+A302741,equal,hda,0 1 2 3 4,column,5,46,,stated,46,47,48,1024,62,no,pass
+A302741,equal,hda,0 1 2 3 4,row,2,1,,stated,1,2,3,16,1,no,pass
+A302741,equal,hda,0 1 2 3 4,row,3,7,8,stated,7,9,9,64,8,no,pass
+A302741,equal,hda,0 1 2 3 4,row,4,15,16,stated,15,17,17,256,22,no,pass
+A302741,equal,hda,0 1 2 3 4,row,5,64,65,stated,64,66,66,1024,122,no,pass
+A302808,equal,hda,0 1 2 3 5,column,3,4,6,stated,4,7,7,64,8,no,pass
+A302808,equal,hda,0 1 2 3 5,column,4,18,20,stated,18,21,21,256,31,no,pass
+A302808,equal,hda,0 1 2 3 5,column,5,90,92,stated,90,93,93,1024,142,no,pass
+A302808,equal,hda,0 1 2 3 5,row,2,4,,stated,4,5,6,16,4,no,pass
+A302808,equal,hda,0 1 2 3 5,row,3,13,15,stated,13,16,16,64,16,no,pass
+A302808,equal,hda,0 1 2 3 5,row,4,48,50,stated,48,51,51,256,61,no,pass
+A302820,equal,hda,0 1 2 4 5,column,2,4,,stated,4,5,6,16,4,no,pass
+A302820,equal,hda,0 1 2 4 5,column,3,14,,stated,14,15,16,64,15,no,pass
+A302820,equal,hda,0 1 2 4 5,column,4,49,51,stated,49,52,52,256,56,no,pass
+A302820,equal,hda,0 1 2 4 5,row,2,3,4,stated,3,5,5,16,5,no,pass
+A302820,equal,hda,0 1 2 4 5,row,3,15,16,stated,15,17,17,62,16,no,pass
+A302820,equal,hda,0 1 2 4 5,row,4,67,68,stated,67,69,69,256,68,no,pass
+A302877,equal,hda,0 1 3 4 5,column,2,5,,stated,5,6,7,14,5,no,pass
+A302877,equal,hda,0 1 3 4 5,column,3,13,16,stated,13,17,17,52,16,no,pass
+A302877,equal,hda,0 1 3 4 5,column,4,56,59,stated,56,60,60,254,62,no,pass
+A302877,equal,hda,0 1 3 4 5,row,2,5,6,stated,5,7,7,16,5,no,pass
+A302877,equal,hda,0 1 3 4 5,row,3,20,21,stated,20,22,22,64,20,no,pass
+A302877,equal,hda,0 1 3 4 5,row,4,60,64,stated,60,65,65,256,72,no,pass
+A302889,equal,hda,0 2 3 4 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A302889,equal,hda,0 2 3 4 5,column,2,5,,stated,5,6,7,13,5,yes,pass
+A302889,equal,hda,0 2 3 4 5,column,3,10,,stated,10,11,12,48,12,no,pass
+A302889,equal,hda,0 2 3 4 5,column,4,35,37,stated,35,38,38,255,42,no,pass
+A302889,equal,hda,0 2 3 4 5,column,5,,,new,102,105,105,949,125,no,pass
+A302889,equal,hda,0 2 3 4 5,row,1,1,,stated,1,2,3,2,1,yes,pass
+A302889,equal,hda,0 2 3 4 5,row,2,4,,stated,4,5,6,12,4,yes,pass
+A302889,equal,hda,0 2 3 4 5,row,3,16,17,stated,16,18,18,64,18,no,pass
+A302889,equal,hda,0 2 3 4 5,row,4,51,54,stated,51,55,55,256,64,no,pass
+A302953,equal,hda,1 2 3 4 5,column,2,4,,stated,4,5,6,16,4,no,pass
+A302953,equal,hda,1 2 3 4 5,column,3,8,,stated,8,9,10,64,8,no,pass
+A302953,equal,hda,1 2 3 4 5,column,4,13,,stated,13,14,15,256,14,no,pass
+A302953,equal,hda,1 2 3 4 5,column,5,43,44,stated,43,45,45,1024,48,no,pass
+A302953,equal,hda,1 2 3 4 5,row,2,4,5,stated,4,6,6,16,4,no,pass
+A302953,equal,hda,1 2 3 4 5,row,3,7,9,stated,7,10,10,64,11,no,pass
+A302953,equal,hda,1 2 3 4 5,row,4,24,25,stated,24,26,26,256,32,no,pass
+A302953,equal,hda,1 2 3 4 5,row,5,73,74,stated,73,75,75,1024,113,no,pass
+A302965,equal,hda,0 1 2 3 6,column,2,1,,stated,1,2,3,16,1,no,pass
+A302965,equal,hda,0 1 2 3 6,column,3,5,6,stated,5,7,7,64,8,no,pass
+A302965,equal,hda,0 1 2 3 6,column,4,19,20,stated,19,21,21,254,32,no,pass
+A302965,equal,hda,0 1 2 3 6,column,5,80,81,stated,80,82,82,978,128,no,pass
+A302965,equal,hda,0 1 2 3 6,column,6,,,new,285,289,289,3767,473,no,pass
+A302965,equal,hda,0 1 2 3 6,row,2,,,new,4,5,6,16,4,no,pass
+A302965,equal,hda,0 1 2 3 6,row,3,,,new,12,14,14,64,14,no,pass
+A302965,equal,hda,0 1 2 3 6,row,4,,,new,44,46,46,256,52,no,pass
+A302965,equal,hda,0 1 2 3 6,row,5,,,new,189,193,193,1024,228,no,pass
+A302965,equal,hda,0 1 2 3 6,row,6,,,new,822,824,824,4096,931,no,pass
+A303016,equal,hda,0 1 2 4 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A303016,equal,hda,0 1 2 4 6,column,3,10,,stated,10,11,12,64,12,no,pass
+A303016,equal,hda,0 1 2 4 6,column,4,43,44,stated,43,45,45,256,51,no,pass
+A303016,equal,hda,0 1 2 4 6,row,2,3,4,stated,3,5,5,16,5,no,pass
+A303016,equal,hda,0 1 2 4 6,row,3,15,16,stated,15,17,17,60,16,no,pass
+A303016,equal,hda,0 1 2 4 6,row,4,62,64,stated,62,65,65,249,67,no,pass
+A303040,equal,hda,0 1 3 4 6,column,2,5,,stated,5,6,7,14,5,no,pass
+A303040,equal,hda,0 1 3 4 6,column,3,13,16,stated,13,17,17,52,16,no,pass
+A303040,equal,hda,0 1 3 4 6,column,4,70,,stated,70,71,72,252,70,no,pass
+A303040,equal,hda,0 1 3 4 6,row,2,5,6,stated,5,7,7,16,5,no,pass
+A303040,equal,hda,0 1 3 4 6,row,3,11,12,stated,11,13,13,56,16,no,pass
+A303040,equal,hda,0 1 3 4 6,row,4,61,62,stated,61,63,63,248,69,no,pass
+A303084,equal,hda,0 2 3 4 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A303084,equal,hda,0 2 3 4 6,column,2,5,,stated,5,6,7,13,5,yes,pass
+A303084,equal,hda,0 2 3 4 6,column,3,11,,stated,11,12,13,48,14,no,pass
+A303084,equal,hda,0 2 3 4 6,column,4,56,57,stated,56,58,58,255,57,no,pass
+A303084,equal,hda,0 2 3 4 6,column,5,,,new,139,142,142,896,175,no,pass
+A303084,equal,hda,0 2 3 4 6,row,1,1,,stated,1,2,3,2,1,yes,pass
+A303084,equal,hda,0 2 3 4 6,row,2,4,,stated,4,5,6,12,4,yes,pass
+A303084,equal,hda,0 2 3 4 6,row,3,17,18,stated,17,19,19,64,19,no,pass
+A303084,equal,hda,0 2 3 4 6,row,4,67,68,stated,67,69,69,256,72,no,pass
+A303102,equal,hda,1 2 3 4 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A303102,equal,hda,1 2 3 4 6,column,3,11,,stated,11,12,13,64,11,no,pass
+A303102,equal,hda,1 2 3 4 6,column,4,26,,stated,26,27,28,256,29,no,pass
+A303102,equal,hda,1 2 3 4 6,column,5,90,91,stated,90,92,92,1024,110,no,pass
+A303102,equal,hda,1 2 3 4 6,row,2,4,5,stated,4,6,6,16,4,no,pass
+A303102,equal,hda,1 2 3 4 6,row,3,14,15,stated,14,16,16,64,15,no,pass
+A303102,equal,hda,1 2 3 4 6,row,4,42,43,stated,42,44,44,256,56,no,pass
+A303182,equal,hda,0 1 2 5 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A303182,equal,hda,0 1 2 5 6,column,3,13,,stated,13,14,15,64,15,no,pass
+A303182,equal,hda,0 1 2 5 6,column,4,31,33,stated,31,34,34,211,39,no,pass
+A303182,equal,hda,0 1 2 5 6,column,5,66,73,stated,66,74,74,642,99,no,pass
+A303182,equal,hda,0 1 2 5 6,row,2,5,6,stated,5,7,7,16,5,no,pass
+A303182,equal,hda,0 1 2 5 6,row,3,5,9,stated,5,10,10,48,10,no,pass
+A303182,equal,hda,0 1 2 5 6,row,4,17,22,stated,17,23,23,178,29,no,pass
+A303182,equal,hda,0 1 2 5 6,row,5,34,40,stated,34,41,41,665,86,no,pass
+A303182,equal,hda,0 1 2 5 6,row,6,84,90,stated,84,91,91,2368,225,no,pass
+A303197,equal,hda,0 1 3 5 6,column,2,5,,stated,5,6,7,14,5,no,pass
+A303197,equal,hda,0 1 3 5 6,column,3,7,11,stated,7,12,12,44,13,no,pass
+A303197,equal,hda,0 1 3 5 6,column,4,42,43,stated,42,44,44,144,42,no,pass
+A303197,equal,hda,0 1 3 5 6,column,5,33,37,stated,33,38,38,304,47,no,pass
+A303197,equal,hda,0 1 3 5 6,row,2,5,6,stated,5,7,7,16,5,no,pass
+A303197,equal,hda,0 1 3 5 6,row,3,18,19,stated,18,20,20,52,18,no,pass
+A303197,equal,hda,0 1 3 5 6,row,4,70,71,stated,70,72,72,256,70,no,pass
+A303242,equal,hda,0 2 3 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A303242,equal,hda,0 2 3 5 6,column,2,5,,stated,5,6,7,13,5,yes,pass
+A303242,equal,hda,0 2 3 5 6,column,3,13,,stated,13,14,15,48,14,no,pass
+A303242,equal,hda,0 2 3 5 6,column,4,71,72,stated,71,73,73,254,71,no,pass
+A303242,equal,hda,0 2 3 5 6,column,5,,,new,128,131,131,822,154,no,pass
+A303242,equal,hda,0 2 3 5 6,row,1,1,,stated,1,2,3,2,1,yes,pass
+A303242,equal,hda,0 2 3 5 6,row,2,4,5,stated,4,6,6,12,4,yes,pass
+A303242,equal,hda,0 2 3 5 6,row,3,20,,stated,20,21,22,64,20,no,pass
+A303242,equal,hda,0 2 3 5 6,row,4,67,68,stated,67,69,69,256,72,no,pass
+A303254,equal,hda,1 2 3 5 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A303254,equal,hda,1 2 3 5 6,column,3,14,,stated,14,15,16,64,15,no,pass
+A303254,equal,hda,1 2 3 5 6,column,4,43,44,stated,43,45,45,256,52,no,pass
+A303254,equal,hda,1 2 3 5 6,row,2,5,6,stated,5,7,7,16,5,no,pass
+A303254,equal,hda,1 2 3 5 6,row,3,19,21,stated,19,22,22,64,20,no,pass
+A303254,equal,hda,1 2 3 5 6,row,4,63,66,stated,63,67,67,256,72,no,pass
+A303314,equal,hda,0 1 4 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A303314,equal,hda,0 1 4 5 6,column,2,3,,stated,3,4,5,10,4,yes,pass
+A303314,equal,hda,0 1 4 5 6,column,3,4,7,stated,4,8,8,22,7,yes,pass
+A303314,equal,hda,0 1 4 5 6,column,4,7,10,stated,7,11,11,46,11,yes,pass
+A303314,equal,hda,0 1 4 5 6,column,5,9,12,stated,9,13,13,86,13,yes,pass
+A303314,equal,hda,0 1 4 5 6,column,6,8,11,stated,8,12,12,183,21,no,pass
+A303314,equal,hda,0 1 4 5 6,column,7,20,23,stated,20,24,24,405,38,no,pass
+A303314,equal,hda,0 1 4 5 6,row,1,2,,stated,2,3,4,4,2,yes,pass
+A303314,equal,hda,0 1 4 5 6,row,2,3,5,stated,3,6,6,12,4,yes,pass
+A303314,equal,hda,0 1 4 5 6,row,3,4,7,stated,4,8,8,30,8,yes,pass
+A303314,equal,hda,0 1 4 5 6,row,4,7,11,stated,7,12,12,68,14,yes,pass
+A303314,equal,hda,0 1 4 5 6,row,5,12,16,stated,12,17,17,166,26,no,pass
+A303314,equal,hda,0 1 4 5 6,row,6,23,28,stated,23,29,29,380,46,no,pass
+A303314,equal,hda,0 1 4 5 6,row,7,46,51,stated,46,52,52,895,90,no,pass
+A303325,equal,hda,0 2 4 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A303325,equal,hda,0 2 4 5 6,column,2,2,,stated,2,3,4,5,3,yes,pass
+A303325,equal,hda,0 2 4 5 6,column,3,1,3,stated,1,4,4,28,8,yes,pass
+A303325,equal,hda,0 2 4 5 6,column,4,55,57,stated,55,58,58,220,58,no,pass
+A303325,equal,hda,0 2 4 5 6,column,5,33,35,stated,33,36,36,388,56,no,pass
+A303325,equal,hda,0 2 4 5 6,row,1,1,,stated,1,2,3,2,1,yes,pass
+A303325,equal,hda,0 2 4 5 6,row,2,2,,stated,2,3,4,12,3,yes,pass
+A303325,equal,hda,0 2 4 5 6,row,3,2,,stated,2,3,4,8,3,yes,pass
+A303325,equal,hda,0 2 4 5 6,row,4,18,19,stated,18,20,20,50,20,no,pass
+A303325,equal,hda,0 2 4 5 6,row,5,34,35,stated,34,36,36,280,35,no,pass
+A303410,equal,hda,1 2 4 5 6,column,2,4,,stated,4,5,6,16,6,no,pass
+A303410,equal,hda,1 2 4 5 6,column,3,18,,stated,18,19,20,64,18,no,pass
+A303410,equal,hda,1 2 4 5 6,column,4,72,,stated,72,73,74,256,72,no,pass
+A303410,equal,hda,1 2 4 5 6,row,2,4,5,stated,4,6,6,16,5,no,pass
+A303410,equal,hda,1 2 4 5 6,row,3,15,17,stated,15,18,18,60,18,no,pass
+A303410,equal,hda,1 2 4 5 6,row,4,71,72,stated,71,73,73,256,72,no,pass
+A303416,equal,hda,0 1 2 3 4 5,column,3,3,,stated,3,4,5,64,3,yes,pass
+A303421,equal,hda,0 1 2 3 4 5,column,2,1,,stated,1,2,3,16,1,no,pass
+A303421,equal,hda,0 1 2 3 4 5,column,3,3,,stated,3,4,5,64,3,no,pass
+A303421,equal,hda,0 1 2 3 4 5,column,4,6,,stated,6,7,8,256,7,no,pass
+A303421,equal,hda,0 1 2 3 4 5,column,5,16,,stated,16,17,18,1024,19,no,pass
+A303421,equal,hda,0 1 2 3 4 5,column,6,31,,stated,31,32,33,4096,47,no,pass
+A303421,equal,hda,0 1 2 3 4 5,column,7,58,,stated,58,59,60,16384,119,no,pass
+A303421,equal,hda,0 1 2 3 4 5,row,2,1,,stated,1,2,3,16,1,no,pass
+A303421,equal,hda,0 1 2 3 4 5,row,3,4,,stated,4,5,6,64,4,no,pass
+A303421,equal,hda,0 1 2 3 4 5,row,4,9,,stated,9,10,11,256,9,no,pass
+A303421,equal,hda,0 1 2 3 4 5,row,5,19,,stated,19,20,21,1024,27,no,pass
+A303421,equal,hda,0 1 2 3 4 5,row,6,44,,stated,44,45,46,4096,68,no,pass
+A303456,equal,hda,0 1 2 3 4 6,column,2,1,,stated,1,2,3,16,1,no,pass
+A303456,equal,hda,0 1 2 3 4 6,column,3,5,,stated,5,6,7,64,5,no,pass
+A303456,equal,hda,0 1 2 3 4 6,column,4,15,,stated,15,16,17,256,17,no,pass
+A303456,equal,hda,0 1 2 3 4 6,column,5,47,,stated,47,48,49,1024,65,no,pass
+A303456,equal,hda,0 1 2 3 4 6,column,6,,,new,143,144,145,4096,223,no,pass
+A303456,equal,hda,0 1 2 3 4 6,row,2,,,new,1,2,3,16,1,no,pass
+A303456,equal,hda,0 1 2 3 4 6,row,3,,,new,7,9,9,64,8,no,pass
+A303456,equal,hda,0 1 2 3 4 6,row,4,,,new,15,17,17,256,23,no,pass
+A303456,equal,hda,0 1 2 3 4 6,row,5,,,new,68,70,70,1024,124,no,pass
+A303456,equal,hda,0 1 2 3 4 6,row,6,,,new,267,269,269,4096,499,no,pass
+A303469,equal,hda,0 1 2 3 5 6,column,2,1,,stated,1,2,3,16,1,no,pass
+A303469,equal,hda,0 1 2 3 5 6,column,3,5,6,stated,5,7,7,64,8,no,pass
+A303469,equal,hda,0 1 2 3 5 6,column,4,20,21,stated,20,22,22,256,31,no,pass
+A303469,equal,hda,0 1 2 3 5 6,column,5,93,94,stated,93,95,95,1024,142,no,pass
+A303469,equal,hda,0 1 2 3 5 6,row,2,4,,stated,4,5,6,16,4,no,pass
+A303469,equal,hda,0 1 2 3 5 6,row,3,14,15,stated,14,16,16,64,16,no,pass
+A303469,equal,hda,0 1 2 3 5 6,row,4,49,50,stated,49,51,51,256,61,no,pass
+A303513,equal,hda,0 1 2 4 5 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A303513,equal,hda,0 1 2 4 5 6,column,3,14,,stated,14,15,16,64,15,no,pass
+A303513,equal,hda,0 1 2 4 5 6,column,4,49,51,stated,49,52,52,256,56,no,pass
+A303513,equal,hda,0 1 2 4 5 6,row,2,3,4,stated,3,5,5,16,5,no,pass
+A303513,equal,hda,0 1 2 4 5 6,row,3,15,16,stated,15,17,17,62,16,no,pass
+A303513,equal,hda,0 1 2 4 5 6,row,4,63,65,stated,63,66,66,256,68,no,pass
+A303525,equal,hda,0 1 3 4 5 6,column,2,5,,stated,5,6,7,14,5,no,pass
+A303525,equal,hda,0 1 3 4 5 6,column,3,12,15,stated,12,16,16,52,14,no,pass
+A303525,equal,hda,0 1 3 4 5 6,column,4,47,49,stated,47,50,50,254,55,no,pass
+A303525,equal,hda,0 1 3 4 5 6,row,2,5,6,stated,5,7,7,16,5,no,pass
+A303525,equal,hda,0 1 3 4 5 6,row,3,20,21,stated,20,22,22,64,20,no,pass
+A303525,equal,hda,0 1 3 4 5 6,row,4,58,60,stated,58,61,61,256,65,no,pass
+A303624,equal,hda,0 2 3 4 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A303624,equal,hda,0 2 3 4 5 6,column,2,5,,stated,5,6,7,13,5,yes,pass
+A303624,equal,hda,0 2 3 4 5 6,column,3,6,8,stated,6,9,9,48,10,yes,pass
+A303624,equal,hda,0 2 3 4 5 6,column,4,22,24,stated,22,25,25,255,36,no,pass
+A303624,equal,hda,0 2 3 4 5 6,column,5,62,65,stated,62,66,66,960,99,no,pass
+A303624,equal,hda,0 2 3 4 5 6,row,1,1,,stated,1,2,3,2,1,yes,pass
+A303624,equal,hda,0 2 3 4 5 6,row,2,4,,stated,4,5,6,12,4,yes,pass
+A303624,equal,hda,0 2 3 4 5 6,row,3,16,17,stated,16,18,18,64,18,no,pass
+A303624,equal,hda,0 2 3 4 5 6,row,4,43,44,stated,43,45,45,256,55,no,pass
+A303682,unequal,king,0 1 3,column,1,2,,stated,2,3,4,4,2,yes,pass
+A303682,unequal,king,0 1 3,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A303682,unequal,king,0 1 3,column,3,4,5,stated,4,6,6,20,5,yes,pass
+A303682,unequal,king,0 1 3,column,4,5,8,stated,5,9,9,35,8,yes,pass
+A303682,unequal,king,0 1 3,column,5,6,10,stated,6,11,11,71,11,yes,pass
+A303682,unequal,king,0 1 3,column,6,7,12,stated,7,13,13,132,17,yes,pass
+A303682,unequal,king,0 1 3,column,7,8,14,stated,8,15,15,258,23,yes,pass
+A303690,unequal,king,2 3 4,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A303690,unequal,king,2 3 4,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A303690,unequal,king,2 3 4,column,3,16,18,stated,16,19,19,62,18,no,pass
+A303690,unequal,king,2 3 4,column,4,31,35,stated,31,36,36,189,42,no,pass
+A303690,unequal,king,2 3 4,column,5,93,97,stated,93,98,98,680,124,no,pass
+A303690,unequal,king,2 3 4,column,6,,,new,204,214,214,2263,345,no,pass
+A303719,unequal,king,0 1 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A303719,unequal,king,0 1 5,column,2,3,4,stated,3,5,5,5,3,yes,pass
+A303719,unequal,king,0 1 5,column,3,3,4,stated,3,5,5,7,4,yes,pass
+A303719,unequal,king,0 1 5,column,4,6,,stated,6,7,8,13,7,yes,pass
+A303719,unequal,king,0 1 5,column,5,6,9,stated,6,10,10,21,9,yes,pass
+A303719,unequal,king,0 1 5,column,6,6,9,stated,6,10,10,33,10,yes,pass
+A303719,unequal,king,0 1 5,column,7,6,9,stated,6,10,10,54,15,yes,pass
+A303727,unequal,king,0 1 2 3,column,1,1,,stated,1,2,3,4,1,no,pass
+A303727,unequal,king,0 1 2 3,column,2,4,5,stated,4,6,6,16,4,no,pass
+A303727,unequal,king,0 1 2 3,column,3,6,9,stated,6,10,10,38,9,no,pass
+A303727,unequal,king,0 1 2 3,column,4,6,8,stated,6,9,9,113,12,no,pass
+A303727,unequal,king,0 1 2 3,column,5,8,12,stated,8,13,13,340,19,no,pass
+A303727,unequal,king,0 1 2 3,column,6,9,15,stated,9,16,16,1026,31,no,pass
+A303727,unequal,king,0 1 2 3,column,7,10,18,stated,10,19,19,3168,53,no,pass
+A303800,unequal,king,0 1 2 4,column,1,1,,stated,1,2,3,4,1,yes,pass
+A303800,unequal,king,0 1 2 4,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A303800,unequal,king,0 1 2 4,column,3,7,10,stated,7,11,11,38,10,yes,pass
+A303800,unequal,king,0 1 2 4,column,4,28,32,stated,28,33,33,161,35,no,pass
+A303800,unequal,king,0 1 2 4,column,5,18,24,stated,18,25,25,344,54,no,pass
+A303800,unequal,king,0 1 2 4,column,6,71,75,stated,71,76,76,999,130,no,pass
+A303800,unequal,king,0 1 2 4,column,7,63,71,stated,63,72,72,2596,250,no,pass
+A303808,unequal,king,0 1 3 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A303808,unequal,king,0 1 3 4,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A303808,unequal,king,0 1 3 4,column,3,10,,stated,10,11,12,48,12,no,pass
+A303808,unequal,king,0 1 3 4,column,4,20,24,stated,20,25,25,140,33,no,pass
+A303808,unequal,king,0 1 3 4,column,5,42,46,stated,42,47,47,439,63,no,pass
+A303808,unequal,king,0 1 3 4,column,6,,,new,122,129,129,1483,173,no,pass
+A303896,unequal,king,1 2 3 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A303896,unequal,king,1 2 3 4,column,2,4,,stated,4,5,6,16,4,yes,pass
+A303896,unequal,king,1 2 3 4,column,3,13,14,stated,13,15,15,62,15,no,pass
+A303896,unequal,king,1 2 3 4,column,4,35,40,stated,35,41,41,225,48,no,pass
+A303896,unequal,king,1 2 3 4,column,5,92,98,stated,92,99,99,815,139,no,pass
+A303896,unequal,king,1 2 3 4,column,6,,,new,274,281,281,2956,444,no,pass
+A303961,unequal,king,0 1 2 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A303961,unequal,king,0 1 2 5,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A303961,unequal,king,0 1 2 5,column,3,7,8,stated,7,9,9,35,10,yes,pass
+A303961,unequal,king,0 1 2 5,column,4,13,17,stated,13,18,18,71,19,no,pass
+A303961,unequal,king,0 1 2 5,column,5,15,21,stated,15,22,22,177,29,no,pass
+A303961,unequal,king,0 1 2 5,column,6,32,38,stated,32,39,39,372,56,no,pass
+A303961,unequal,king,0 1 2 5,column,7,65,71,stated,65,72,72,930,109,no,pass
+A303969,unequal,king,0 1 3 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A303969,unequal,king,0 1 3 5,column,2,4,,stated,4,5,6,12,4,yes,pass
+A303969,unequal,king,0 1 3 5,column,3,12,,stated,12,13,14,36,12,yes,pass
+A303969,unequal,king,0 1 3 5,column,4,36,37,stated,36,38,38,126,36,no,pass
+A303969,unequal,king,0 1 3 5,column,5,24,35,stated,24,36,36,287,56,no,pass
+A303969,unequal,king,0 1 3 5,column,6,,,new,171,206,206,943,228,no,pass
+A304010,unequal,king,0 2 3 5,column,1,1,,stated,1,2,3,1,1,yes,pass
+A304010,unequal,king,0 2 3 5,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A304010,unequal,king,0 2 3 5,column,3,16,17,stated,16,18,18,60,19,no,pass
+A304010,unequal,king,0 2 3 5,column,4,67,70,stated,67,71,71,252,70,no,pass
+A304010,unequal,king,0 2 3 5,column,5,,,new,209,213,213,974,229,no,pass
+A304010,unequal,king,0 2 3 5,column,6,,,new,832,838,838,3780,895,no,pass
+A304019,unequal,king,1 2 3 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304019,unequal,king,1 2 3 5,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304019,unequal,king,1 2 3 5,column,3,20,,stated,20,21,22,64,20,yes,pass
+A304019,unequal,king,1 2 3 5,column,4,66,67,stated,66,68,68,256,70,no,pass
+A304019,unequal,king,1 2 3 5,column,5,,,new,233,238,238,1020,253,no,pass
+A304019,unequal,king,1 2 3 5,column,6,,,new,943,950,950,4029,1008,no,pass
+A304058,unequal,king,1 2 4 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304058,unequal,king,1 2 4 5,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304058,unequal,king,1 2 4 5,column,3,15,18,stated,15,19,19,55,17,no,pass
+A304058,unequal,king,1 2 4 5,column,4,57,60,stated,57,61,61,242,67,no,pass
+A304058,unequal,king,1 2 4 5,column,5,,,new,193,197,197,952,222,no,pass
+A304065,unequal,king,2 3 4 5,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A304065,unequal,king,2 3 4 5,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304065,unequal,king,2 3 4 5,column,3,14,16,stated,14,17,17,64,16,no,pass
+A304065,unequal,king,2 3 4 5,column,4,42,43,stated,42,44,44,256,57,no,pass
+A304065,unequal,king,2 3 4 5,column,5,,,new,161,165,165,1024,219,no,pass
+A304065,unequal,king,2 3 4 5,column,6,,,new,594,599,599,4096,853,no,pass
+A304133,unequal,king,0 1 3 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304133,unequal,king,0 1 3 6,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A304133,unequal,king,0 1 3 6,column,3,3,7,stated,3,8,8,24,7,yes,pass
+A304133,unequal,king,0 1 3 6,column,4,10,13,stated,10,14,14,58,15,yes,pass
+A304133,unequal,king,0 1 3 6,column,5,16,22,stated,16,23,23,139,31,no,pass
+A304133,unequal,king,0 1 3 6,column,6,45,48,stated,45,49,49,309,69,no,pass
+A304133,unequal,king,0 1 3 6,column,7,79,87,stated,79,88,88,664,122,no,pass
+A304141,unequal,king,0 2 3 6,column,1,1,,stated,1,2,3,1,1,yes,pass
+A304141,unequal,king,0 2 3 6,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A304141,unequal,king,0 2 3 6,column,3,8,10,stated,8,11,11,37,12,no,pass
+A304141,unequal,king,0 2 3 6,column,4,6,10,stated,6,11,11,62,15,yes,pass
+A304141,unequal,king,0 2 3 6,column,5,91,96,stated,91,97,97,503,117,no,pass
+A304149,unequal,king,1 2 3 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304149,unequal,king,1 2 3 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304149,unequal,king,1 2 3 6,column,3,14,16,stated,14,17,17,59,15,no,pass
+A304149,unequal,king,1 2 3 6,column,4,17,22,stated,17,23,23,167,36,no,pass
+A304149,unequal,king,1 2 3 6,column,5,93,96,stated,93,97,97,685,127,no,pass
+A304149,unequal,king,1 2 3 6,column,6,,,new,318,327,327,2439,424,no,pass
+A304156,unequal,king,2 3 4 6,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A304156,unequal,king,2 3 4 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304156,unequal,king,2 3 4 6,column,3,18,19,stated,18,20,20,64,20,no,pass
+A304156,unequal,king,2 3 4 6,column,4,66,67,stated,66,68,68,256,70,no,pass
+A304156,unequal,king,2 3 4 6,column,5,,,new,240,243,243,1022,256,no,pass
+A304156,unequal,king,2 3 4 6,column,6,,,new,988,991,991,4090,1045,no,pass
+A304221,unequal,king,0 1 3 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304221,unequal,king,0 1 3 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A304221,unequal,king,0 1 3 8,column,3,4,5,stated,4,6,6,22,7,yes,pass
+A304221,unequal,king,0 1 3 8,column,4,7,9,stated,7,10,10,43,10,yes,pass
+A304221,unequal,king,0 1 3 8,column,5,10,14,stated,10,15,15,93,16,yes,pass
+A304221,unequal,king,0 1 3 8,column,6,14,19,stated,14,20,20,184,31,no,pass
+A304221,unequal,king,0 1 3 8,column,7,18,24,stated,18,25,25,370,46,no,pass
+A304230,unequal,king,0 1 2 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304230,unequal,king,0 1 2 7,column,2,2,4,stated,2,5,5,10,4,yes,pass
+A304230,unequal,king,0 1 2 7,column,3,3,5,stated,3,6,6,26,6,yes,pass
+A304230,unequal,king,0 1 2 7,column,4,6,8,stated,6,9,9,61,9,yes,pass
+A304230,unequal,king,0 1 2 7,column,5,6,10,stated,6,11,11,151,17,yes,pass
+A304230,unequal,king,0 1 2 7,column,6,12,18,stated,12,19,19,368,32,no,pass
+A304230,unequal,king,0 1 2 7,column,7,45,50,stated,45,51,51,883,70,no,pass
+A304270,unequal,king,0 1 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304270,unequal,king,0 1 5 8,column,2,3,4,stated,3,5,5,5,3,yes,pass
+A304270,unequal,king,0 1 5 8,column,3,3,4,stated,3,5,5,7,4,yes,pass
+A304270,unequal,king,0 1 5 8,column,4,6,7,stated,6,8,8,13,7,yes,pass
+A304270,unequal,king,0 1 5 8,column,5,9,10,stated,9,11,11,23,10,no,pass
+A304270,unequal,king,0 1 5 8,column,6,12,13,stated,12,14,14,37,13,no,pass
+A304270,unequal,king,0 1 5 8,column,7,24,25,stated,24,26,26,63,25,no,pass
+A304302,unequal,king,1 2 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304302,unequal,king,1 2 5 8,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A304302,unequal,king,1 2 5 8,column,3,9,,stated,9,10,11,19,10,yes,pass
+A304302,unequal,king,1 2 5 8,column,4,15,19,stated,15,20,20,37,19,no,pass
+A304302,unequal,king,1 2 5 8,column,5,32,34,stated,32,35,35,91,36,no,pass
+A304302,unequal,king,1 2 5 8,column,6,64,66,stated,64,67,67,201,71,no,pass
+A304310,unequal,king,0 1 2 3 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304310,unequal,king,0 1 2 3 5,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A304310,unequal,king,0 1 2 3 5,column,3,16,,stated,16,17,18,64,18,no,pass
+A304310,unequal,king,0 1 2 3 5,column,4,57,59,stated,57,60,60,256,65,no,pass
+A304310,unequal,king,0 1 2 3 5,column,5,,,new,215,220,220,1020,246,no,pass
+A304310,unequal,king,0 1 2 3 5,column,6,,,new,856,860,860,4035,957,no,pass
+A304347,unequal,king,0 1 2 4 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304347,unequal,king,0 1 2 4 5,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304347,unequal,king,0 1 2 4 5,column,3,15,16,stated,15,17,17,55,16,no,pass
+A304347,unequal,king,0 1 2 4 5,column,4,57,60,stated,57,61,61,244,67,no,pass
+A304347,unequal,king,0 1 2 4 5,column,5,,,new,195,199,199,954,223,no,pass
+A304355,unequal,king,0 1 3 4 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304355,unequal,king,0 1 3 4 5,column,2,4,,stated,4,5,6,12,4,yes,pass
+A304355,unequal,king,0 1 3 4 5,column,3,18,20,stated,18,21,21,64,19,no,pass
+A304355,unequal,king,0 1 3 4 5,column,4,66,69,stated,66,70,70,256,71,no,pass
+A304355,unequal,king,0 1 3 4 5,column,5,,,new,234,238,238,1024,254,no,pass
+A304355,unequal,king,0 1 3 4 5,column,6,,,new,910,915,915,4096,1030,no,pass
+A304427,unequal,king,1 2 3 4 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304427,unequal,king,1 2 3 4 5,column,2,3,,stated,3,4,5,16,3,yes,pass
+A304427,unequal,king,1 2 3 4 5,column,3,9,10,stated,9,11,11,64,12,no,pass
+A304427,unequal,king,1 2 3 4 5,column,4,27,28,stated,27,29,29,256,40,no,pass
+A304427,unequal,king,1 2 3 4 5,column,5,90,93,stated,90,94,94,1024,159,no,pass
+A304427,unequal,king,1 2 3 4 5,column,6,,,new,318,322,322,4096,600,no,pass
+A304472,unequal,king,0 1 2 3 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304472,unequal,king,0 1 2 3 6,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A304472,unequal,king,0 1 2 3 6,column,3,10,12,stated,10,13,13,59,13,no,pass
+A304472,unequal,king,0 1 2 3 6,column,4,21,25,stated,21,26,26,191,33,no,pass
+A304472,unequal,king,0 1 2 3 6,column,5,84,88,stated,84,89,89,753,122,no,pass
+A304472,unequal,king,0 1 2 3 6,column,6,,,new,252,264,264,2572,373,no,pass
+A304479,unequal,king,0 1 2 4 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304479,unequal,king,0 1 2 4 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304479,unequal,king,0 1 2 4 6,column,3,12,13,stated,12,14,14,50,13,no,pass
+A304479,unequal,king,0 1 2 4 6,column,4,65,67,stated,65,68,68,254,68,no,pass
+A304479,unequal,king,0 1 2 4 6,column,5,,,new,137,143,143,884,166,no,pass
+A304479,unequal,king,0 1 2 4 6,column,6,,,new,903,909,909,4094,998,no,pass
+A304544,unequal,king,0 1 3 4 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304544,unequal,king,0 1 3 4 6,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A304544,unequal,king,0 1 3 4 6,column,3,13,,stated,13,14,15,56,14,no,pass
+A304544,unequal,king,0 1 3 4 6,column,4,67,68,stated,67,69,69,256,72,no,pass
+A304544,unequal,king,0 1 3 4 6,column,5,,,new,225,227,227,1022,254,no,pass
+A304544,unequal,king,0 1 3 4 6,column,6,,,new,870,874,874,4024,1005,no,pass
+A304597,unequal,king,1 2 3 4 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304597,unequal,king,1 2 3 4 6,column,2,4,,stated,4,5,6,16,4,yes,pass
+A304597,unequal,king,1 2 3 4 6,column,3,15,16,stated,15,17,17,64,16,no,pass
+A304597,unequal,king,1 2 3 4 6,column,4,50,51,stated,50,52,52,256,59,no,pass
+A304597,unequal,king,1 2 3 4 6,column,5,,,new,207,210,210,1024,242,no,pass
+A304597,unequal,king,1 2 3 4 6,column,6,,,new,815,817,817,4096,973,no,pass
+A304604,unequal,king,0 1 2 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304604,unequal,king,0 1 2 5 6,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A304604,unequal,king,0 1 2 5 6,column,3,7,10,stated,7,11,11,40,11,yes,pass
+A304604,unequal,king,0 1 2 5 6,column,4,17,22,stated,17,23,23,123,27,no,pass
+A304604,unequal,king,0 1 2 5 6,column,5,33,39,stated,33,40,40,386,62,no,pass
+A304604,unequal,king,0 1 2 5 6,column,6,92,99,stated,92,100,100,1054,152,no,pass
+A304669,unequal,king,0 1 3 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304669,unequal,king,0 1 3 5 6,column,2,4,,stated,4,5,6,12,4,yes,pass
+A304669,unequal,king,0 1 3 5 6,column,3,12,,stated,12,13,14,36,12,yes,pass
+A304669,unequal,king,0 1 3 5 6,column,4,42,43,stated,42,44,44,144,42,no,pass
+A304669,unequal,king,0 1 3 5 6,column,5,,,new,100,104,104,490,118,no,pass
+A304669,unequal,king,0 1 3 5 6,column,6,,,new,525,531,531,2236,564,no,pass
+A304676,unequal,king,0 2 3 5 6,column,1,1,,stated,1,2,3,1,1,yes,pass
+A304676,unequal,king,0 2 3 5 6,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A304676,unequal,king,0 2 3 5 6,column,3,18,19,stated,18,20,20,60,19,no,pass
+A304676,unequal,king,0 2 3 5 6,column,4,70,71,stated,70,72,72,256,72,no,pass
+A304676,unequal,king,0 2 3 5 6,column,5,,,new,239,242,242,1024,260,no,pass
+A304697,unequal,king,1 2 3 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304697,unequal,king,1 2 3 5 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304697,unequal,king,1 2 3 5 6,column,3,19,21,stated,19,22,22,64,20,no,pass
+A304697,unequal,king,1 2 3 5 6,column,4,69,71,stated,69,72,72,256,71,no,pass
+A304697,unequal,king,1 2 3 5 6,column,5,,,new,249,252,252,1024,260,no,pass
+A304697,unequal,king,1 2 3 5 6,column,6,,,new,1050,1052,1052,4096,1054,no,pass
+A304704,unequal,king,1 2 4 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304704,unequal,king,1 2 4 5 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304704,unequal,king,1 2 4 5 6,column,3,17,20,stated,17,21,21,62,19,no,pass
+A304704,unequal,king,1 2 4 5 6,column,4,67,69,stated,67,70,70,256,72,no,pass
+A304704,unequal,king,1 2 4 5 6,column,5,,,new,240,244,244,1024,257,no,pass
+A304767,unequal,king,2 3 4 5 6,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A304767,unequal,king,2 3 4 5 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304767,unequal,king,2 3 4 5 6,column,3,13,15,stated,13,16,16,64,14,no,pass
+A304767,unequal,king,2 3 4 5 6,column,4,31,32,stated,31,33,33,256,40,no,pass
+A304767,unequal,king,2 3 4 5 6,column,5,,,new,100,104,104,1024,138,no,pass
+A304767,unequal,king,2 3 4 5 6,column,6,,,new,346,350,350,4096,512,no,pass
+A304775,unequal,king,0 1 2 3 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304775,unequal,king,0 1 2 3 7,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A304775,unequal,king,0 1 2 3 7,column,3,5,8,stated,5,9,9,50,11,yes,pass
+A304775,unequal,king,0 1 2 3 7,column,4,10,13,stated,10,14,14,151,18,no,pass
+A304775,unequal,king,0 1 2 3 7,column,5,25,28,stated,25,29,29,518,48,no,pass
+A304775,unequal,king,0 1 2 3 7,column,6,46,50,stated,46,51,51,1649,106,no,pass
+A304848,unequal,king,0 1 2 4 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304848,unequal,king,0 1 2 4 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304848,unequal,king,0 1 2 4 7,column,3,11,12,stated,11,13,13,44,11,no,pass
+A304848,unequal,king,0 1 2 4 7,column,4,34,38,stated,34,39,39,185,42,no,pass
+A304848,unequal,king,0 1 2 4 7,column,5,,,new,113,115,115,648,132,no,pass
+A304848,unequal,king,0 1 2 4 7,column,6,,,new,285,292,292,2178,386,no,pass
+A304855,unequal,king,0 1 3 4 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304855,unequal,king,0 1 3 4 7,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A304855,unequal,king,0 1 3 4 7,column,3,12,,stated,12,13,14,52,14,no,pass
+A304855,unequal,king,0 1 3 4 7,column,4,41,44,stated,41,45,45,200,54,no,pass
+A304855,unequal,king,0 1 3 4 7,column,5,,,new,118,123,123,782,163,no,pass
+A304855,unequal,king,0 1 3 4 7,column,6,,,new,401,409,409,2921,549,no,pass
+A304901,unequal,king,1 2 3 4 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304901,unequal,king,1 2 3 4 7,column,2,4,,stated,4,5,6,16,4,yes,pass
+A304901,unequal,king,1 2 3 4 7,column,3,15,16,stated,15,17,17,64,16,no,pass
+A304901,unequal,king,1 2 3 4 7,column,4,46,48,stated,46,49,49,256,58,no,pass
+A304901,unequal,king,1 2 3 4 7,column,5,,,new,162,168,168,1016,216,no,pass
+A304901,unequal,king,1 2 3 4 7,column,6,,,new,557,563,563,4020,789,no,pass
+A304926,unequal,king,0 1 2 5 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A304926,unequal,king,0 1 2 5 7,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A304926,unequal,king,0 1 2 5 7,column,3,7,9,stated,7,10,10,42,10,yes,pass
+A304926,unequal,king,0 1 2 5 7,column,4,13,18,stated,13,19,19,109,26,no,pass
+A304926,unequal,king,0 1 2 5 7,column,5,34,41,stated,34,42,42,315,61,no,pass
+A304926,unequal,king,0 1 2 5 7,column,6,96,103,stated,96,104,104,874,155,no,pass
+A304931,unequal,king,0 1 3 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304931,unequal,king,0 1 3 5 7,column,2,4,,stated,4,5,6,12,4,yes,pass
+A304931,unequal,king,0 1 3 5 7,column,3,12,,stated,12,13,14,36,12,yes,pass
+A304931,unequal,king,0 1 3 5 7,column,4,36,37,stated,36,38,38,126,36,no,pass
+A304931,unequal,king,0 1 3 5 7,column,5,34,45,stated,34,46,46,344,60,no,pass
+A304931,unequal,king,0 1 3 5 7,column,6,,,new,594,596,596,2286,594,no,pass
+A304952,unequal,king,0 2 3 5 7,column,1,1,,stated,1,2,3,1,1,yes,pass
+A304952,unequal,king,0 2 3 5 7,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A304952,unequal,king,0 2 3 5 7,column,3,18,19,stated,18,20,20,60,19,no,pass
+A304952,unequal,king,0 2 3 5 7,column,4,70,71,stated,70,72,72,256,72,no,pass
+A304952,unequal,king,0 2 3 5 7,column,5,,,new,232,237,237,1024,253,no,pass
+A304959,unequal,king,1 2 3 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A304959,unequal,king,1 2 3 5 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A304959,unequal,king,1 2 3 5 7,column,3,20,21,stated,20,22,22,64,20,no,pass
+A304959,unequal,king,1 2 3 5 7,column,4,69,71,stated,69,72,72,256,71,no,pass
+A304959,unequal,king,1 2 3 5 7,column,5,,,new,232,236,236,1024,254,no,pass
+A304959,unequal,king,1 2 3 5 7,column,6,,,new,1031,1035,1035,4096,1048,no,pass
+A305015,unequal,king,1 2 4 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305015,unequal,king,1 2 4 5 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305015,unequal,king,1 2 4 5 7,column,3,17,18,stated,17,19,19,56,17,no,pass
+A305015,unequal,king,1 2 4 5 7,column,4,69,70,stated,69,71,71,256,72,no,pass
+A305015,unequal,king,1 2 4 5 7,column,5,,,new,225,229,229,1024,253,no,pass
+A305015,unequal,king,1 2 4 5 7,column,6,,,new,969,972,972,4096,1046,no,pass
+A305022,unequal,king,2 3 4 5 7,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A305022,unequal,king,2 3 4 5 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305022,unequal,king,2 3 4 5 7,column,3,15,16,stated,15,17,17,64,16,no,pass
+A305022,unequal,king,2 3 4 5 7,column,4,42,44,stated,42,45,45,256,58,no,pass
+A305022,unequal,king,2 3 4 5 7,column,5,,,new,171,175,175,1024,230,no,pass
+A305040,unequal,king,0 1 2 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305040,unequal,king,0 1 2 6 7,column,2,2,4,stated,2,5,5,10,4,yes,pass
+A305040,unequal,king,0 1 2 6 7,column,3,3,6,stated,3,7,7,28,7,yes,pass
+A305040,unequal,king,0 1 2 6 7,column,4,7,11,stated,7,12,12,77,13,yes,pass
+A305040,unequal,king,0 1 2 6 7,column,5,7,11,stated,7,12,12,195,19,yes,pass
+A305040,unequal,king,0 1 2 6 7,column,6,13,19,stated,13,20,20,506,38,no,pass
+A305040,unequal,king,0 1 2 6 7,column,7,46,51,stated,46,52,52,1335,87,no,pass
+A305047,unequal,king,0 2 3 6 7,column,1,1,,stated,1,2,3,1,1,yes,pass
+A305047,unequal,king,0 2 3 6 7,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A305047,unequal,king,0 2 3 6 7,column,3,11,13,stated,11,14,14,47,15,no,pass
+A305047,unequal,king,0 2 3 6 7,column,4,9,13,stated,9,14,14,80,18,no,pass
+A305047,unequal,king,0 2 3 6 7,column,5,,,new,101,107,107,585,127,no,pass
+A305089,unequal,king,1 2 3 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305089,unequal,king,1 2 3 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305089,unequal,king,1 2 3 6 7,column,3,14,16,stated,14,17,17,59,15,no,pass
+A305089,unequal,king,1 2 3 6 7,column,4,19,24,stated,19,25,25,182,37,no,pass
+A305089,unequal,king,1 2 3 6 7,column,5,97,101,stated,97,102,102,714,138,no,pass
+A305089,unequal,king,1 2 3 6 7,column,6,,,new,329,338,338,2674,463,no,pass
+A305097,unequal,king,1 2 4 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305097,unequal,king,1 2 4 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305097,unequal,king,1 2 4 6 7,column,3,16,17,stated,16,18,18,50,16,no,pass
+A305097,unequal,king,1 2 4 6 7,column,4,71,72,stated,71,73,73,254,71,no,pass
+A305097,unequal,king,1 2 4 6 7,column,5,,,new,196,200,200,936,223,no,pass
+A305175,unequal,king,2 3 4 6 7,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A305175,unequal,king,2 3 4 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305175,unequal,king,2 3 4 6 7,column,3,18,,stated,18,19,20,64,20,no,pass
+A305175,unequal,king,2 3 4 6 7,column,4,66,67,stated,66,68,68,256,70,no,pass
+A305175,unequal,king,2 3 4 6 7,column,5,,,new,241,244,244,1022,256,no,pass
+A305175,unequal,king,2 3 4 6 7,column,6,,,new,997,1000,1000,4090,1047,no,pass
+A305182,unequal,king,1 2 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305182,unequal,king,1 2 5 6 7,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A305182,unequal,king,1 2 5 6 7,column,3,10,13,stated,10,14,14,44,12,yes,pass
+A305182,unequal,king,1 2 5 6 7,column,4,11,18,stated,11,19,19,117,25,no,pass
+A305182,unequal,king,1 2 5 6 7,column,5,43,50,stated,43,51,51,401,69,no,pass
+A305182,unequal,king,1 2 5 6 7,column,6,,,new,103,112,112,1120,158,no,pass
+A305230,unequal,king,0 1 2 3 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305230,unequal,king,0 1 2 3 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A305230,unequal,king,0 1 2 3 8,column,3,6,9,stated,6,10,10,40,10,yes,pass
+A305230,unequal,king,0 1 2 3 8,column,4,7,9,stated,7,10,10,121,13,yes,pass
+A305230,unequal,king,0 1 2 3 8,column,5,12,16,stated,12,17,17,378,28,no,pass
+A305230,unequal,king,0 1 2 3 8,column,6,17,22,stated,17,23,23,1152,50,no,pass
+A305230,unequal,king,0 1 2 3 8,column,7,28,35,stated,28,36,36,3578,105,no,pass
+A305245,unequal,king,0 1 2 4 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305245,unequal,king,0 1 2 4 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305245,unequal,king,0 1 2 4 8,column,3,8,11,stated,8,12,12,40,10,no,pass
+A305245,unequal,king,0 1 2 4 8,column,4,28,32,stated,28,33,33,173,36,no,pass
+A305245,unequal,king,0 1 2 4 8,column,5,34,42,stated,34,43,43,420,79,no,pass
+A305245,unequal,king,0 1 2 4 8,column,6,98,104,stated,98,105,105,1265,171,no,pass
+A305252,unequal,king,0 1 3 4 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305252,unequal,king,0 1 3 4 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A305252,unequal,king,0 1 3 4 8,column,3,12,,stated,12,13,14,52,15,no,pass
+A305252,unequal,king,0 1 3 4 8,column,4,26,30,stated,26,31,31,160,39,no,pass
+A305252,unequal,king,0 1 3 4 8,column,5,54,59,stated,54,60,60,509,85,no,pass
+A305252,unequal,king,0 1 3 4 8,column,6,,,new,169,177,177,1767,240,no,pass
+A305288,unequal,king,1 2 3 4 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305288,unequal,king,1 2 3 4 8,column,2,4,,stated,4,5,6,16,4,yes,pass
+A305288,unequal,king,1 2 3 4 8,column,3,15,16,stated,15,17,17,64,16,no,pass
+A305288,unequal,king,1 2 3 4 8,column,4,36,41,stated,36,42,42,241,52,no,pass
+A305288,unequal,king,1 2 3 4 8,column,5,,,new,109,116,116,893,165,no,pass
+A305288,unequal,king,1 2 3 4 8,column,6,,,new,332,339,339,3324,548,no,pass
+A305340,unequal,king,0 1 2 5 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305340,unequal,king,0 1 2 5 8,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A305340,unequal,king,0 1 2 5 8,column,3,7,8,stated,7,9,9,36,10,yes,pass
+A305340,unequal,king,0 1 2 5 8,column,4,15,19,stated,15,20,20,79,22,no,pass
+A305340,unequal,king,0 1 2 5 8,column,5,32,34,stated,32,35,35,204,40,no,pass
+A305340,unequal,king,0 1 2 5 8,column,6,62,66,stated,62,67,67,455,85,no,pass
+A305347,unequal,king,0 1 3 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305347,unequal,king,0 1 3 5 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A305347,unequal,king,0 1 3 5 8,column,3,12,,stated,12,13,14,36,12,no,pass
+A305347,unequal,king,0 1 3 5 8,column,4,36,37,stated,36,38,38,126,36,no,pass
+A305347,unequal,king,0 1 3 5 8,column,5,37,48,stated,37,49,49,291,60,no,pass
+A305347,unequal,king,0 1 3 5 8,column,6,,,new,220,223,223,1036,242,no,pass
+A305360,unequal,king,0 2 3 5 8,column,1,1,,stated,1,2,3,1,1,yes,pass
+A305360,unequal,king,0 2 3 5 8,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A305360,unequal,king,0 2 3 5 8,column,3,16,17,stated,16,18,18,60,19,no,pass
+A305360,unequal,king,0 2 3 5 8,column,4,67,70,stated,67,71,71,252,70,no,pass
+A305360,unequal,king,0 2 3 5 8,column,5,,,new,209,213,213,974,229,no,pass
+A305367,unequal,king,1 2 3 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305367,unequal,king,1 2 3 5 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305367,unequal,king,1 2 3 5 8,column,3,18,,stated,18,19,20,64,19,no,pass
+A305367,unequal,king,1 2 3 5 8,column,4,66,68,stated,66,69,69,256,70,no,pass
+A305367,unequal,king,1 2 3 5 8,column,5,,,new,236,240,240,1024,255,no,pass
+A305367,unequal,king,1 2 3 5 8,column,6,,,new,990,994,994,4076,1034,no,pass
+A305452,unequal,king,1 2 4 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305452,unequal,king,1 2 4 5 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305452,unequal,king,1 2 4 5 8,column,3,17,18,stated,17,19,19,56,17,no,pass
+A305452,unequal,king,1 2 4 5 8,column,4,63,65,stated,63,66,66,252,71,no,pass
+A305452,unequal,king,1 2 4 5 8,column,5,,,new,213,217,217,995,243,no,pass
+A305457,unequal,king,2 3 4 5 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A305457,unequal,king,2 3 4 5 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305457,unequal,king,2 3 4 5 8,column,3,14,16,stated,14,17,17,64,16,no,pass
+A305457,unequal,king,2 3 4 5 8,column,4,42,43,stated,42,44,44,256,57,no,pass
+A305457,unequal,king,2 3 4 5 8,column,5,,,new,161,165,165,1024,219,no,pass
+A305457,unequal,king,2 3 4 5 8,column,6,,,new,598,603,603,4096,857,no,pass
+A305482,unequal,king,0 1 3 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305482,unequal,king,0 1 3 6 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A305482,unequal,king,0 1 3 6 8,column,3,6,9,stated,6,10,10,26,8,yes,pass
+A305482,unequal,king,0 1 3 6 8,column,4,10,13,stated,10,14,14,58,15,no,pass
+A305482,unequal,king,0 1 3 6 8,column,5,29,33,stated,29,34,34,175,45,no,pass
+A305482,unequal,king,0 1 3 6 8,column,6,60,66,stated,60,67,67,394,101,no,pass
+A305489,unequal,king,1 2 3 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305489,unequal,king,1 2 3 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305489,unequal,king,1 2 3 6 8,column,3,14,16,stated,14,17,17,59,15,no,pass
+A305489,unequal,king,1 2 3 6 8,column,4,17,22,stated,17,23,23,169,36,no,pass
+A305489,unequal,king,1 2 3 6 8,column,5,97,100,stated,97,101,101,703,134,no,pass
+A305489,unequal,king,1 2 3 6 8,column,6,,,new,320,328,328,2502,437,no,pass
+A305509,unequal,king,2 3 4 6 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A305509,unequal,king,2 3 4 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305509,unequal,king,2 3 4 6 8,column,3,18,19,stated,18,20,20,64,20,no,pass
+A305509,unequal,king,2 3 4 6 8,column,4,66,67,stated,66,68,68,256,70,no,pass
+A305509,unequal,king,2 3 4 6 8,column,5,,,new,239,242,242,1022,256,no,pass
+A305509,unequal,king,2 3 4 6 8,column,6,,,new,989,992,992,4090,1045,no,pass
+A305516,unequal,king,1 2 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305516,unequal,king,1 2 5 6 8,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A305516,unequal,king,1 2 5 6 8,column,3,10,13,stated,10,14,14,40,12,no,pass
+A305516,unequal,king,1 2 5 6 8,column,4,14,17,stated,14,18,18,101,24,no,pass
+A305516,unequal,king,1 2 5 6 8,column,5,45,49,stated,45,50,50,329,60,no,pass
+A305516,unequal,king,1 2 5 6 8,column,6,91,100,stated,91,101,101,865,130,no,pass
+A305523,unequal,king,0 1 2 3 4 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305523,unequal,king,0 1 2 3 4 5,column,2,1,,stated,1,2,3,16,1,yes,pass
+A305523,unequal,king,0 1 2 3 4 5,column,3,5,6,stated,5,7,7,64,7,yes,pass
+A305523,unequal,king,0 1 2 3 4 5,column,4,15,17,stated,15,18,18,256,28,no,pass
+A305523,unequal,king,0 1 2 3 4 5,column,5,58,59,stated,58,60,60,1024,117,no,pass
+A305523,unequal,king,0 1 2 3 4 5,column,6,,,new,204,206,206,4096,437,no,pass
+A305530,unequal,king,0 1 2 3 4 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305530,unequal,king,0 1 2 3 4 6,column,2,3,,stated,3,4,5,16,3,yes,pass
+A305530,unequal,king,0 1 2 3 4 6,column,3,11,,stated,11,12,13,64,13,no,pass
+A305530,unequal,king,0 1 2 3 4 6,column,4,38,39,stated,38,40,40,256,50,no,pass
+A305530,unequal,king,0 1 2 3 4 6,column,5,,,new,158,160,160,1024,209,no,pass
+A305530,unequal,king,0 1 2 3 4 6,column,6,,,new,620,622,622,4096,840,no,pass
+A305586,unequal,king,0 1 2 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305586,unequal,king,0 1 2 7 8,column,2,2,4,stated,2,5,5,10,4,yes,pass
+A305586,unequal,king,0 1 2 7 8,column,3,3,5,stated,3,6,6,26,6,yes,pass
+A305586,unequal,king,0 1 2 7 8,column,4,6,8,stated,6,9,9,63,9,yes,pass
+A305586,unequal,king,0 1 2 7 8,column,5,6,10,stated,6,11,11,160,18,yes,pass
+A305586,unequal,king,0 1 2 7 8,column,6,15,20,stated,15,21,21,400,36,no,pass
+A305586,unequal,king,0 1 2 7 8,column,7,45,50,stated,45,51,51,988,78,no,pass
+A305593,unequal,king,0 1 2 3 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305593,unequal,king,0 1 2 3 5 6,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A305593,unequal,king,0 1 2 3 5 6,column,3,16,17,stated,16,18,18,64,18,no,pass
+A305593,unequal,king,0 1 2 3 5 6,column,4,57,59,stated,57,60,60,256,65,no,pass
+A305593,unequal,king,0 1 2 3 5 6,column,5,,,new,226,230,230,1024,253,no,pass
+A305593,unequal,king,0 1 2 3 5 6,column,6,,,new,937,940,940,4096,1011,no,pass
+A305642,unequal,king,0 1 2 4 5 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305642,unequal,king,0 1 2 4 5 6,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305642,unequal,king,0 1 2 4 5 6,column,3,15,17,stated,15,18,18,62,18,no,pass
+A305642,unequal,king,0 1 2 4 5 6,column,4,65,67,stated,65,68,68,256,71,no,pass
+A305642,unequal,king,0 1 2 4 5 6,column,5,,,new,241,245,245,1024,258,no,pass
+A305649,unequal,king,0 1 3 4 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305649,unequal,king,0 1 3 4 5 6,column,2,4,,stated,4,5,6,12,4,yes,pass
+A305649,unequal,king,0 1 3 4 5 6,column,3,17,19,stated,17,20,20,64,18,no,pass
+A305649,unequal,king,0 1 3 4 5 6,column,4,54,57,stated,54,58,58,256,64,no,pass
+A305649,unequal,king,0 1 3 4 5 6,column,5,,,new,206,210,210,1024,238,no,pass
+A305649,unequal,king,0 1 3 4 5 6,column,6,,,new,800,804,804,4096,953,no,pass
+A305692,unequal,king,1 2 3 4 5 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305692,unequal,king,1 2 3 4 5 6,column,2,3,,stated,3,4,5,16,3,yes,pass
+A305692,unequal,king,1 2 3 4 5 6,column,3,8,,stated,8,9,10,64,9,yes,pass
+A305692,unequal,king,1 2 3 4 5 6,column,4,17,,stated,17,18,19,256,25,no,pass
+A305692,unequal,king,1 2 3 4 5 6,column,5,52,,stated,52,53,54,1024,81,no,pass
+A305692,unequal,king,1 2 3 4 5 6,column,6,,,new,147,149,149,4096,257,no,pass
+A305769,unequal,king,0 1 2 3 4 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305769,unequal,king,0 1 2 3 4 7,column,2,3,,stated,3,4,5,16,3,yes,pass
+A305769,unequal,king,0 1 2 3 4 7,column,3,11,,stated,11,12,13,64,12,no,pass
+A305769,unequal,king,0 1 2 3 4 7,column,4,35,37,stated,35,38,38,256,48,no,pass
+A305769,unequal,king,0 1 2 3 4 7,column,5,,,new,112,118,118,1016,171,no,pass
+A305769,unequal,king,0 1 2 3 4 7,column,6,,,new,375,381,381,4024,599,no,pass
+A305776,unequal,king,0 1 2 3 5 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305776,unequal,king,0 1 2 3 5 7,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A305776,unequal,king,0 1 2 3 5 7,column,3,16,,stated,16,17,18,64,18,no,pass
+A305776,unequal,king,0 1 2 3 5 7,column,4,57,59,stated,57,60,60,256,65,no,pass
+A305776,unequal,king,0 1 2 3 5 7,column,5,,,new,213,217,217,1024,248,no,pass
+A305776,unequal,king,0 1 2 3 5 7,column,6,,,new,902,906,906,4096,999,no,pass
+A305911,unequal,king,0 1 2 4 5 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A305911,unequal,king,0 1 2 4 5 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A305911,unequal,king,0 1 2 4 5 7,column,3,15,16,stated,15,17,17,56,16,no,pass
+A305911,unequal,king,0 1 2 4 5 7,column,4,69,70,stated,69,71,71,256,71,no,pass
+A305911,unequal,king,0 1 2 4 5 7,column,5,,,new,231,235,235,1024,253,no,pass
+A305918,unequal,king,0 1 3 4 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305918,unequal,king,0 1 3 4 5 7,column,2,4,,stated,4,5,6,12,4,yes,pass
+A305918,unequal,king,0 1 3 4 5 7,column,3,18,20,stated,18,21,21,64,19,no,pass
+A305918,unequal,king,0 1 3 4 5 7,column,4,66,69,stated,66,70,70,256,71,no,pass
+A305918,unequal,king,0 1 3 4 5 7,column,5,,,new,238,242,242,1024,258,no,pass
+A305918,unequal,king,0 1 3 4 5 7,column,6,,,new,955,960,960,4096,1048,no,pass
+A305961,unequal,king,1 2 3 4 5 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A305961,unequal,king,1 2 3 4 5 7,column,2,3,,stated,3,4,5,16,3,yes,pass
+A305961,unequal,king,1 2 3 4 5 7,column,3,9,10,stated,9,11,11,64,12,no,pass
+A305961,unequal,king,1 2 3 4 5 7,column,4,28,29,stated,28,30,30,256,41,no,pass
+A305961,unequal,king,1 2 3 4 5 7,column,5,,,new,103,105,105,1024,166,no,pass
+A305961,unequal,king,1 2 3 4 5 7,column,6,,,new,353,356,356,4096,634,no,pass
+A306053,unequal,king,0 1 2 3 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A306053,unequal,king,0 1 2 3 6 7,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A306053,unequal,king,0 1 2 3 6 7,column,3,10,12,stated,10,13,13,59,13,no,pass
+A306053,unequal,king,0 1 2 3 6 7,column,4,21,25,stated,21,26,26,193,33,no,pass
+A306053,unequal,king,0 1 2 3 6 7,column,5,85,89,stated,85,90,90,768,129,no,pass
+A306053,unequal,king,0 1 2 3 6 7,column,6,,,new,265,270,270,2782,412,no,pass
+A306060,unequal,king,0 1 2 4 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A306060,unequal,king,0 1 2 4 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A306060,unequal,king,0 1 2 4 6 7,column,3,13,14,stated,13,15,15,50,13,no,pass
+A306060,unequal,king,0 1 2 4 6 7,column,4,65,67,stated,65,68,68,254,68,no,pass
+A306060,unequal,king,0 1 2 4 6 7,column,5,,,new,201,205,205,944,224,no,pass
+A306060,unequal,king,0 1 2 4 6 7,column,6,,,new,964,968,968,4094,1026,no,pass
+A306129,unequal,king,0 1 3 4 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A306129,unequal,king,0 1 3 4 6 7,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A306129,unequal,king,0 1 3 4 6 7,column,3,13,,stated,13,14,15,56,14,no,pass
+A306129,unequal,king,0 1 3 4 6 7,column,4,67,68,stated,67,69,69,256,72,no,pass
+A306129,unequal,king,0 1 3 4 6 7,column,5,,,new,219,222,222,1024,260,no,pass
+A306129,unequal,king,0 1 3 4 6 7,column,6,,,new,908,910,910,4096,1051,no,pass
+A306143,unequal,king,1 2 3 4 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A306143,unequal,king,1 2 3 4 6 7,column,2,4,,stated,4,5,6,16,4,yes,pass
+A306143,unequal,king,1 2 3 4 6 7,column,3,15,16,stated,15,17,17,64,16,no,pass
+A306143,unequal,king,1 2 3 4 6 7,column,4,50,51,stated,50,52,52,256,59,no,pass
+A306143,unequal,king,1 2 3 4 6 7,column,5,,,new,207,210,210,1024,241,no,pass
+A306143,unequal,king,1 2 3 4 6 7,column,6,,,new,817,819,819,4096,973,no,pass
+A306166,unequal,king,0 1 2 5 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A306166,unequal,king,0 1 2 5 6 7,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A306166,unequal,king,0 1 2 5 6 7,column,3,7,10,stated,7,11,11,44,11,yes,pass
+A306166,unequal,king,0 1 2 5 6 7,column,4,18,23,stated,18,24,24,146,29,no,pass
+A306166,unequal,king,0 1 2 5 6 7,column,5,40,47,stated,40,48,48,475,73,no,pass
+A306166,unequal,king,0 1 2 5 6 7,column,6,,,new,122,129,129,1415,193,no,pass
+A306172,unequal,king,0 1 3 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A306172,unequal,king,0 1 3 5 6 7,column,2,4,,stated,4,5,6,12,4,yes,pass
+A306172,unequal,king,0 1 3 5 6 7,column,3,12,,stated,12,13,14,36,12,yes,pass
+A306172,unequal,king,0 1 3 5 6 7,column,4,40,41,stated,40,42,42,144,41,no,pass
+A306172,unequal,king,0 1 3 5 6 7,column,5,,,new,100,104,104,494,118,no,pass
+A306172,unequal,king,0 1 3 5 6 7,column,6,,,new,533,539,539,2292,583,no,pass
+A316123,unequal,king,0 2 3 5 6 7,column,1,1,,stated,1,2,3,1,1,yes,pass
+A316123,unequal,king,0 2 3 5 6 7,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A316123,unequal,king,0 2 3 5 6 7,column,3,17,19,stated,17,20,20,60,19,no,pass
+A316123,unequal,king,0 2 3 5 6 7,column,4,70,71,stated,70,72,72,256,72,no,pass
+A316123,unequal,king,0 2 3 5 6 7,column,5,,,new,240,243,243,1024,258,no,pass
+A316130,unequal,king,1 2 3 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316130,unequal,king,1 2 3 5 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316130,unequal,king,1 2 3 5 6 7,column,3,20,21,stated,20,22,22,64,20,no,pass
+A316130,unequal,king,1 2 3 5 6 7,column,4,67,69,stated,67,70,70,256,71,no,pass
+A316130,unequal,king,1 2 3 5 6 7,column,5,,,new,248,251,251,1024,260,no,pass
+A316130,unequal,king,1 2 3 5 6 7,column,6,,,new,1046,1050,1050,4096,1054,no,pass
+A316176,unequal,king,1 2 4 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316176,unequal,king,1 2 4 5 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316176,unequal,king,1 2 4 5 6 7,column,3,18,20,stated,18,21,21,62,19,no,pass
+A316176,unequal,king,1 2 4 5 6 7,column,4,64,66,stated,64,67,67,256,70,no,pass
+A316176,unequal,king,1 2 4 5 6 7,column,5,,,new,225,229,229,1024,250,no,pass
+A316183,unequal,king,0 1 2 3 4 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316183,unequal,king,0 1 2 3 4 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A316183,unequal,king,0 1 2 3 4 8,column,3,11,12,stated,11,13,13,64,13,no,pass
+A316183,unequal,king,0 1 2 3 4 8,column,4,30,34,stated,30,35,35,241,42,no,pass
+A316183,unequal,king,0 1 2 3 4 8,column,5,74,79,stated,74,80,80,909,129,no,pass
+A316183,unequal,king,0 1 2 3 4 8,column,6,,,new,211,218,218,3426,403,no,pass
+A316209,unequal,king,0 1 2 3 5 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316209,unequal,king,0 1 2 3 5 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A316209,unequal,king,0 1 2 3 5 8,column,3,16,,stated,16,17,18,64,17,no,pass
+A316209,unequal,king,0 1 2 3 5 8,column,4,57,59,stated,57,60,60,256,65,no,pass
+A316209,unequal,king,0 1 2 3 5 8,column,5,,,new,217,221,221,1024,248,no,pass
+A316209,unequal,king,0 1 2 3 5 8,column,6,,,new,885,889,889,4076,982,no,pass
+A316218,unequal,king,0 1 2 4 5 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316218,unequal,king,0 1 2 4 5 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316218,unequal,king,0 1 2 4 5 8,column,3,15,16,stated,15,17,17,56,16,no,pass
+A316218,unequal,king,0 1 2 4 5 8,column,4,62,64,stated,62,65,65,252,70,no,pass
+A316218,unequal,king,0 1 2 4 5 8,column,5,,,new,213,219,219,995,243,no,pass
+A316239,unequal,king,0 1 3 4 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316239,unequal,king,0 1 3 4 5 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A316239,unequal,king,0 1 3 4 5 8,column,3,18,20,stated,18,21,21,64,19,no,pass
+A316239,unequal,king,0 1 3 4 5 8,column,4,64,67,stated,64,68,68,256,70,no,pass
+A316239,unequal,king,0 1 3 4 5 8,column,5,,,new,235,239,239,1024,255,no,pass
+A316239,unequal,king,0 1 3 4 5 8,column,6,,,new,930,935,935,4096,1039,no,pass
+A316282,unequal,king,1 2 3 4 5 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316282,unequal,king,1 2 3 4 5 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A316282,unequal,king,1 2 3 4 5 8,column,3,9,10,stated,9,11,11,64,12,no,pass
+A316282,unequal,king,1 2 3 4 5 8,column,4,27,28,stated,27,29,29,256,40,no,pass
+A316282,unequal,king,1 2 3 4 5 8,column,5,95,97,stated,95,98,98,1024,160,no,pass
+A316282,unequal,king,1 2 3 4 5 8,column,6,,,new,322,325,325,4096,605,no,pass
+A316289,unequal,king,0 1 2 3 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316289,unequal,king,0 1 2 3 6 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A316289,unequal,king,0 1 2 3 6 8,column,3,10,12,stated,10,13,13,59,13,no,pass
+A316289,unequal,king,0 1 2 3 6 8,column,4,21,25,stated,21,26,26,191,33,no,pass
+A316289,unequal,king,0 1 2 3 6 8,column,5,85,89,stated,85,90,90,761,126,no,pass
+A316289,unequal,king,0 1 2 3 6 8,column,6,,,new,258,270,270,2633,388,no,pass
+A316304,unequal,king,0 1 2 4 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316304,unequal,king,0 1 2 4 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316304,unequal,king,0 1 2 4 6 8,column,3,12,13,stated,12,14,14,50,13,no,pass
+A316304,unequal,king,0 1 2 4 6 8,column,4,65,67,stated,65,68,68,254,68,no,pass
+A316304,unequal,king,0 1 2 4 6 8,column,5,,,new,150,156,156,902,179,no,pass
+A316304,unequal,king,0 1 2 4 6 8,column,6,,,new,916,919,919,4094,1003,no,pass
+A316311,unequal,king,0 1 3 4 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316311,unequal,king,0 1 3 4 6 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A316311,unequal,king,0 1 3 4 6 8,column,3,16,,stated,16,17,18,60,17,no,pass
+A316311,unequal,king,0 1 3 4 6 8,column,4,67,68,stated,67,69,69,256,72,no,pass
+A316311,unequal,king,0 1 3 4 6 8,column,5,,,new,227,230,230,1022,253,no,pass
+A316311,unequal,king,0 1 3 4 6 8,column,6,,,new,922,926,926,4060,1033,no,pass
+A316383,unequal,king,1 2 3 4 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316383,unequal,king,1 2 3 4 6 8,column,2,4,,stated,4,5,6,16,4,yes,pass
+A316383,unequal,king,1 2 3 4 6 8,column,3,15,16,stated,15,17,17,64,16,no,pass
+A316383,unequal,king,1 2 3 4 6 8,column,4,50,51,stated,50,52,52,256,59,no,pass
+A316383,unequal,king,1 2 3 4 6 8,column,5,,,new,206,209,209,1024,242,no,pass
+A316383,unequal,king,1 2 3 4 6 8,column,6,,,new,811,815,815,4096,973,no,pass
+A316420,unequal,king,0 1 2 5 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316420,unequal,king,0 1 2 5 6 8,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A316420,unequal,king,0 1 2 5 6 8,column,3,7,10,stated,7,11,11,40,11,yes,pass
+A316420,unequal,king,0 1 2 5 6 8,column,4,19,23,stated,19,24,24,129,29,no,pass
+A316420,unequal,king,0 1 2 5 6 8,column,5,43,49,stated,43,50,50,406,68,no,pass
+A316420,unequal,king,0 1 2 5 6 8,column,6,,,new,111,119,119,1149,175,no,pass
+A316427,unequal,king,0 1 3 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316427,unequal,king,0 1 3 5 6 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A316427,unequal,king,0 1 3 5 6 8,column,3,12,,stated,12,13,14,36,12,no,pass
+A316427,unequal,king,0 1 3 5 6 8,column,4,42,43,stated,42,44,44,144,42,no,pass
+A316427,unequal,king,0 1 3 5 6 8,column,5,,,new,106,110,110,502,123,no,pass
+A316427,unequal,king,0 1 3 5 6 8,column,6,,,new,531,535,535,2236,565,no,pass
+A316448,unequal,king,1 2 3 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316448,unequal,king,1 2 3 5 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316448,unequal,king,1 2 3 5 6 8,column,3,20,21,stated,20,22,22,64,20,no,pass
+A316448,unequal,king,1 2 3 5 6 8,column,4,69,71,stated,69,72,72,256,71,no,pass
+A316448,unequal,king,1 2 3 5 6 8,column,5,,,new,249,252,252,1024,260,no,pass
+A316448,unequal,king,1 2 3 5 6 8,column,6,,,new,1050,1052,1052,4096,1054,no,pass
+A316455,unequal,king,1 2 4 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316455,unequal,king,1 2 4 5 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316455,unequal,king,1 2 4 5 6 8,column,3,17,20,stated,17,21,21,62,19,no,pass
+A316455,unequal,king,1 2 4 5 6 8,column,4,67,69,stated,67,70,70,256,72,no,pass
+A316455,unequal,king,1 2 4 5 6 8,column,5,,,new,240,244,244,1024,257,no,pass
+A316511,unequal,king,2 3 4 5 6 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A316511,unequal,king,2 3 4 5 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316511,unequal,king,2 3 4 5 6 8,column,3,13,15,stated,13,16,16,64,14,no,pass
+A316511,unequal,king,2 3 4 5 6 8,column,4,31,32,stated,31,33,33,256,40,no,pass
+A316511,unequal,king,2 3 4 5 6 8,column,5,,,new,100,104,104,1024,138,no,pass
+A316511,unequal,king,2 3 4 5 6 8,column,6,,,new,346,350,350,4096,515,no,pass
+A316518,unequal,king,0 1 2 3 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316518,unequal,king,0 1 2 3 7 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A316518,unequal,king,0 1 2 3 7 8,column,3,5,8,stated,5,9,9,50,11,yes,pass
+A316518,unequal,king,0 1 2 3 7 8,column,4,10,13,stated,10,14,14,151,18,no,pass
+A316518,unequal,king,0 1 2 3 7 8,column,5,25,28,stated,25,29,29,519,49,no,pass
+A316518,unequal,king,0 1 2 3 7 8,column,6,44,49,stated,44,50,50,1655,107,no,pass
+A316545,unequal,king,0 1 2 4 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316545,unequal,king,0 1 2 4 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316545,unequal,king,0 1 2 4 7 8,column,3,11,12,stated,11,13,13,44,11,no,pass
+A316545,unequal,king,0 1 2 4 7 8,column,4,34,38,stated,34,39,39,185,42,no,pass
+A316545,unequal,king,0 1 2 4 7 8,column,5,,,new,122,126,126,662,138,no,pass
+A316545,unequal,king,0 1 2 4 7 8,column,6,,,new,293,300,300,2258,399,no,pass
+A316552,unequal,king,0 1 3 4 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316552,unequal,king,0 1 3 4 7 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A316552,unequal,king,0 1 3 4 7 8,column,3,15,,stated,15,16,17,56,17,no,pass
+A316552,unequal,king,0 1 3 4 7 8,column,4,45,48,stated,45,49,49,208,58,no,pass
+A316552,unequal,king,0 1 3 4 7 8,column,5,,,new,124,130,130,794,168,no,pass
+A316552,unequal,king,0 1 3 4 7 8,column,6,,,new,433,441,441,2997,581,no,pass
+A316583,unequal,king,1 2 3 4 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316583,unequal,king,1 2 3 4 7 8,column,2,4,,stated,4,5,6,16,4,yes,pass
+A316583,unequal,king,1 2 3 4 7 8,column,3,15,16,stated,15,17,17,64,16,no,pass
+A316583,unequal,king,1 2 3 4 7 8,column,4,46,48,stated,46,49,49,256,58,no,pass
+A316583,unequal,king,1 2 3 4 7 8,column,5,,,new,163,169,169,1016,216,no,pass
+A316583,unequal,king,1 2 3 4 7 8,column,6,,,new,557,563,563,4020,789,no,pass
+A316615,unequal,king,0 1 3 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316615,unequal,king,0 1 3 5 7 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A316615,unequal,king,0 1 3 5 7 8,column,3,12,,stated,12,13,14,36,12,no,pass
+A316615,unequal,king,0 1 3 5 7 8,column,4,36,37,stated,36,38,38,126,36,no,pass
+A316615,unequal,king,0 1 3 5 7 8,column,5,40,51,stated,40,52,52,348,64,no,pass
+A316615,unequal,king,0 1 3 5 7 8,column,6,,,new,594,596,596,2286,594,no,pass
+A316620,unequal,king,0 2 3 5 7 8,column,1,1,,stated,1,2,3,1,1,yes,pass
+A316620,unequal,king,0 2 3 5 7 8,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A316620,unequal,king,0 2 3 5 7 8,column,3,18,19,stated,18,20,20,60,19,no,pass
+A316620,unequal,king,0 2 3 5 7 8,column,4,70,71,stated,70,72,72,256,72,no,pass
+A316620,unequal,king,0 2 3 5 7 8,column,5,,,new,234,239,239,1024,254,no,pass
+A316620,unequal,king,0 2 3 5 7 8,column,6,,,new,1038,1041,1041,4076,1048,no,pass
+A316641,unequal,king,1 2 3 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316641,unequal,king,1 2 3 5 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316641,unequal,king,1 2 3 5 7 8,column,3,19,21,stated,19,22,22,64,20,no,pass
+A316641,unequal,king,1 2 3 5 7 8,column,4,69,71,stated,69,72,72,256,71,no,pass
+A316641,unequal,king,1 2 3 5 7 8,column,5,,,new,238,242,242,1024,256,no,pass
+A316641,unequal,king,1 2 3 5 7 8,column,6,,,new,1035,1038,1038,4096,1050,no,pass
+A316648,unequal,king,1 2 4 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316648,unequal,king,1 2 4 5 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316648,unequal,king,1 2 4 5 7 8,column,3,17,,stated,17,18,19,56,17,no,pass
+A316648,unequal,king,1 2 4 5 7 8,column,4,69,70,stated,69,71,71,256,72,no,pass
+A316648,unequal,king,1 2 4 5 7 8,column,5,,,new,218,222,222,1024,252,no,pass
+A316648,unequal,king,1 2 4 5 7 8,column,6,,,new,968,971,971,4096,1046,no,pass
+A316686,unequal,king,2 3 4 5 7 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A316686,unequal,king,2 3 4 5 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316686,unequal,king,2 3 4 5 7 8,column,3,15,16,stated,15,17,17,64,16,no,pass
+A316686,unequal,king,2 3 4 5 7 8,column,4,42,44,stated,42,45,45,256,58,no,pass
+A316686,unequal,king,2 3 4 5 7 8,column,5,,,new,171,175,175,1024,230,no,pass
+A316693,unequal,king,0 1 2 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316693,unequal,king,0 1 2 6 7 8,column,2,2,4,stated,2,5,5,10,4,yes,pass
+A316693,unequal,king,0 1 2 6 7 8,column,3,3,6,stated,3,7,7,28,7,yes,pass
+A316693,unequal,king,0 1 2 6 7 8,column,4,7,11,stated,7,12,12,79,13,yes,pass
+A316693,unequal,king,0 1 2 6 7 8,column,5,7,11,stated,7,12,12,204,20,no,pass
+A316693,unequal,king,0 1 2 6 7 8,column,6,16,21,stated,16,22,22,544,42,no,pass
+A316693,unequal,king,0 1 2 6 7 8,column,7,46,52,stated,46,53,53,1469,94,no,pass
+A316733,unequal,king,0 2 3 6 7 8,column,1,1,,stated,1,2,3,1,1,yes,pass
+A316733,unequal,king,0 2 3 6 7 8,column,2,4,5,stated,4,6,6,16,5,yes,pass
+A316733,unequal,king,0 2 3 6 7 8,column,3,11,13,stated,11,14,14,47,15,no,pass
+A316733,unequal,king,0 2 3 6 7 8,column,4,9,13,stated,9,14,14,80,18,no,pass
+A316733,unequal,king,0 2 3 6 7 8,column,5,,,new,101,107,107,585,127,no,pass
+A316740,unequal,king,1 2 3 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316740,unequal,king,1 2 3 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316740,unequal,king,1 2 3 6 7 8,column,3,14,16,stated,14,17,17,59,15,no,pass
+A316740,unequal,king,1 2 3 6 7 8,column,4,19,24,stated,19,25,25,182,37,no,pass
+A316740,unequal,king,1 2 3 6 7 8,column,5,93,97,stated,93,98,98,714,136,no,pass
+A316740,unequal,king,1 2 3 6 7 8,column,6,,,new,327,336,336,2674,453,no,pass
+A316757,unequal,king,1 2 4 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316757,unequal,king,1 2 4 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316757,unequal,king,1 2 4 6 7 8,column,3,16,17,stated,16,18,18,50,16,no,pass
+A316757,unequal,king,1 2 4 6 7 8,column,4,71,72,stated,71,73,73,254,71,no,pass
+A316757,unequal,king,1 2 4 6 7 8,column,5,,,new,198,202,202,936,224,no,pass
+A316763,unequal,king,2 3 4 6 7 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A316763,unequal,king,2 3 4 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316763,unequal,king,2 3 4 6 7 8,column,3,18,,stated,18,19,20,64,20,no,pass
+A316763,unequal,king,2 3 4 6 7 8,column,4,66,67,stated,66,68,68,256,70,no,pass
+A316763,unequal,king,2 3 4 6 7 8,column,5,,,new,241,244,244,1022,256,no,pass
+A316763,unequal,king,2 3 4 6 7 8,column,6,,,new,997,1000,1000,4090,1047,no,pass
+A316808,unequal,king,0 1 2 3 4 5 6,column,1,1,,stated,1,2,3,4,1,no,pass
+A316808,unequal,king,0 1 2 3 4 5 6,column,2,1,,stated,1,2,3,16,1,no,pass
+A316808,unequal,king,0 1 2 3 4 5 6,column,3,4,,stated,4,5,6,64,4,no,pass
+A316808,unequal,king,0 1 2 3 4 5 6,column,4,7,,stated,7,8,9,256,11,no,pass
+A316808,unequal,king,0 1 2 3 4 5 6,column,5,22,,stated,22,23,24,1024,42,no,pass
+A316808,unequal,king,0 1 2 3 4 5 6,column,6,59,,stated,59,60,61,4096,138,no,pass
+A316815,unequal,king,0 1 2 3 4 5 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316815,unequal,king,0 1 2 3 4 5 7,column,2,1,,stated,1,2,3,16,1,yes,pass
+A316815,unequal,king,0 1 2 3 4 5 7,column,3,5,6,stated,5,7,7,64,7,yes,pass
+A316815,unequal,king,0 1 2 3 4 5 7,column,4,17,18,stated,17,19,19,256,29,no,pass
+A316815,unequal,king,0 1 2 3 4 5 7,column,5,62,63,stated,62,64,64,1024,123,no,pass
+A316815,unequal,king,0 1 2 3 4 5 7,column,6,,,new,221,223,223,4096,469,no,pass
+A316822,unequal,king,0 1 2 3 4 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316822,unequal,king,0 1 2 3 4 6 7,column,2,3,,stated,3,4,5,16,3,yes,pass
+A316822,unequal,king,0 1 2 3 4 6 7,column,3,11,12,stated,11,13,13,64,13,no,pass
+A316822,unequal,king,0 1 2 3 4 6 7,column,4,38,39,stated,38,40,40,256,50,no,pass
+A316822,unequal,king,0 1 2 3 4 6 7,column,5,,,new,158,160,160,1024,208,no,pass
+A316822,unequal,king,0 1 2 3 4 6 7,column,6,,,new,620,622,622,4096,840,no,pass
+A316876,unequal,king,0 1 2 3 5 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316876,unequal,king,0 1 2 3 5 6 7,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A316876,unequal,king,0 1 2 3 5 6 7,column,3,16,17,stated,16,18,18,64,18,no,pass
+A316876,unequal,king,0 1 2 3 5 6 7,column,4,56,58,stated,56,59,59,256,65,no,pass
+A316876,unequal,king,0 1 2 3 5 6 7,column,5,,,new,226,230,230,1024,253,no,pass
+A316876,unequal,king,0 1 2 3 5 6 7,column,6,,,new,929,933,933,4096,1013,no,pass
+A316883,unequal,king,0 1 2 4 5 6 7,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316883,unequal,king,0 1 2 4 5 6 7,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A316883,unequal,king,0 1 2 4 5 6 7,column,3,15,17,stated,15,18,18,62,18,no,pass
+A316883,unequal,king,0 1 2 4 5 6 7,column,4,61,63,stated,61,64,64,256,69,no,pass
+A316883,unequal,king,0 1 2 4 5 6 7,column,5,,,new,224,228,228,1024,250,no,pass
+A316925,unequal,king,0 1 3 4 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316925,unequal,king,0 1 3 4 5 6 7,column,2,4,,stated,4,5,6,12,4,yes,pass
+A316925,unequal,king,0 1 3 4 5 6 7,column,3,17,19,stated,17,20,20,64,18,no,pass
+A316925,unequal,king,0 1 3 4 5 6 7,column,4,51,55,stated,51,56,56,256,60,no,pass
+A316925,unequal,king,0 1 3 4 5 6 7,column,5,,,new,179,183,183,1024,217,no,pass
+A316925,unequal,king,0 1 3 4 5 6 7,column,6,,,new,669,673,673,4096,821,no,pass
+A316953,unequal,king,1 2 3 4 5 6 7,column,1,2,,stated,2,3,4,4,2,yes,pass
+A316953,unequal,king,1 2 3 4 5 6 7,column,2,3,,stated,3,4,5,16,3,yes,pass
+A316953,unequal,king,1 2 3 4 5 6 7,column,3,7,,stated,7,8,9,64,7,yes,pass
+A316953,unequal,king,1 2 3 4 5 6 7,column,4,13,,stated,13,14,15,256,14,no,pass
+A316953,unequal,king,1 2 3 4 5 6 7,column,5,33,,stated,33,34,35,1024,36,no,pass
+A316953,unequal,king,1 2 3 4 5 6 7,column,6,76,,stated,76,77,78,4096,87,no,pass
+A316960,unequal,king,0 1 2 3 4 5 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A316960,unequal,king,0 1 2 3 4 5 8,column,2,1,,stated,1,2,3,16,1,yes,pass
+A316960,unequal,king,0 1 2 3 4 5 8,column,3,5,6,stated,5,7,7,64,7,yes,pass
+A316960,unequal,king,0 1 2 3 4 5 8,column,4,16,17,stated,16,18,18,256,27,no,pass
+A316960,unequal,king,0 1 2 3 4 5 8,column,5,58,59,stated,58,60,60,1024,116,no,pass
+A316960,unequal,king,0 1 2 3 4 5 8,column,6,,,new,204,206,206,4096,439,no,pass
+A317004,unequal,king,0 1 2 3 4 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317004,unequal,king,0 1 2 3 4 6 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A317004,unequal,king,0 1 2 3 4 6 8,column,3,11,12,stated,11,13,13,64,13,no,pass
+A317004,unequal,king,0 1 2 3 4 6 8,column,4,38,39,stated,38,40,40,256,50,no,pass
+A317004,unequal,king,0 1 2 3 4 6 8,column,5,,,new,158,160,160,1024,209,no,pass
+A317004,unequal,king,0 1 2 3 4 6 8,column,6,,,new,619,621,621,4096,840,no,pass
+A317011,unequal,king,0 1 2 3 5 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317011,unequal,king,0 1 2 3 5 6 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A317011,unequal,king,0 1 2 3 5 6 8,column,3,16,17,stated,16,18,18,64,18,no,pass
+A317011,unequal,king,0 1 2 3 5 6 8,column,4,57,59,stated,57,60,60,256,65,no,pass
+A317011,unequal,king,0 1 2 3 5 6 8,column,5,,,new,226,230,230,1024,253,no,pass
+A317011,unequal,king,0 1 2 3 5 6 8,column,6,,,new,937,940,940,4096,1012,no,pass
+A317036,unequal,king,0 1 2 4 5 6 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317036,unequal,king,0 1 2 4 5 6 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A317036,unequal,king,0 1 2 4 5 6 8,column,3,15,17,stated,15,18,18,62,18,no,pass
+A317036,unequal,king,0 1 2 4 5 6 8,column,4,65,67,stated,65,68,68,256,71,no,pass
+A317036,unequal,king,0 1 2 4 5 6 8,column,5,,,new,241,245,245,1024,258,no,pass
+A317043,unequal,king,0 1 3 4 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317043,unequal,king,0 1 3 4 5 6 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A317043,unequal,king,0 1 3 4 5 6 8,column,3,17,19,stated,17,20,20,64,18,no,pass
+A317043,unequal,king,0 1 3 4 5 6 8,column,4,52,55,stated,52,56,56,256,63,no,pass
+A317043,unequal,king,0 1 3 4 5 6 8,column,5,,,new,207,211,211,1024,239,no,pass
+A317043,unequal,king,0 1 3 4 5 6 8,column,6,,,new,803,807,807,4096,959,no,pass
+A317072,unequal,king,1 2 3 4 5 6 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317072,unequal,king,1 2 3 4 5 6 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A317072,unequal,king,1 2 3 4 5 6 8,column,3,8,,stated,8,9,10,64,9,yes,pass
+A317072,unequal,king,1 2 3 4 5 6 8,column,4,17,,stated,17,18,19,256,25,no,pass
+A317072,unequal,king,1 2 3 4 5 6 8,column,5,52,,stated,52,53,54,1024,81,no,pass
+A317072,unequal,king,1 2 3 4 5 6 8,column,6,,,new,147,149,149,4096,257,no,pass
+A317118,unequal,king,0 1 2 3 4 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317118,unequal,king,0 1 2 3 4 7 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A317118,unequal,king,0 1 2 3 4 7 8,column,3,10,12,stated,10,13,13,64,12,no,pass
+A317118,unequal,king,0 1 2 3 4 7 8,column,4,35,37,stated,35,38,38,256,48,no,pass
+A317118,unequal,king,0 1 2 3 4 7 8,column,5,,,new,112,118,118,1016,171,no,pass
+A317118,unequal,king,0 1 2 3 4 7 8,column,6,,,new,375,381,381,4024,599,no,pass
+A317125,unequal,king,0 1 2 3 5 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317125,unequal,king,0 1 2 3 5 7 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A317125,unequal,king,0 1 2 3 5 7 8,column,3,16,,stated,16,17,18,64,18,no,pass
+A317125,unequal,king,0 1 2 3 5 7 8,column,4,57,59,stated,57,60,60,256,65,no,pass
+A317125,unequal,king,0 1 2 3 5 7 8,column,5,,,new,216,220,220,1024,250,no,pass
+A317125,unequal,king,0 1 2 3 5 7 8,column,6,,,new,911,915,915,4096,1003,no,pass
+A317153,unequal,king,0 1 2 4 5 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317153,unequal,king,0 1 2 4 5 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A317153,unequal,king,0 1 2 4 5 7 8,column,3,15,16,stated,15,17,17,56,16,no,pass
+A317153,unequal,king,0 1 2 4 5 7 8,column,4,69,70,stated,69,71,71,256,71,no,pass
+A317153,unequal,king,0 1 2 4 5 7 8,column,5,,,new,232,235,235,1024,252,no,pass
+A317160,unequal,king,0 1 3 4 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317160,unequal,king,0 1 3 4 5 7 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A317160,unequal,king,0 1 3 4 5 7 8,column,3,18,20,stated,18,21,21,64,19,no,pass
+A317160,unequal,king,0 1 3 4 5 7 8,column,4,66,69,stated,66,70,70,256,71,no,pass
+A317160,unequal,king,0 1 3 4 5 7 8,column,5,,,new,240,244,244,1024,258,no,pass
+A317160,unequal,king,0 1 3 4 5 7 8,column,6,,,new,959,964,964,4096,1050,no,pass
+A317222,unequal,king,1 2 3 4 5 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317222,unequal,king,1 2 3 4 5 7 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A317222,unequal,king,1 2 3 4 5 7 8,column,3,9,10,stated,9,11,11,64,12,no,pass
+A317222,unequal,king,1 2 3 4 5 7 8,column,4,28,29,stated,28,30,30,256,41,no,pass
+A317222,unequal,king,1 2 3 4 5 7 8,column,5,,,new,103,105,105,1024,166,no,pass
+A317222,unequal,king,1 2 3 4 5 7 8,column,6,,,new,353,356,356,4096,634,no,pass
+A317230,unequal,king,0 1 2 3 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317230,unequal,king,0 1 2 3 6 7 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A317230,unequal,king,0 1 2 3 6 7 8,column,3,10,12,stated,10,13,13,59,13,no,pass
+A317230,unequal,king,0 1 2 3 6 7 8,column,4,21,25,stated,21,26,26,193,33,no,pass
+A317230,unequal,king,0 1 2 3 6 7 8,column,5,84,88,stated,84,89,89,768,127,no,pass
+A317230,unequal,king,0 1 2 3 6 7 8,column,6,,,new,262,267,267,2782,400,no,pass
+A317238,unequal,king,0 1 2 4 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317238,unequal,king,0 1 2 4 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A317238,unequal,king,0 1 2 4 6 7 8,column,3,13,14,stated,13,15,15,50,13,no,pass
+A317238,unequal,king,0 1 2 4 6 7 8,column,4,65,67,stated,65,68,68,254,68,no,pass
+A317238,unequal,king,0 1 2 4 6 7 8,column,5,,,new,202,206,206,944,224,no,pass
+A317238,unequal,king,0 1 2 4 6 7 8,column,6,,,new,964,968,968,4094,1026,no,pass
+A317266,unequal,king,0 1 3 4 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317266,unequal,king,0 1 3 4 6 7 8,column,2,4,5,stated,4,6,6,12,4,yes,pass
+A317266,unequal,king,0 1 3 4 6 7 8,column,3,16,,stated,16,17,18,60,17,no,pass
+A317266,unequal,king,0 1 3 4 6 7 8,column,4,67,68,stated,67,69,69,256,72,no,pass
+A317266,unequal,king,0 1 3 4 6 7 8,column,5,,,new,224,227,227,1024,260,no,pass
+A317266,unequal,king,0 1 3 4 6 7 8,column,6,,,new,925,927,927,4096,1052,no,pass
+A317376,unequal,king,1 2 3 4 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317376,unequal,king,1 2 3 4 6 7 8,column,2,4,,stated,4,5,6,16,4,yes,pass
+A317376,unequal,king,1 2 3 4 6 7 8,column,3,15,16,stated,15,17,17,64,16,no,pass
+A317376,unequal,king,1 2 3 4 6 7 8,column,4,50,51,stated,50,52,52,256,59,no,pass
+A317376,unequal,king,1 2 3 4 6 7 8,column,5,,,new,207,210,210,1024,241,no,pass
+A317376,unequal,king,1 2 3 4 6 7 8,column,6,,,new,817,819,819,4096,973,no,pass
+A317383,unequal,king,0 1 2 5 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317383,unequal,king,0 1 2 5 6 7 8,column,2,4,6,stated,4,7,7,14,5,yes,pass
+A317383,unequal,king,0 1 2 5 6 7 8,column,3,7,10,stated,7,11,11,44,11,yes,pass
+A317383,unequal,king,0 1 2 5 6 7 8,column,4,19,23,stated,19,24,24,149,30,no,pass
+A317383,unequal,king,0 1 2 5 6 7 8,column,5,43,49,stated,43,50,50,486,76,no,pass
+A317383,unequal,king,0 1 2 5 6 7 8,column,6,,,new,126,134,134,1463,201,no,pass
+A317429,unequal,king,0 1 3 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317429,unequal,king,0 1 3 5 6 7 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A317429,unequal,king,0 1 3 5 6 7 8,column,3,12,,stated,12,13,14,36,12,no,pass
+A317429,unequal,king,0 1 3 5 6 7 8,column,4,40,41,stated,40,42,42,144,41,no,pass
+A317429,unequal,king,0 1 3 5 6 7 8,column,5,,,new,105,109,109,506,122,no,pass
+A317429,unequal,king,0 1 3 5 6 7 8,column,6,,,new,552,558,558,2292,585,no,pass
+A317436,unequal,king,1 2 3 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317436,unequal,king,1 2 3 5 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A317436,unequal,king,1 2 3 5 6 7 8,column,3,20,21,stated,20,22,22,64,20,no,pass
+A317436,unequal,king,1 2 3 5 6 7 8,column,4,68,70,stated,68,71,71,256,71,no,pass
+A317436,unequal,king,1 2 3 5 6 7 8,column,5,,,new,248,251,251,1024,260,no,pass
+A317436,unequal,king,1 2 3 5 6 7 8,column,6,,,new,1041,1045,1045,4096,1054,no,pass
+A317458,unequal,king,1 2 4 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317458,unequal,king,1 2 4 5 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A317458,unequal,king,1 2 4 5 6 7 8,column,3,18,20,stated,18,21,21,62,19,no,pass
+A317458,unequal,king,1 2 4 5 6 7 8,column,4,64,66,stated,64,67,67,256,69,no,pass
+A317458,unequal,king,1 2 4 5 6 7 8,column,5,,,new,219,223,223,1024,247,no,pass
+A317465,unequal,king,2 3 4 5 6 7 8,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A317465,unequal,king,2 3 4 5 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A317465,unequal,king,2 3 4 5 6 7 8,column,3,12,14,stated,12,15,15,64,13,no,pass
+A317465,unequal,king,2 3 4 5 6 7 8,column,4,28,29,stated,28,30,30,256,30,no,pass
+A317465,unequal,king,2 3 4 5 6 7 8,column,5,61,64,stated,61,65,65,1024,82,no,pass
+A317465,unequal,king,2 3 4 5 6 7 8,column,6,,,new,212,216,216,4096,259,no,pass
+A317517,unequal,king,0 1 2 3 4 5 6 7,column,1,1,,stated,1,2,3,4,1,no,pass
+A317517,unequal,king,0 1 2 3 4 5 6 7,column,2,1,,stated,1,2,3,16,1,no,pass
+A317517,unequal,king,0 1 2 3 4 5 6 7,column,3,3,,stated,3,4,5,64,3,no,pass
+A317517,unequal,king,0 1 2 3 4 5 6 7,column,4,3,,stated,3,4,5,256,4,no,pass
+A317517,unequal,king,0 1 2 3 4 5 6 7,column,5,8,,stated,8,9,10,1024,9,no,pass
+A317517,unequal,king,0 1 2 3 4 5 6 7,column,6,15,,stated,15,16,17,4096,17,no,pass
+A317517,unequal,king,0 1 2 3 4 5 6 7,column,7,34,,stated,34,35,36,16384,37,no,pass
+A317525,unequal,king,0 1 2 3 4 5 6 8,column,1,1,,stated,1,2,3,4,1,no,pass
+A317525,unequal,king,0 1 2 3 4 5 6 8,column,2,1,,stated,1,2,3,16,1,no,pass
+A317525,unequal,king,0 1 2 3 4 5 6 8,column,3,4,,stated,4,5,6,64,4,no,pass
+A317525,unequal,king,0 1 2 3 4 5 6 8,column,4,7,,stated,7,8,9,256,11,no,pass
+A317525,unequal,king,0 1 2 3 4 5 6 8,column,5,22,,stated,22,23,24,1024,42,no,pass
+A317525,unequal,king,0 1 2 3 4 5 6 8,column,6,59,,stated,59,60,61,4096,138,no,pass
+A317565,unequal,king,0 1 2 3 4 5 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317565,unequal,king,0 1 2 3 4 5 7 8,column,2,1,,stated,1,2,3,16,1,yes,pass
+A317565,unequal,king,0 1 2 3 4 5 7 8,column,3,5,6,stated,5,7,7,64,6,yes,pass
+A317565,unequal,king,0 1 2 3 4 5 7 8,column,4,17,18,stated,17,19,19,256,28,no,pass
+A317565,unequal,king,0 1 2 3 4 5 7 8,column,5,62,63,stated,62,64,64,1024,121,no,pass
+A317565,unequal,king,0 1 2 3 4 5 7 8,column,6,,,new,221,223,223,4096,467,no,pass
+A317572,unequal,king,0 1 2 3 4 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317572,unequal,king,0 1 2 3 4 6 7 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A317572,unequal,king,0 1 2 3 4 6 7 8,column,3,11,12,stated,11,13,13,64,13,no,pass
+A317572,unequal,king,0 1 2 3 4 6 7 8,column,4,38,39,stated,38,40,40,256,50,no,pass
+A317572,unequal,king,0 1 2 3 4 6 7 8,column,5,,,new,158,160,160,1024,208,no,pass
+A317572,unequal,king,0 1 2 3 4 6 7 8,column,6,,,new,620,622,622,4096,840,no,pass
+A317604,unequal,king,0 1 2 3 5 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317604,unequal,king,0 1 2 3 5 6 7 8,column,2,4,5,stated,4,6,6,16,4,yes,pass
+A317604,unequal,king,0 1 2 3 5 6 7 8,column,3,16,17,stated,16,18,18,64,18,no,pass
+A317604,unequal,king,0 1 2 3 5 6 7 8,column,4,57,59,stated,57,60,60,256,65,no,pass
+A317604,unequal,king,0 1 2 3 5 6 7 8,column,5,,,new,224,228,228,1024,253,no,pass
+A317604,unequal,king,0 1 2 3 5 6 7 8,column,6,,,new,923,927,927,4096,1013,no,pass
+A317611,unequal,king,0 1 2 4 5 6 7 8,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317611,unequal,king,0 1 2 4 5 6 7 8,column,2,5,6,stated,5,7,7,16,5,yes,pass
+A317611,unequal,king,0 1 2 4 5 6 7 8,column,3,15,17,stated,15,18,18,62,18,yes,pass
+A317611,unequal,king,0 1 2 4 5 6 7 8,column,4,61,63,stated,61,64,64,256,68,no,pass
+A317611,unequal,king,0 1 2 4 5 6 7 8,column,5,,,new,219,223,223,1024,247,no,pass
+A317611,unequal,king,0 1 2 4 5 6 7 8,column,6,,,new,881,886,886,4096,999,no,pass
+A317697,unequal,king,0 1 3 4 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317697,unequal,king,0 1 3 4 5 6 7 8,column,2,4,,stated,4,5,6,12,4,yes,pass
+A317697,unequal,king,0 1 3 4 5 6 7 8,column,3,17,19,stated,17,20,20,64,18,no,pass
+A317697,unequal,king,0 1 3 4 5 6 7 8,column,4,52,55,stated,52,56,56,256,59,no,pass
+A317697,unequal,king,0 1 3 4 5 6 7 8,column,5,,,new,179,183,183,1024,214,no,pass
+A317697,unequal,king,0 1 3 4 5 6 7 8,column,6,,,new,653,657,657,4096,792,no,pass
+A317733,unequal,king,1 2 3 4 5 6 7 8,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317733,unequal,king,1 2 3 4 5 6 7 8,column,2,3,,stated,3,4,5,16,3,yes,pass
+A317733,unequal,king,1 2 3 4 5 6 7 8,column,3,6,,stated,6,7,8,64,6,yes,pass
+A317733,unequal,king,1 2 3 4 5 6 7 8,column,4,6,,stated,6,7,8,256,6,yes,pass
+A317733,unequal,king,1 2 3 4 5 6 7 8,column,5,21,,stated,21,22,23,1024,21,no,pass
+A317733,unequal,king,1 2 3 4 5 6 7 8,column,6,36,,stated,36,37,38,4096,45,no,pass
+A317733,unequal,king,1 2 3 4 5 6 7 8,column,7,81,,stated,81,82,83,16384,114,no,pass
+A317741,unequal,hva,2 3,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A317741,unequal,hva,2 3,column,2,6,,stated,6,7,8,14,7,yes,pass
+A317741,unequal,hva,2 3,column,3,10,13,stated,10,14,14,44,16,no,pass
+A317741,unequal,hva,2 3,column,4,23,26,stated,23,27,27,132,38,no,pass
+A317741,unequal,hva,2 3,column,5,33,39,stated,33,40,40,412,99,no,pass
+A317741,unequal,hva,2 3,column,6,56,63,stated,56,64,64,1160,183,no,pass
+A317741,unequal,hva,2 3,column,7,97,108,stated,97,109,109,3633,515,no,pass
+A317764,unequal,hva,0 1 2,column,1,1,,stated,1,2,3,4,1,yes,pass
+A317764,unequal,hva,0 1 2,column,2,4,6,stated,4,7,7,12,6,yes,pass
+A317764,unequal,hva,0 1 2,column,3,2,3,stated,2,4,4,31,7,yes,pass
+A317764,unequal,hva,0 1 2,column,4,5,6,stated,5,7,7,83,14,yes,pass
+A317764,unequal,hva,0 1 2,column,5,4,6,stated,4,7,7,225,23,yes,pass
+A317764,unequal,hva,0 1 2,column,6,7,10,stated,7,11,11,610,40,yes,pass
+A317764,unequal,hva,0 1 2,column,7,7,11,stated,7,12,12,1665,69,yes,pass
+A317773,unequal,hva,0 1 3,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317773,unequal,hva,0 1 3,column,2,6,,stated,6,7,8,12,6,yes,pass
+A317773,unequal,hva,0 1 3,column,3,17,23,stated,17,24,24,46,24,no,pass
+A317773,unequal,hva,0 1 3,column,4,14,23,stated,14,24,24,112,38,no,pass
+A317773,unequal,hva,0 1 3,column,5,33,41,stated,33,42,42,317,82,no,pass
+A317773,unequal,hva,0 1 3,column,6,65,72,stated,65,73,73,790,146,no,pass
+A317815,unequal,hva,0 2 3,column,1,1,,stated,1,2,3,1,1,yes,pass
+A317815,unequal,hva,0 2 3,column,2,6,,stated,6,7,8,15,8,yes,pass
+A317815,unequal,hva,0 2 3,column,3,17,19,stated,17,20,20,53,25,no,pass
+A317815,unequal,hva,0 2 3,column,4,48,52,stated,48,53,53,168,62,no,pass
+A317815,unequal,hva,0 2 3,column,5,,,new,85,100,100,548,154,no,pass
+A317815,unequal,hva,0 2 3,column,6,,,new,252,263,263,1841,426,no,pass
+A317823,unequal,hva,1 2 3,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317823,unequal,hva,1 2 3,column,2,6,,stated,6,7,8,16,6,yes,pass
+A317823,unequal,hva,1 2 3,column,3,16,18,stated,16,19,19,59,24,no,pass
+A317823,unequal,hva,1 2 3,column,4,37,43,stated,37,44,44,204,64,no,pass
+A317823,unequal,hva,1 2 3,column,5,94,99,stated,94,100,100,727,189,no,pass
+A317863,unequal,hva,1 2 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A317863,unequal,hva,1 2 4,column,2,8,,stated,8,9,10,15,8,yes,pass
+A317863,unequal,hva,1 2 4,column,3,26,32,stated,26,33,33,61,31,no,pass
+A317863,unequal,hva,1 2 4,column,4,,,new,102,107,107,240,116,no,pass
+A317863,unequal,hva,1 2 4,column,5,,,new,350,359,359,940,432,no,pass
+A317871,unequal,hva,2 3 5,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A317871,unequal,hva,2 3 5,column,2,6,,stated,6,7,8,14,7,yes,pass
+A317871,unequal,hva,2 3 5,column,3,18,,stated,18,19,20,52,22,no,pass
+A317871,unequal,hva,2 3 5,column,4,83,86,stated,83,87,87,218,94,no,pass
+A317871,unequal,hva,2 3 5,column,5,,,new,310,317,317,888,378,no,pass
+A317896,unequal,hva,2 3 4,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A317896,unequal,hva,2 3 4,column,2,5,6,stated,5,7,7,14,6,yes,pass
+A317896,unequal,hva,2 3 4,column,3,16,18,stated,16,19,19,56,20,no,pass
+A317896,unequal,hva,2 3 4,column,4,54,56,stated,54,57,57,224,74,no,pass
+A317896,unequal,hva,2 3 4,column,5,,,new,171,176,176,896,286,no,pass
+A317896,unequal,hva,2 3 4,column,6,,,new,623,628,628,3584,1120,no,pass
+A317902,unequal,hva,2 3 6,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A317902,unequal,hva,2 3 6,column,2,6,,stated,6,7,8,14,7,yes,pass
+A317902,unequal,hva,2 3 6,column,3,10,13,stated,10,14,14,44,16,no,pass
+A317902,unequal,hva,2 3 6,column,4,30,34,stated,30,35,35,152,50,no,pass
+A317902,unequal,hva,2 3 6,column,5,61,69,stated,61,70,70,557,166,no,pass
+A317902,unequal,hva,2 3 6,column,6,,,new,143,151,151,1761,367,no,pass
+A318016,unequal,hva,0 1 2 3,column,1,1,,stated,1,2,3,4,1,yes,pass
+A318016,unequal,hva,0 1 2 3,column,2,4,,stated,4,5,6,16,4,yes,pass
+A318016,unequal,hva,0 1 2 3,column,3,11,14,stated,11,15,15,59,16,no,pass
+A318016,unequal,hva,0 1 2 3,column,4,26,29,stated,26,30,30,211,40,no,pass
+A318016,unequal,hva,0 1 2 3,column,5,61,65,stated,61,66,66,762,127,no,pass
+A318016,unequal,hva,0 1 2 3,column,6,,,new,158,164,164,2755,390,no,pass
+A318024,unequal,hva,0 1 2 4,column,1,1,,stated,1,2,3,4,1,yes,pass
+A318024,unequal,hva,0 1 2 4,column,2,7,,stated,7,8,9,15,7,yes,pass
+A318024,unequal,hva,0 1 2 4,column,3,18,23,stated,18,24,24,61,27,no,pass
+A318024,unequal,hva,0 1 2 4,column,4,70,74,stated,70,75,75,243,97,no,pass
+A318024,unequal,hva,0 1 2 4,column,5,,,new,227,237,237,958,363,no,pass
+A318024,unequal,hva,0 1 2 4,column,6,,,new,771,780,780,3782,1380,no,pass
+A318037,unequal,hva,0 1 3 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A318037,unequal,hva,0 1 3 4,column,2,6,,stated,6,7,8,12,6,yes,pass
+A318037,unequal,hva,0 1 3 4,column,3,30,33,stated,30,34,34,63,32,no,pass
+A318037,unequal,hva,0 1 3 4,column,4,,,new,108,114,114,245,120,no,pass
+A318037,unequal,hva,0 1 3 4,column,5,,,new,376,385,385,967,453,no,pass
+A318037,unequal,hva,0 1 3 4,column,6,,,new,1443,1452,1452,3842,1754,no,pass
+A318045,unequal,hva,0 2 3 4,column,1,1,,stated,1,2,3,1,1,yes,pass
+A318045,unequal,hva,0 2 3 4,column,2,6,7,stated,6,8,8,15,7,yes,pass
+A318045,unequal,hva,0 2 3 4,column,3,21,23,stated,21,24,24,63,25,no,pass
+A318045,unequal,hva,0 2 3 4,column,4,72,74,stated,72,75,75,255,100,no,pass
+A318045,unequal,hva,0 2 3 4,column,5,,,new,246,251,251,1023,397,no,pass
+A318045,unequal,hva,0 2 3 4,column,6,,,new,850,856,856,4095,1574,no,pass
+A318068,unequal,hva,1 2 3 4,column,1,2,,stated,2,3,4,4,2,yes,pass
+A318068,unequal,hva,1 2 3 4,column,2,4,,stated,4,5,6,16,4,yes,pass
+A318068,unequal,hva,1 2 3 4,column,3,11,12,stated,11,13,13,64,14,no,pass
+A318068,unequal,hva,1 2 3 4,column,4,39,,stated,39,40,41,256,51,no,pass
+A318068,unequal,hva,1 2 3 4,column,5,,,new,111,114,114,1024,185,no,pass
+A318068,unequal,hva,1 2 3 4,column,6,,,new,356,359,359,4096,670,no,pass
+A318075,unequal,hva,0 1 2 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A318075,unequal,hva,0 1 2 5,column,2,4,6,stated,4,7,7,12,6,yes,pass
+A318075,unequal,hva,0 1 2 5,column,3,6,10,stated,6,11,11,47,15,yes,pass
+A318075,unequal,hva,0 1 2 5,column,4,18,21,stated,18,22,22,149,34,no,pass
+A318075,unequal,hva,0 1 2 5,column,5,29,33,stated,29,34,34,471,83,no,pass
+A318075,unequal,hva,0 1 2 5,column,6,56,61,stated,56,62,62,1520,225,no,pass
+A318082,unequal,hva,0 1 3 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A318082,unequal,hva,0 1 3 5,column,2,6,,stated,6,7,8,12,6,yes,pass
+A318082,unequal,hva,0 1 3 5,column,3,24,,stated,24,25,26,50,25,no,pass
+A318082,unequal,hva,0 1 3 5,column,4,,,new,101,102,103,204,102,no,pass
+A318082,unequal,hva,0 1 3 5,column,5,,,new,368,370,370,928,440,no,pass
+A318082,unequal,hva,0 1 3 5,column,6,,,new,1904,1906,1906,4032,2016,no,pass
+A318091,unequal,hva,0 2 3 5,column,1,1,,stated,1,2,3,1,1,yes,pass
+A318091,unequal,hva,0 2 3 5,column,2,6,,stated,6,7,8,15,8,yes,pass
+A318091,unequal,hva,0 2 3 5,column,3,,,new,24,25,26,59,29,no,pass
+A318091,unequal,hva,0 2 3 5,column,4,,,new,127,128,129,255,128,no,pass
+A318091,unequal,hva,0 2 3 5,column,5,,,new,511,512,513,1023,512,no,pass
+A318091,unequal,hva,0 2 3 5,column,6,,,new,2047,2048,2049,4095,2048,no,pass
+A318098,unequal,hva,1 2 3 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A318098,unequal,hva,1 2 3 5,column,2,6,,stated,6,7,8,16,6,yes,pass
+A318098,unequal,hva,1 2 3 5,column,3,19,21,stated,19,22,22,64,24,no,pass
+A318098,unequal,hva,1 2 3 5,column,4,72,73,stated,72,74,74,256,96,no,pass
+A318098,unequal,hva,1 2 3 5,column,5,,,new,248,252,252,1024,384,no,pass
+A318214,unequal,hva,1 2 4 5,column,1,2,,stated,2,3,4,4,2,no,pass
+A318214,unequal,hva,1 2 4 5,column,2,8,,stated,8,9,10,15,8,no,pass
+A318214,unequal,hva,1 2 4 5,column,3,32,33,stated,32,34,34,64,32,no,pass
+A318222,unequal,hva,2 3 4 5,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A318222,unequal,hva,2 3 4 5,column,2,5,6,stated,5,7,7,14,6,yes,pass
+A318222,unequal,hva,2 3 4 5,column,3,11,,stated,11,12,13,56,18,no,pass
+A318222,unequal,hva,2 3 4 5,column,4,36,39,stated,36,40,40,224,54,no,pass
+A318222,unequal,hva,2 3 4 5,column,5,,,new,138,141,141,896,193,no,pass
+A318343,unequal,hva,0 1 2 6,column,1,1,,stated,1,2,3,4,1,yes,pass
+A318343,unequal,hva,0 1 2 6,column,2,4,6,stated,4,7,7,12,6,yes,pass
+A318343,unequal,hva,0 1 2 6,column,3,5,6,stated,5,7,7,35,9,yes,pass
+A318343,unequal,hva,0 1 2 6,column,4,8,9,stated,8,10,10,99,19,no,pass
+A318343,unequal,hva,0 1 2 6,column,5,15,18,stated,15,19,19,287,41,no,pass
+A318343,unequal,hva,0 1 2 6,column,6,23,27,stated,23,28,28,818,89,no,pass
+A318343,unequal,hva,0 1 2 6,column,7,36,41,stated,36,42,42,2335,201,no,pass
+A318350,unequal,hva,0 1 3 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A318350,unequal,hva,0 1 3 6,column,2,6,,stated,6,7,8,12,6,yes,pass
+A318350,unequal,hva,0 1 3 6,column,3,19,25,stated,19,26,26,48,26,no,pass
+A318350,unequal,hva,0 1 3 6,column,4,37,45,stated,37,46,46,144,63,no,pass
+A318350,unequal,hva,0 1 3 6,column,5,,,new,89,102,102,450,153,no,pass
+A318423,unequal,hva,0 2 3 6,column,1,1,,stated,1,2,3,1,1,yes,pass
+A318423,unequal,hva,0 2 3 6,column,2,6,,stated,6,7,8,15,8,yes,pass
+A318423,unequal,hva,0 2 3 6,column,3,17,19,stated,17,20,20,53,25,no,pass
+A318423,unequal,hva,0 2 3 6,column,4,58,62,stated,58,63,63,188,74,no,pass
+A318423,unequal,hva,0 2 3 6,column,5,,,new,143,158,158,713,247,no,pass
+A318430,unequal,hva,1 2 3 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A318430,unequal,hva,1 2 3 6,column,2,6,,stated,6,7,8,16,6,yes,pass
+A318430,unequal,hva,1 2 3 6,column,3,17,20,stated,17,21,21,63,24,no,pass
+A318430,unequal,hva,1 2 3 6,column,4,53,59,stated,53,60,60,236,81,no,pass
+A318430,unequal,hva,1 2 3 6,column,5,,,new,153,163,163,903,285,no,pass
+A318545,unequal,hva,0 1 4 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A318545,unequal,hva,0 1 4 6,column,2,5,6,stated,5,7,7,5,5,yes,pass
+A318545,unequal,hva,0 1 4 6,column,3,7,8,stated,7,9,9,9,8,yes,pass
+A318545,unequal,hva,0 1 4 6,column,4,13,14,stated,13,15,15,17,14,no,pass
+A318545,unequal,hva,0 1 4 6,column,5,23,24,stated,23,25,25,31,24,no,pass
+A318545,unequal,hva,0 1 4 6,column,6,37,38,stated,37,39,39,57,40,no,pass
+A318545,unequal,hva,0 1 4 6,column,7,63,64,stated,63,65,65,105,69,no,pass
+A318552,unequal,hva,1 2 4 6,column,1,2,,stated,2,3,4,4,2,yes,pass
+A318552,unequal,hva,1 2 4 6,column,2,8,,stated,8,9,10,15,8,yes,pass
+A318552,unequal,hva,1 2 4 6,column,3,,,new,31,32,33,62,31,no,pass
+A318552,unequal,hva,1 2 4 6,column,4,,,new,127,128,129,253,127,no,pass
+A318552,unequal,hva,1 2 4 6,column,5,,,new,509,510,511,1018,509,no,pass
+A318552,unequal,hva,1 2 4 6,column,6,,,new,2044,2046,2046,4087,2044,no,pass
+A320364,unequal,hva,2 3 4 6,column,1,1,,stated,0,1,2,0,0,zero column,pass
+A320364,unequal,hva,2 3 4 6,column,2,5,6,stated,5,7,7,14,6,yes,pass
+A320364,unequal,hva,2 3 4 6,column,3,18,20,stated,18,21,21,56,21,no,pass
+A320364,unequal,hva,2 3 4 6,column,4,56,58,stated,56,59,59,224,77,no,pass
+A320364,unequal,hva,2 3 4 6,column,5,,,new,192,196,196,896,303,no,pass
+A320364,unequal,hva,2 3 4 6,column,6,,,new,696,701,701,3584,1199,no,pass
+A320371,unequal,hva,0 1 2 3 4,column,1,1,,stated,1,2,3,4,1,yes,pass
+A320371,unequal,hva,0 1 2 3 4,column,2,1,,stated,1,2,3,16,1,yes,pass
+A320371,unequal,hva,0 1 2 3 4,column,3,3,,stated,3,4,5,64,5,yes,pass
+A320371,unequal,hva,0 1 2 3 4,column,4,9,,stated,9,10,11,256,19,no,pass
+A320371,unequal,hva,0 1 2 3 4,column,5,25,26,stated,25,27,27,1024,67,no,pass
+A320371,unequal,hva,0 1 2 3 4,column,6,70,73,stated,70,74,74,4096,227,no,pass
+A320402,unequal,hva,0 1 2 3 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A320402,unequal,hva,0 1 2 3 5,column,2,4,,stated,4,5,6,16,4,yes,pass
+A320402,unequal,hva,0 1 2 3 5,column,3,12,14,stated,12,15,15,64,16,no,pass
+A320402,unequal,hva,0 1 2 3 5,column,4,40,41,stated,40,42,42,256,62,no,pass
+A320402,unequal,hva,0 1 2 3 5,column,5,,,new,137,140,140,1024,252,no,pass
+A320402,unequal,hva,0 1 2 3 5,column,6,,,new,468,473,473,4096,983,no,pass
+A320409,unequal,hva,0 1 2 4 5,column,1,1,,stated,1,2,3,4,1,yes,pass
+A320409,unequal,hva,0 1 2 4 5,column,2,7,,stated,7,8,9,15,7,yes,pass
+A320409,unequal,hva,0 1 2 4 5,column,3,23,25,stated,23,26,26,64,28,no,pass
+A320409,unequal,hva,0 1 2 4 5,column,4,83,85,stated,83,86,86,255,108,no,pass
+A320409,unequal,hva,0 1 2 4 5,column,5,,,new,318,323,323,1024,430,no,pass
+A320409,unequal,hva,0 1 2 4 5,column,6,,,new,1190,1197,1197,4095,1707,no,pass
+A326105,equal,hva,0 1 2 3 6,column,2,4,,stated,4,5,6,16,4,no,pass
+A326105,equal,hva,0 1 2 3 6,column,3,9,,stated,9,10,11,62,10,no,pass
+A326105,equal,hva,0 1 2 3 6,column,4,22,,stated,22,23,24,234,35,no,pass
+A326105,equal,hva,0 1 2 3 6,column,5,59,60,stated,59,61,61,886,125,no,pass
+A326165,unequal,hva,0 1 3 4 5,column,1,2,,stated,2,3,4,4,2,yes,pass
+A326165,unequal,hva,0 1 3 4 5,column,2,6,,stated,6,7,8,12,6,yes,pass
+A326165,unequal,hva,0 1 3 4 5,column,3,28,30,stated,28,31,31,64,31,no,pass
+A326165,unequal,hva,0 1 3 4 5,column,4,,,new,106,109,109,256,122,no,pass
+A326165,unequal,hva,0 1 3 4 5,column,5,,,new,375,382,382,1024,485,no,pass
+A299595,unequal,hva,0 1 4,column,6,,,new,6,10,10,52,21,no,standalone checker only
+A304141,unequal,king,0 2 3 6,column,6,,,new,140,146,146,1092,184,no,standalone checker only
+A305047,unequal,king,0 2 3 6 7,column,6,,,new,194,200,200,1539,232,no,standalone checker only
+A316733,unequal,king,0 2 3 6 7 8,column,6,,,new,194,200,200,1539,232,no,standalone checker only
+A318350,unequal,hva,0 1 3 6,column,6,,,new,149,160,160,1210,319,no,standalone checker only
+A303624,equal,hda,0 2 3 4 5 6,column,6,,,new,245,248,248,4095,366,no,standalone checker only
+A317823,unequal,hva,1 2 3,column,6,,,new,181,191,191,2573,559,no,standalone checker only
+A302889,equal,hda,0 2 3 4 5,column,6,,,new,375,379,379,4095,457,no,standalone checker only
+A318423,unequal,hva,0 2 3 6,column,6,,,new,440,451,451,2564,774,no,standalone checker only
+A302367,equal,hda,0 2 3 4,column,6,,,new,616,623,623,3847,726,no,standalone checker only
+A300372,equal,hva,2 3,column,6,,,new,389,395,395,2456,805,no,standalone checker only
+A318222,unequal,hva,2 3 4 5,column,6,,,new,437,441,441,3584,675,no,standalone checker only
+A304058,unequal,king,1 2 4 5,column,6,,,new,755,761,761,3714,850,no,standalone checker only
+A303084,equal,hda,0 2 3 4 6,column,6,,,new,761,766,766,4095,821,no,standalone checker only
+A303325,equal,hda,0 2 4 5 6,column,6,,,new,801,804,804,3910,883,no,standalone checker only
+A304347,unequal,king,0 1 2 4 5,column,6,,,new,769,774,774,3734,861,no,standalone checker only
+A300427,equal,hva,1 2 3,column,6,,,new,407,412,412,3276,859,no,standalone checker only
+A305360,unequal,king,0 2 3 5 8,column,6,,,new,851,857,857,3816,912,no,standalone checker only
+A305452,unequal,king,1 2 4 5 8,column,6,,,new,869,875,875,3913,948,no,standalone checker only
+A305022,unequal,king,2 3 4 5 7,column,6,,,new,650,654,654,4096,925,no,standalone checker only
+A316686,unequal,king,2 3 4 5 7 8,column,6,,,new,650,654,654,4096,925,no,standalone checker only
+A316218,unequal,king,0 1 2 4 5 8,column,6,,,new,869,875,875,3923,953,no,standalone checker only
+A318430,unequal,hva,1 2 3 6,column,6,,,new,439,448,448,3433,996,no,standalone checker only
+A317458,unequal,king,1 2 4 5 6 7 8,column,6,,,new,887,891,891,4096,1000,no,standalone checker only
+A316883,unequal,king,0 1 2 4 5 6 7,column,6,,,new,906,911,911,4096,1017,no,standalone checker only
+A316176,unequal,king,1 2 4 5 6 7,column,6,,,new,913,917,917,4096,1018,no,standalone checker only
+A305642,unequal,king,0 1 2 4 5 6,column,6,,,new,1001,1006,1006,4096,1045,no,standalone checker only
+A304704,unequal,king,1 2 4 5 6,column,6,,,new,1016,1019,1019,4096,1046,no,standalone checker only
+A317153,unequal,king,0 1 2 4 5 7 8,column,6,,,new,967,970,970,4096,1048,no,standalone checker only
+A304952,unequal,king,0 2 3 5 7,column,6,,,new,1036,1040,1040,4076,1048,no,standalone checker only
+A305911,unequal,king,0 1 2 4 5 7,column,6,,,new,967,970,970,4096,1048,no,standalone checker only
+A317036,unequal,king,0 1 2 4 5 6 8,column,6,,,new,1002,1007,1007,4096,1048,no,standalone checker only
+A316123,unequal,king,0 2 3 5 6 7,column,6,,,new,1034,1038,1038,4096,1053,no,standalone checker only
+A316455,unequal,king,1 2 4 5 6 8,column,6,,,new,1018,1021,1021,4096,1049,no,standalone checker only
+A302460,equal,hda,0 2 3 5,column,6,,,new,1054,1056,1056,4092,1054,no,standalone checker only
+A316757,unequal,king,1 2 4 6 7 8,column,6,,,new,1052,1055,1055,4094,1055,no,standalone checker only
+A305097,unequal,king,1 2 4 6 7,column,6,,,new,1053,1055,1055,4094,1055,no,standalone checker only
+A303242,equal,hda,0 2 3 5 6,column,6,,,new,1054,1056,1056,4092,1054,no,standalone checker only
+A302728,equal,hda,1 2 4 6,column,6,,,new,1056,1058,1058,4096,1056,no,standalone checker only
+A304676,unequal,king,0 2 3 5 6,column,6,,,new,1044,1048,1048,4096,1056,no,standalone checker only
+A301669,equal,hv,1 2 4,column,6,,,new,1056,1057,1058,4096,1056,no,standalone checker only
+A300380,equal,hva,0 2 3,column,6,,,new,911,917,917,2986,1170,no,standalone checker only
+A300682,equal,hva,0 2 3 6,column,6,,,new,937,943,943,3070,1216,no,standalone checker only
+A317871,unequal,hva,2 3 5,column,6,,,new,1188,1196,1196,3524,1472,no,standalone checker only
+A300612,equal,hva,1 2 3 5,column,6,,,new,884,890,890,4096,1529,no,standalone checker only
+A301354,equal,hva,1 2 3 5 6,column,6,,,new,905,911,911,4096,1529,no,standalone checker only
+A318098,unequal,hva,1 2 3 5,column,6,,,new,912,916,916,4096,1536,no,standalone checker only
+A317863,unequal,hva,1 2 4,column,6,,,new,1241,1250,1250,3688,1646,no,standalone checker only
+A326165,unequal,hva,0 1 3 4 5,column,6,,,new,1405,1411,1411,4096,1936,no,standalone checker only
+A300769,equal,hva,1 2 4 6,column,6,,,new,2042,2044,2044,4086,2043,no,standalone checker only
+A300605,equal,hva,0 2 3 5,column,6,,,new,2047,2049,2049,4094,2047,no,standalone checker only

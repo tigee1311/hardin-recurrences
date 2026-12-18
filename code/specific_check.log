@@ -1,0 +1,31 @@
+A297978 column 1 order 0 from n = 1 lumped 0 PROVED onset sharp terms match
+A297978 column 2 order 3 from n = 4 lumped 3 PROVED onset sharp terms match
+A297978 column 3 order 13 from n = 16 lumped 16 PROVED onset sharp terms match
+A297978 column 4 order 46 from n = 50 lumped 57 PROVED onset sharp terms match
+A297978 column 5 order 178 from n = 182 lumped 222 PROVED onset sharp terms match
+A297978 column 6 order 667 from n = 672 lumped 877 PROVED onset sharp terms match
+A300944 column 2 order 7 from n = 8 lumped 7 PROVED onset sharp terms match
+A300944 column 3 order 31 from n = 33 lumped 32 PROVED onset sharp terms match
+A300944 column 4 order 128 from n = 130 lumped 128 PROVED onset sharp terms match
+A300944 column 5 order 512 from n = 514 lumped 512 PROVED onset sharp terms match
+A300944 column 6 order 2048 from n = 2049 lumped 2048 PROVED onset sharp terms match
+A301841 column 1 order 1 from n = 2 lumped 1 PROVED onset sharp terms match
+A301841 column 2 order 1 from n = 2 lumped 1 PROVED onset sharp terms match
+A301841 column 3 order 2 from n = 4 lumped 4 PROVED onset sharp terms match
+A301841 column 4 order 5 from n = 7 lumped 11 PROVED onset sharp terms match
+A301841 column 5 order 11 from n = 14 lumped 31 PROVED onset sharp terms match
+A301841 column 6 order 25 from n = 28 lumped 89 PROVED onset sharp terms match
+A301841 column 7 order 53 from n = 57 lumped 256 PROVED onset sharp terms match
+A301841 row 1 order 1 from n = 2 lumped 1 PROVED onset sharp terms match
+A301841 row 2 order 4 from n = 7 lumped 6 PROVED onset sharp terms match
+A301841 row 3 order 12 from n = 15 lumped 20 PROVED onset sharp terms match
+A301841 row 4 order 35 from n = 39 lumped 76 PROVED onset sharp terms match
+A301841 row 5 order 99 from n = 105 lumped 300 PROVED onset sharp terms match
+A318091 column 1 order 1 from n = 2 lumped 1 PROVED onset sharp terms match
+A318091 column 2 order 6 from n = 7 lumped 8 PROVED onset sharp terms match
+A318091 column 3 order 24 from n = 25 lumped 29 PROVED onset sharp terms match
+A318091 column 4 order 127 from n = 128 lumped 128 PROVED onset sharp terms match
+A318091 column 5 order 511 from n = 512 lumped 512 PROVED onset sharp terms match
+A318091 column 6 order 2047 from n = 2048 lumped 2048 PROVED onset sharp terms match
+checked 29 problems 0
+EXIT 0

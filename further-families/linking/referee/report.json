@@ -1,0 +1,3371 @@
+[
+ {
+  "anum": "A220547",
+  "table": "A220553",
+  "kind": "column",
+  "width": 2,
+  "edges": "HVA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 4,
+  "stated_onset": null,
+  "effective_onset": 4,
+  "raw_states": 4,
+  "lumped_states": 4,
+  "n0": 6,
+  "zero_block": [
+   6,
+   9
+  ],
+  "direct_checked": [
+   5
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 4,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 4,
+   "zero_block": [
+    6,
+    9
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220548",
+  "table": "A220553",
+  "kind": "column",
+  "width": 3,
+  "edges": "HVA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 7,
+  "stated_onset": null,
+  "effective_onset": 7,
+  "raw_states": 8,
+  "lumped_states": 8,
+  "n0": 9,
+  "zero_block": [
+   9,
+   16
+  ],
+  "direct_checked": [
+   8
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 7,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    9,
+    16
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220549",
+  "table": "A220553",
+  "kind": "column",
+  "width": 4,
+  "edges": "HVA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 16,
+  "stated_onset": null,
+  "effective_onset": 16,
+  "raw_states": 16,
+  "lumped_states": 16,
+  "n0": 18,
+  "zero_block": [
+   18,
+   33
+  ],
+  "direct_checked": [
+   17
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 16,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 16,
+   "zero_block": [
+    18,
+    33
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220550",
+  "table": "A220553",
+  "kind": "column",
+  "width": 5,
+  "edges": "HVA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 32,
+  "stated_onset": null,
+  "effective_onset": 32,
+  "raw_states": 32,
+  "lumped_states": 32,
+  "n0": 34,
+  "zero_block": [
+   34,
+   65
+  ],
+  "direct_checked": [
+   33
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 32,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 32,
+   "zero_block": [
+    34,
+    65
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220551",
+  "table": "A220553",
+  "kind": "column",
+  "width": 6,
+  "edges": "HVA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 64,
+  "stated_onset": null,
+  "effective_onset": 64,
+  "raw_states": 64,
+  "lumped_states": 64,
+  "n0": 66,
+  "zero_block": [
+   66,
+   129
+  ],
+  "direct_checked": [
+   65
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 64,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 64,
+   "zero_block": [
+    66,
+    129
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220558",
+  "table": "A220562",
+  "kind": "column",
+  "width": 4,
+  "edges": "HA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 4,
+  "stated_onset": null,
+  "effective_onset": 4,
+  "raw_states": 8,
+  "lumped_states": 5,
+  "n0": 6,
+  "zero_block": [
+   6,
+   10
+  ],
+  "direct_checked": [
+   5
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 4,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    6,
+    13
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220559",
+  "table": "A220562",
+  "kind": "column",
+  "width": 5,
+  "edges": "HA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 4,
+  "stated_onset": 5,
+  "effective_onset": 5,
+  "raw_states": 16,
+  "lumped_states": 9,
+  "n0": 6,
+  "zero_block": [
+   6,
+   14
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 4,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 5,
+  "onset_correct": true,
+  "note": "exact: holds for n > 5 and fails at n = 5",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 16,
+   "zero_block": [
+    6,
+    21
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220560",
+  "table": "A220562",
+  "kind": "column",
+  "width": 6,
+  "edges": "HA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 8,
+  "stated_onset": 9,
+  "effective_onset": 9,
+  "raw_states": 32,
+  "lumped_states": 18,
+  "n0": 10,
+  "zero_block": [
+   10,
+   27
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 8,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 9,
+  "onset_correct": true,
+  "note": "exact: holds for n > 9 and fails at n = 9",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 32,
+   "zero_block": [
+    10,
+    41
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220561",
+  "table": "A220562",
+  "kind": "column",
+  "width": 7,
+  "edges": "HA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 6,
+  "stated_onset": 9,
+  "effective_onset": 9,
+  "raw_states": 64,
+  "lumped_states": 36,
+  "n0": 10,
+  "zero_block": [
+   10,
+   45
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 6,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 9,
+  "onset_correct": true,
+  "note": "exact: holds for n > 9 and fails at n = 9",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 64,
+   "zero_block": [
+    10,
+    73
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220563",
+  "table": "A220562",
+  "kind": "row",
+  "width": 2,
+  "edges": "AV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 4,
+  "stated_onset": null,
+  "effective_onset": 4,
+  "raw_states": 4,
+  "lumped_states": 4,
+  "n0": 6,
+  "zero_block": [
+   6,
+   9
+  ],
+  "direct_checked": [
+   5
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 4,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 4,
+   "zero_block": [
+    6,
+    9
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220564",
+  "table": "A220562",
+  "kind": "row",
+  "width": 3,
+  "edges": "AV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 7,
+  "stated_onset": null,
+  "effective_onset": 7,
+  "raw_states": 8,
+  "lumped_states": 8,
+  "n0": 9,
+  "zero_block": [
+   9,
+   16
+  ],
+  "direct_checked": [
+   8
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 7,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    9,
+    16
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220565",
+  "table": "A220562",
+  "kind": "row",
+  "width": 4,
+  "edges": "AV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 15,
+  "stated_onset": null,
+  "effective_onset": 15,
+  "raw_states": 16,
+  "lumped_states": 16,
+  "n0": 17,
+  "zero_block": [
+   17,
+   32
+  ],
+  "direct_checked": [
+   16
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 15,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 16,
+   "zero_block": [
+    17,
+    32
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220566",
+  "table": "A220562",
+  "kind": "row",
+  "width": 5,
+  "edges": "AV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 32,
+  "stated_onset": null,
+  "effective_onset": 32,
+  "raw_states": 32,
+  "lumped_states": 32,
+  "n0": 34,
+  "zero_block": [
+   34,
+   65
+  ],
+  "direct_checked": [
+   33
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 32,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 32,
+   "zero_block": [
+    34,
+    65
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220567",
+  "table": "A220562",
+  "kind": "row",
+  "width": 6,
+  "edges": "AV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 64,
+  "stated_onset": null,
+  "effective_onset": 64,
+  "raw_states": 64,
+  "lumped_states": 64,
+  "n0": 66,
+  "zero_block": [
+   66,
+   129
+  ],
+  "direct_checked": [
+   65
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 64,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 64,
+   "zero_block": [
+    66,
+    129
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220590",
+  "table": "A220595",
+  "kind": "column",
+  "width": 2,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 4,
+  "stated_onset": null,
+  "effective_onset": 4,
+  "raw_states": 5,
+  "lumped_states": 4,
+  "n0": 6,
+  "zero_block": [
+   6,
+   9
+  ],
+  "direct_checked": [
+   5
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 4,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 5,
+   "zero_block": [
+    6,
+    10
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220591",
+  "table": "A220595",
+  "kind": "column",
+  "width": 3,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 10,
+  "stated_onset": null,
+  "effective_onset": 10,
+  "raw_states": 14,
+  "lumped_states": 10,
+  "n0": 12,
+  "zero_block": [
+   12,
+   21
+  ],
+  "direct_checked": [
+   11
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 10,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 14,
+   "zero_block": [
+    12,
+    25
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220592",
+  "table": "A220595",
+  "kind": "column",
+  "width": 4,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 25,
+  "stated_onset": null,
+  "effective_onset": 25,
+  "raw_states": 41,
+  "lumped_states": 25,
+  "n0": 27,
+  "zero_block": [
+   27,
+   51
+  ],
+  "direct_checked": [
+   26
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 25,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 41,
+   "zero_block": [
+    27,
+    67
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220593",
+  "table": "A220595",
+  "kind": "column",
+  "width": 5,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 60,
+  "stated_onset": null,
+  "effective_onset": 60,
+  "raw_states": 122,
+  "lumped_states": 70,
+  "n0": 62,
+  "zero_block": [
+   62,
+   131
+  ],
+  "direct_checked": [
+   61
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 60,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 122,
+   "zero_block": [
+    62,
+    183
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220597",
+  "table": "A220602",
+  "kind": "column",
+  "width": 3,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": true,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 8,
+  "stated_onset": null,
+  "effective_onset": 8,
+  "raw_states": 16,
+  "lumped_states": 11,
+  "n0": 10,
+  "zero_block": [
+   10,
+   20
+  ],
+  "direct_checked": [
+   9
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 8,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 16,
+   "zero_block": [
+    10,
+    25
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220598",
+  "table": "A220602",
+  "kind": "column",
+  "width": 4,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": true,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 25,
+  "stated_onset": null,
+  "effective_onset": 25,
+  "raw_states": 64,
+  "lumped_states": 34,
+  "n0": 27,
+  "zero_block": [
+   27,
+   60
+  ],
+  "direct_checked": [
+   26
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 25,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 64,
+   "zero_block": [
+    27,
+    90
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220599",
+  "table": "A220602",
+  "kind": "column",
+  "width": 5,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": true,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 58,
+  "stated_onset": null,
+  "effective_onset": 58,
+  "raw_states": 256,
+  "lumped_states": 109,
+  "n0": 60,
+  "zero_block": [
+   60,
+   168
+  ],
+  "direct_checked": [
+   59
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 58,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 256,
+   "zero_block": [
+    60,
+    315
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220611",
+  "table": "A220614",
+  "kind": "column",
+  "width": 5,
+  "edges": "HV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 5,
+  "stated_onset": null,
+  "effective_onset": 5,
+  "raw_states": 10,
+  "lumped_states": 5,
+  "n0": 7,
+  "zero_block": [
+   7,
+   11
+  ],
+  "direct_checked": [
+   6
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 5,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 10,
+   "zero_block": [
+    7,
+    16
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220612",
+  "table": "A220614",
+  "kind": "column",
+  "width": 6,
+  "edges": "HV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 14,
+  "stated_onset": null,
+  "effective_onset": 14,
+  "raw_states": 20,
+  "lumped_states": 14,
+  "n0": 16,
+  "zero_block": [
+   16,
+   29
+  ],
+  "direct_checked": [
+   15
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 14,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 20,
+   "zero_block": [
+    16,
+    35
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220613",
+  "table": "A220614",
+  "kind": "column",
+  "width": 7,
+  "edges": "HV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 14,
+  "stated_onset": null,
+  "effective_onset": 14,
+  "raw_states": 35,
+  "lumped_states": 18,
+  "n0": 16,
+  "zero_block": [
+   16,
+   33
+  ],
+  "direct_checked": [
+   15
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 14,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 35,
+   "zero_block": [
+    16,
+    50
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220616",
+  "table": "A220621",
+  "kind": "column",
+  "width": 3,
+  "edges": "HDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 4,
+  "stated_onset": null,
+  "effective_onset": 4,
+  "raw_states": 6,
+  "lumped_states": 4,
+  "n0": 6,
+  "zero_block": [
+   6,
+   9
+  ],
+  "direct_checked": [
+   5
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 4,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 6,
+   "zero_block": [
+    6,
+    11
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220617",
+  "table": "A220621",
+  "kind": "column",
+  "width": 4,
+  "edges": "HDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 10,
+  "stated_onset": null,
+  "effective_onset": 10,
+  "raw_states": 16,
+  "lumped_states": 10,
+  "n0": 12,
+  "zero_block": [
+   12,
+   21
+  ],
+  "direct_checked": [
+   11
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 10,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 16,
+   "zero_block": [
+    12,
+    27
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220618",
+  "table": "A220621",
+  "kind": "column",
+  "width": 5,
+  "edges": "HDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 10,
+  "stated_onset": null,
+  "effective_onset": 10,
+  "raw_states": 28,
+  "lumped_states": 13,
+  "n0": 12,
+  "zero_block": [
+   12,
+   24
+  ],
+  "direct_checked": [
+   11
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 10,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 28,
+   "zero_block": [
+    12,
+    39
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220619",
+  "table": "A220621",
+  "kind": "column",
+  "width": 6,
+  "edges": "HDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 36,
+  "stated_onset": null,
+  "effective_onset": 36,
+  "raw_states": 64,
+  "lumped_states": 36,
+  "n0": 38,
+  "zero_block": [
+   38,
+   73
+  ],
+  "direct_checked": [
+   37
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 36,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 64,
+   "zero_block": [
+    38,
+    101
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220620",
+  "table": "A220621",
+  "kind": "column",
+  "width": 7,
+  "edges": "HDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 37,
+  "stated_onset": null,
+  "effective_onset": 37,
+  "raw_states": 120,
+  "lumped_states": 56,
+  "n0": 39,
+  "zero_block": [
+   39,
+   94
+  ],
+  "direct_checked": [
+   38
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 37,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 120,
+   "zero_block": [
+    39,
+    158
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220622",
+  "table": "A220621",
+  "kind": "row",
+  "width": 3,
+  "edges": "ADV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 6,
+  "stated_onset": null,
+  "effective_onset": 6,
+  "raw_states": 8,
+  "lumped_states": 6,
+  "n0": 8,
+  "zero_block": [
+   8,
+   13
+  ],
+  "direct_checked": [
+   7
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 6,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    8,
+    15
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220623",
+  "table": "A220621",
+  "kind": "row",
+  "width": 4,
+  "edges": "ADV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 10,
+  "stated_onset": null,
+  "effective_onset": 10,
+  "raw_states": 16,
+  "lumped_states": 10,
+  "n0": 12,
+  "zero_block": [
+   12,
+   21
+  ],
+  "direct_checked": [
+   11
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 10,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 16,
+   "zero_block": [
+    12,
+    27
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220624",
+  "table": "A220621",
+  "kind": "row",
+  "width": 5,
+  "edges": "ADV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 17,
+  "stated_onset": null,
+  "effective_onset": 17,
+  "raw_states": 32,
+  "lumped_states": 20,
+  "n0": 19,
+  "zero_block": [
+   19,
+   38
+  ],
+  "direct_checked": [
+   18
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 17,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 32,
+   "zero_block": [
+    19,
+    50
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220625",
+  "table": "A220621",
+  "kind": "row",
+  "width": 6,
+  "edges": "ADV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 36,
+  "stated_onset": null,
+  "effective_onset": 36,
+  "raw_states": 64,
+  "lumped_states": 36,
+  "n0": 38,
+  "zero_block": [
+   38,
+   73
+  ],
+  "direct_checked": [
+   37
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 36,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 64,
+   "zero_block": [
+    38,
+    101
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220626",
+  "table": "A220621",
+  "kind": "row",
+  "width": 7,
+  "edges": "ADV",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 72,
+  "stated_onset": null,
+  "effective_onset": 72,
+  "raw_states": 128,
+  "lumped_states": 72,
+  "n0": 74,
+  "zero_block": [
+   74,
+   145
+  ],
+  "direct_checked": [
+   73
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 72,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 128,
+   "zero_block": [
+    74,
+    201
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220629",
+  "table": "A220632",
+  "kind": "column",
+  "width": 5,
+  "edges": "HA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 5,
+  "stated_onset": null,
+  "effective_onset": 5,
+  "raw_states": 8,
+  "lumped_states": 5,
+  "n0": 7,
+  "zero_block": [
+   7,
+   11
+  ],
+  "direct_checked": [
+   6
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 5,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    7,
+    14
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220630",
+  "table": "A220632",
+  "kind": "column",
+  "width": 6,
+  "edges": "HA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 9,
+  "stated_onset": null,
+  "effective_onset": 9,
+  "raw_states": 16,
+  "lumped_states": 9,
+  "n0": 11,
+  "zero_block": [
+   11,
+   19
+  ],
+  "direct_checked": [
+   10
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 9,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 16,
+   "zero_block": [
+    11,
+    26
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220631",
+  "table": "A220632",
+  "kind": "column",
+  "width": 7,
+  "edges": "HA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 14,
+  "stated_onset": null,
+  "effective_onset": 14,
+  "raw_states": 32,
+  "lumped_states": 18,
+  "n0": 16,
+  "zero_block": [
+   16,
+   33
+  ],
+  "direct_checked": [
+   15
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 14,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 32,
+   "zero_block": [
+    16,
+    47
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220633",
+  "table": "A220632",
+  "kind": "row",
+  "width": 3,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 3,
+  "stated_onset": 5,
+  "effective_onset": 5,
+  "raw_states": 9,
+  "lumped_states": 5,
+  "n0": 6,
+  "zero_block": [
+   6,
+   10
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 3,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 5,
+  "onset_correct": true,
+  "note": "exact: holds for n > 5 and fails at n = 5",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 9,
+   "zero_block": [
+    6,
+    14
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220634",
+  "table": "A220632",
+  "kind": "row",
+  "width": 4,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 6,
+  "stated_onset": 9,
+  "effective_onset": 9,
+  "raw_states": 27,
+  "lumped_states": 14,
+  "n0": 10,
+  "zero_block": [
+   10,
+   23
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 6,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 9,
+  "onset_correct": true,
+  "note": "exact: holds for n > 9 and fails at n = 9",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 27,
+   "zero_block": [
+    10,
+    36
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220635",
+  "table": "A220632",
+  "kind": "row",
+  "width": 5,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 13,
+  "stated_onset": 17,
+  "effective_onset": 17,
+  "raw_states": 81,
+  "lumped_states": 39,
+  "n0": 18,
+  "zero_block": [
+   18,
+   56
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 13,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 17,
+  "onset_correct": true,
+  "note": "exact: holds for n > 17 and fails at n = 17",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 81,
+   "zero_block": [
+    18,
+    98
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220636",
+  "table": "A220632",
+  "kind": "row",
+  "width": 6,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 27,
+  "stated_onset": 32,
+  "effective_onset": 32,
+  "raw_states": 243,
+  "lumped_states": 111,
+  "n0": 33,
+  "zero_block": [
+   33,
+   143
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 27,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 32,
+  "onset_correct": true,
+  "note": "exact: holds for n > 32 and fails at n = 32",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 243,
+   "zero_block": [
+    33,
+    275
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220637",
+  "table": "A220632",
+  "kind": "row",
+  "width": 7,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 57,
+  "stated_onset": 63,
+  "effective_onset": 63,
+  "raw_states": 729,
+  "lumped_states": 320,
+  "n0": 64,
+  "zero_block": [
+   64,
+   383
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 57,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 63,
+  "onset_correct": true,
+  "note": "exact: holds for n > 63 and fails at n = 63",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 729,
+   "zero_block": [
+    64,
+    792
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220639",
+  "table": "A220644",
+  "kind": "column",
+  "width": 3,
+  "edges": "HVDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 0,
+  "order": 6,
+  "stated_onset": null,
+  "effective_onset": 5,
+  "raw_states": 8,
+  "lumped_states": 6,
+  "n0": 8,
+  "zero_block": [
+   8,
+   13
+  ],
+  "direct_checked": [
+   6,
+   7
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 6,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    8,
+    15
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220640",
+  "table": "A220644",
+  "kind": "column",
+  "width": 4,
+  "edges": "HVDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 0,
+  "order": 9,
+  "stated_onset": null,
+  "effective_onset": 8,
+  "raw_states": 16,
+  "lumped_states": 10,
+  "n0": 11,
+  "zero_block": [
+   11,
+   20
+  ],
+  "direct_checked": [
+   9,
+   10
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 9,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "raw_proof": {
+   "states": 16,
+   "zero_block": [
+    11,
+    26
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220641",
+  "table": "A220644",
+  "kind": "column",
+  "width": 5,
+  "edges": "HVDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 0,
+  "order": 17,
+  "stated_onset": null,
+  "effective_onset": 16,
+  "raw_states": 32,
+  "lumped_states": 20,
+  "n0": 19,
+  "zero_block": [
+   19,
+   38
+  ],
+  "direct_checked": [
+   17,
+   18
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 17,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "raw_proof": {
+   "states": 32,
+   "zero_block": [
+    19,
+    50
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220642",
+  "table": "A220644",
+  "kind": "column",
+  "width": 6,
+  "edges": "HVDA",
+  "maxdeg": 1,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 0,
+  "order": 36,
+  "stated_onset": null,
+  "effective_onset": 35,
+  "raw_states": 64,
+  "lumped_states": 36,
+  "n0": 38,
+  "zero_block": [
+   38,
+   73
+  ],
+  "direct_checked": [
+   36,
+   37
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 36,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "raw_proof": {
+   "states": 64,
+   "zero_block": [
+    38,
+    101
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220647",
+  "table": "A220652",
+  "kind": "column",
+  "width": 2,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": true,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 4,
+  "stated_onset": null,
+  "effective_onset": 4,
+  "raw_states": 8,
+  "lumped_states": 5,
+  "n0": 6,
+  "zero_block": [
+   6,
+   10
+  ],
+  "direct_checked": [
+   5
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 4,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    6,
+    13
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220648",
+  "table": "A220652",
+  "kind": "column",
+  "width": 3,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": true,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 10,
+  "stated_onset": null,
+  "effective_onset": 10,
+  "raw_states": 50,
+  "lumped_states": 12,
+  "n0": 12,
+  "zero_block": [
+   12,
+   23
+  ],
+  "direct_checked": [
+   11
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 10,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 50,
+   "zero_block": [
+    12,
+    61
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220649",
+  "table": "A220652",
+  "kind": "column",
+  "width": 4,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": true,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 25,
+  "stated_onset": null,
+  "effective_onset": 25,
+  "raw_states": 322,
+  "lumped_states": 34,
+  "n0": 27,
+  "zero_block": [
+   27,
+   60
+  ],
+  "direct_checked": [
+   26
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 25,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 322,
+   "zero_block": [
+    27,
+    348
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220676",
+  "table": "A220681",
+  "kind": "column",
+  "width": 3,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 7,
+  "stated_onset": null,
+  "effective_onset": 7,
+  "raw_states": 15,
+  "lumped_states": 8,
+  "n0": 9,
+  "zero_block": [
+   9,
+   16
+  ],
+  "direct_checked": [
+   8
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 7,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 15,
+   "zero_block": [
+    9,
+    23
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220677",
+  "table": "A220681",
+  "kind": "column",
+  "width": 4,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 30,
+  "stated_onset": null,
+  "effective_onset": 30,
+  "raw_states": 60,
+  "lumped_states": 38,
+  "n0": 32,
+  "zero_block": [
+   32,
+   69
+  ],
+  "direct_checked": [
+   31
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 30,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 60,
+   "zero_block": [
+    32,
+    91
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220678",
+  "table": "A220681",
+  "kind": "column",
+  "width": 5,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 80,
+  "stated_onset": null,
+  "effective_onset": 80,
+  "raw_states": 240,
+  "lumped_states": 142,
+  "n0": 82,
+  "zero_block": [
+   82,
+   223
+  ],
+  "direct_checked": [
+   81
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 80,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 240,
+   "zero_block": [
+    82,
+    321
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220683",
+  "table": "A220688",
+  "kind": "column",
+  "width": 3,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 5,
+  "stated_onset": 6,
+  "effective_onset": 6,
+  "raw_states": 9,
+  "lumped_states": 7,
+  "n0": 7,
+  "zero_block": [
+   7,
+   13
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 5,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 6,
+  "onset_correct": true,
+  "note": "exact: holds for n > 6 and fails at n = 6",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 9,
+   "zero_block": [
+    7,
+    15
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220684",
+  "table": "A220688",
+  "kind": "column",
+  "width": 4,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 18,
+  "stated_onset": null,
+  "effective_onset": 18,
+  "raw_states": 27,
+  "lumped_states": 23,
+  "n0": 20,
+  "zero_block": [
+   20,
+   42
+  ],
+  "direct_checked": [
+   19
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 18,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 27,
+   "zero_block": [
+    20,
+    46
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220685",
+  "table": "A220688",
+  "kind": "column",
+  "width": 5,
+  "edges": "HVA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 36,
+  "stated_onset": 37,
+  "effective_onset": 37,
+  "raw_states": 81,
+  "lumped_states": 68,
+  "n0": 38,
+  "zero_block": [
+   38,
+   105
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 36,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 37,
+  "onset_correct": true,
+  "note": "exact: holds for n > 37 and fails at n = 37",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 81,
+   "zero_block": [
+    38,
+    118
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220705",
+  "table": "A220708",
+  "kind": "column",
+  "width": 5,
+  "edges": "HA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 6,
+  "stated_onset": null,
+  "effective_onset": 6,
+  "raw_states": 6,
+  "lumped_states": 6,
+  "n0": 8,
+  "zero_block": [
+   8,
+   13
+  ],
+  "direct_checked": [
+   7
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 6,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 6,
+   "zero_block": [
+    8,
+    13
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220706",
+  "table": "A220708",
+  "kind": "column",
+  "width": 6,
+  "edges": "HA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 10,
+  "stated_onset": null,
+  "effective_onset": 10,
+  "raw_states": 10,
+  "lumped_states": 10,
+  "n0": 12,
+  "zero_block": [
+   12,
+   21
+  ],
+  "direct_checked": [
+   11
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 10,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 10,
+   "zero_block": [
+    12,
+    21
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220707",
+  "table": "A220708",
+  "kind": "column",
+  "width": 7,
+  "edges": "HA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 20,
+  "stated_onset": null,
+  "effective_onset": 20,
+  "raw_states": 20,
+  "lumped_states": 20,
+  "n0": 22,
+  "zero_block": [
+   22,
+   41
+  ],
+  "direct_checked": [
+   21
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 20,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 20,
+   "zero_block": [
+    22,
+    41
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220709",
+  "table": "A220708",
+  "kind": "row",
+  "width": 4,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 6,
+  "stated_onset": 7,
+  "effective_onset": 7,
+  "raw_states": 26,
+  "lumped_states": 8,
+  "n0": 8,
+  "zero_block": [
+   8,
+   15
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 6,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 7,
+  "onset_correct": true,
+  "note": "exact: holds for n > 7 and fails at n = 7",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 26,
+   "zero_block": [
+    8,
+    33
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220710",
+  "table": "A220708",
+  "kind": "row",
+  "width": 5,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 7,
+  "stated_onset": 11,
+  "effective_onset": 11,
+  "raw_states": 90,
+  "lumped_states": 22,
+  "n0": 12,
+  "zero_block": [
+   12,
+   33
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 7,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 11,
+  "onset_correct": true,
+  "note": "exact: holds for n > 11 and fails at n = 11",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 90,
+   "zero_block": [
+    12,
+    101
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220711",
+  "table": "A220708",
+  "kind": "row",
+  "width": 6,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 20,
+  "stated_onset": 24,
+  "effective_onset": 24,
+  "raw_states": 317,
+  "lumped_states": 45,
+  "n0": 25,
+  "zero_block": [
+   25,
+   69
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 20,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 24,
+  "onset_correct": true,
+  "note": "exact: holds for n > 24 and fails at n = 24",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 317,
+   "zero_block": [
+    25,
+    341
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220712",
+  "table": "A220708",
+  "kind": "row",
+  "width": 7,
+  "edges": "AV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 26,
+  "stated_onset": 32,
+  "effective_onset": 32,
+  "raw_states": 1144,
+  "lumped_states": 116,
+  "n0": 33,
+  "zero_block": [
+   33,
+   148
+  ],
+  "direct_checked": [],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 26,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": 32,
+  "onset_correct": true,
+  "note": "exact: holds for n > 32 and fails at n = 32",
+  "holds_at_n_eq_d_with_a0_1": false,
+  "raw_proof": {
+   "states": 1144,
+   "zero_block": [
+    33,
+    1176
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220713",
+  "table": "A220718",
+  "kind": "column",
+  "width": 2,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 6,
+  "stated_onset": null,
+  "effective_onset": 6,
+  "raw_states": 8,
+  "lumped_states": 6,
+  "n0": 8,
+  "zero_block": [
+   8,
+   13
+  ],
+  "direct_checked": [
+   7
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 6,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    8,
+    15
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220714",
+  "table": "A220718",
+  "kind": "column",
+  "width": 3,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 20,
+  "stated_onset": null,
+  "effective_onset": 20,
+  "raw_states": 50,
+  "lumped_states": 23,
+  "n0": 22,
+  "zero_block": [
+   22,
+   44
+  ],
+  "direct_checked": [
+   21
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 20,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 50,
+   "zero_block": [
+    22,
+    71
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220715",
+  "table": "A220718",
+  "kind": "column",
+  "width": 4,
+  "edges": "HVDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 83,
+  "stated_onset": null,
+  "effective_onset": 83,
+  "raw_states": 322,
+  "lumped_states": 94,
+  "n0": 85,
+  "zero_block": [
+   85,
+   178
+  ],
+  "direct_checked": [
+   84
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 83,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 322,
+   "zero_block": [
+    85,
+    406
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220720",
+  "table": "A220725",
+  "kind": "column",
+  "width": 3,
+  "edges": "HDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 5,
+  "stated_onset": null,
+  "effective_onset": 5,
+  "raw_states": 6,
+  "lumped_states": 5,
+  "n0": 7,
+  "zero_block": [
+   7,
+   11
+  ],
+  "direct_checked": [
+   6
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 5,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 6,
+   "zero_block": [
+    7,
+    12
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220721",
+  "table": "A220725",
+  "kind": "column",
+  "width": 4,
+  "edges": "HDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 12,
+  "stated_onset": null,
+  "effective_onset": 12,
+  "raw_states": 18,
+  "lumped_states": 12,
+  "n0": 14,
+  "zero_block": [
+   14,
+   25
+  ],
+  "direct_checked": [
+   13
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 12,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 18,
+   "zero_block": [
+    14,
+    31
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220722",
+  "table": "A220725",
+  "kind": "column",
+  "width": 5,
+  "edges": "HDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 25,
+  "stated_onset": null,
+  "effective_onset": 25,
+  "raw_states": 54,
+  "lumped_states": 29,
+  "n0": 27,
+  "zero_block": [
+   27,
+   55
+  ],
+  "direct_checked": [
+   26
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 25,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 54,
+   "zero_block": [
+    27,
+    80
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220723",
+  "table": "A220725",
+  "kind": "column",
+  "width": 6,
+  "edges": "HDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 90,
+  "stated_onset": null,
+  "effective_onset": 90,
+  "raw_states": 162,
+  "lumped_states": 90,
+  "n0": 92,
+  "zero_block": [
+   92,
+   181
+  ],
+  "direct_checked": [
+   91
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 90,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 162,
+   "zero_block": [
+    92,
+    253
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220726",
+  "table": "A220725",
+  "kind": "row",
+  "width": 2,
+  "edges": "ADV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 4,
+  "stated_onset": null,
+  "effective_onset": 4,
+  "raw_states": 5,
+  "lumped_states": 4,
+  "n0": 6,
+  "zero_block": [
+   6,
+   9
+  ],
+  "direct_checked": [
+   5
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 4,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 5,
+   "zero_block": [
+    6,
+    10
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220727",
+  "table": "A220725",
+  "kind": "row",
+  "width": 3,
+  "edges": "ADV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 10,
+  "stated_onset": null,
+  "effective_onset": 10,
+  "raw_states": 14,
+  "lumped_states": 10,
+  "n0": 12,
+  "zero_block": [
+   12,
+   21
+  ],
+  "direct_checked": [
+   11
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 10,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 14,
+   "zero_block": [
+    12,
+    25
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220728",
+  "table": "A220725",
+  "kind": "row",
+  "width": 4,
+  "edges": "ADV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 25,
+  "stated_onset": null,
+  "effective_onset": 25,
+  "raw_states": 41,
+  "lumped_states": 25,
+  "n0": 27,
+  "zero_block": [
+   27,
+   51
+  ],
+  "direct_checked": [
+   26
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 25,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 41,
+   "zero_block": [
+    27,
+    67
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220729",
+  "table": "A220725",
+  "kind": "row",
+  "width": 5,
+  "edges": "ADV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": false,
+  "offset": 1,
+  "order": 60,
+  "stated_onset": null,
+  "effective_onset": 60,
+  "raw_states": 122,
+  "lumped_states": 70,
+  "n0": 62,
+  "zero_block": [
+   62,
+   131
+  ],
+  "direct_checked": [
+   61
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 60,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 122,
+   "zero_block": [
+    62,
+    183
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220733",
+  "table": "A220738",
+  "kind": "column",
+  "width": 3,
+  "edges": "HDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 5,
+  "stated_onset": null,
+  "effective_onset": 5,
+  "raw_states": 8,
+  "lumped_states": 5,
+  "n0": 7,
+  "zero_block": [
+   7,
+   11
+  ],
+  "direct_checked": [
+   6
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 5,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    7,
+    14
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220734",
+  "table": "A220738",
+  "kind": "column",
+  "width": 4,
+  "edges": "HDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 20,
+  "stated_onset": null,
+  "effective_onset": 20,
+  "raw_states": 32,
+  "lumped_states": 20,
+  "n0": 22,
+  "zero_block": [
+   22,
+   41
+  ],
+  "direct_checked": [
+   21
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 20,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 32,
+   "zero_block": [
+    22,
+    53
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220735",
+  "table": "A220738",
+  "kind": "column",
+  "width": 5,
+  "edges": "HDA",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 72,
+  "stated_onset": null,
+  "effective_onset": 72,
+  "raw_states": 128,
+  "lumped_states": 72,
+  "n0": 74,
+  "zero_block": [
+   74,
+   145
+  ],
+  "direct_checked": [
+   73
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 72,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 128,
+   "zero_block": [
+    74,
+    201
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220739",
+  "table": "A220738",
+  "kind": "row",
+  "width": 2,
+  "edges": "ADV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 6,
+  "stated_onset": null,
+  "effective_onset": 6,
+  "raw_states": 8,
+  "lumped_states": 6,
+  "n0": 8,
+  "zero_block": [
+   8,
+   13
+  ],
+  "direct_checked": [
+   7
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 6,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 8,
+   "zero_block": [
+    8,
+    15
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220740",
+  "table": "A220738",
+  "kind": "row",
+  "width": 3,
+  "edges": "ADV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 20,
+  "stated_onset": null,
+  "effective_onset": 20,
+  "raw_states": 50,
+  "lumped_states": 23,
+  "n0": 22,
+  "zero_block": [
+   22,
+   44
+  ],
+  "direct_checked": [
+   21
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 20,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 50,
+   "zero_block": [
+    22,
+    71
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ },
+ {
+  "anum": "A220741",
+  "table": "A220738",
+  "kind": "row",
+  "width": 4,
+  "edges": "ADV",
+  "maxdeg": 2,
+  "no3loops": false,
+  "nocollinear": true,
+  "offset": 1,
+  "order": 78,
+  "stated_onset": null,
+  "effective_onset": 78,
+  "raw_states": 322,
+  "lumped_states": 94,
+  "n0": 80,
+  "zero_block": [
+   80,
+   173
+  ],
+  "direct_checked": [
+   79
+  ],
+  "data_first12_match": true,
+  "proved": true,
+  "first_failure": null,
+  "tail_linear_complexity_modp": 78,
+  "order_minimal": true,
+  "odd": [],
+  "true_onset": null,
+  "onset_correct": true,
+  "note": "no onset stated; holds from the first n where all terms exist",
+  "holds_at_n_eq_d_with_a0_1": true,
+  "raw_proof": {
+   "states": 322,
+   "zero_block": [
+    80,
+    401
+   ],
+   "proved": true,
+   "lumped_terms_agree_to_N": true
+  }
+ }
+]

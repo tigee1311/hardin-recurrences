@@ -1,0 +1,93 @@
+[
+ {
+  "table": "A305457",
+  "kind": "column",
+  "k": 6,
+  "d": 598,
+  "onset": 603,
+  "D_full": 4096,
+  "D_lumped": 857,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [603,1459] (CH window [603,1459], length 857)",
+  "mutation_accepted": false,
+  "secs": 7.95
+ },
+ {
+  "table": "A304767",
+  "kind": "column",
+  "k": 6,
+  "d": 346,
+  "onset": 350,
+  "D_full": 4096,
+  "D_lumped": 512,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [350,861] (CH window [350,861], length 512)",
+  "mutation_accepted": false,
+  "secs": 2.98
+ },
+ {
+  "table": "A317465",
+  "kind": "column",
+  "k": 6,
+  "d": 212,
+  "onset": 216,
+  "D_full": 4096,
+  "D_lumped": 259,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [216,474] (CH window [216,474], length 259)",
+  "mutation_accepted": false,
+  "secs": 0.89
+ },
+ {
+  "table": "A316420",
+  "kind": "column",
+  "k": 6,
+  "d": 111,
+  "onset": 119,
+  "D_full": 1149,
+  "D_lumped": 175,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [119,293] (CH window [119,293], length 175)",
+  "mutation_accepted": false,
+  "secs": 0.05
+ },
+ {
+  "table": "A306166",
+  "kind": "column",
+  "k": 6,
+  "d": 122,
+  "onset": 129,
+  "D_full": 1415,
+  "D_lumped": 193,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [129,321] (CH window [129,321], length 193)",
+  "mutation_accepted": false,
+  "secs": 0.06
+ },
+ {
+  "table": "A317383",
+  "kind": "column",
+  "k": 6,
+  "d": 126,
+  "onset": 134,
+  "D_full": 1463,
+  "D_lumped": 201,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [134,334] (CH window [134,334], length 201)",
+  "mutation_accepted": false,
+  "secs": 0.06
+ },
+ {
+  "table": "A316511",
+  "kind": "column",
+  "k": 6,
+  "d": 346,
+  "onset": 350,
+  "D_full": 4096,
+  "D_lumped": 515,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [350,864] (CH window [350,864], length 515)",
+  "mutation_accepted": false,
+  "secs": 2.85
+ }
+]

@@ -1,0 +1,8 @@
+[
+ {"table": "A302808", "note": "data_first30 copied from the OEIS entry on 2026-12-17 (missing from the original inventory)",
+  "data_first30": [1, 2, 2, 4, 8, 4, 8, 29, 32, 8, 16, 105, 169, 128, 16, 32, 384, 934, 1010, 512, 32, 64, 1405, 5117, 8718, 6084, 2048, 64, 128, 5135]},
+ {"table": "A302736", "note": "single-column entry (n X 3); data copied from the OEIS entry on 2026-12-17", "column_k": 3,
+  "column_data": [4, 32, 228, 1652, 11980, 86916, 630604, 4575332, 33196332, 240856196]},
+ {"table": "A303416", "note": "single-column entry (n X 3); data copied from the OEIS entry on 2026-12-17", "column_k": 3,
+  "column_data": [4, 32, 252, 1988, 15684, 123732, 976132, 7700788, 60752164, 479278932]}
+]

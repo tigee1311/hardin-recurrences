@@ -1,0 +1,15 @@
+A301790 column 6 q0+1 zeros_ok= False -> REJECTED
+A301790 column 6 q0-1 zeros_ok= False -> REJECTED
+A301790 unmutated zeros_ok= True
+A300472 column 6 q0+1 zeros_ok= False -> REJECTED
+A300472 column 6 q0-1 zeros_ok= False -> REJECTED
+A300472 unmutated zeros_ok= True
+A300506 column 6 q0+1 zeros_ok= False -> REJECTED
+A300506 column 6 q0-1 zeros_ok= False -> REJECTED
+A300506 unmutated zeros_ok= True
+A300944 column 6 q0+1 zeros_ok= False -> REJECTED
+A300944 column 6 q0-1 zeros_ok= False -> REJECTED
+A300944 unmutated zeros_ok= True
+A302081 row 6 q0+1 zeros_ok= False -> REJECTED
+A302081 row 6 q0-1 zeros_ok= False -> REJECTED
+A302081 unmutated zeros_ok= True

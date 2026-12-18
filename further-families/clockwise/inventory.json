@@ -1,0 +1,2442 @@
+[
+ {
+  "anum": "A259222",
+  "title": "T(n,k) is the number of (n+1) X (k+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101.",
+  "patterns": [
+   "0000",
+   "0011",
+   "0101"
+  ],
+  "offset": "1,1",
+  "author": "R. H. Hardin, Jun 21 2015",
+  "terms": [
+   7,
+   13,
+   13,
+   24,
+   23,
+   24,
+   45,
+   40,
+   40,
+   45,
+   85,
+   71,
+   66,
+   71,
+   85,
+   162,
+   127,
+   112,
+   112,
+   127,
+   162,
+   311,
+   230,
+   192,
+   183,
+   192,
+   230,
+   311,
+   601,
+   421
+  ],
+  "formulas": [
+   "Empirical for diagonal and column k (k=3..7 recurrences work also for k=1,2):",
+   "diagonal: a(n) = 6*a(n-1) - 10*a(n-2) - 2*a(n-3) + 16*a(n-4) - 6*a(n-5) - 5*a(n-6) + 2*a(n-7).",
+   "k=1: a(n) = 3*a(n-1) -   a(n-2) - 2*a(n-3)",
+   "k=2: a(n) = 3*a(n-1) -   a(n-2) - 2*a(n-3)",
+   "k=3: a(n) = 4*a(n-1) - 4*a(n-2) -   a(n-3) + 2*a(n-4)",
+   "k=4: a(n) = 4*a(n-1) - 4*a(n-2) -   a(n-3) + 2*a(n-4)",
+   "k=5: a(n) = 4*a(n-1) - 4*a(n-2) -   a(n-3) + 2*a(n-4)",
+   "k=6: a(n) = 4*a(n-1) - 4*a(n-2) -   a(n-3) + 2*a(n-4)",
+   "k=7: a(n) = 4*a(n-1) - 4*a(n-2) -   a(n-3) + 2*a(n-4)",
+   "Empirical: T(n,k) = 2^(k+1) + 2^(n+1) + F(n+3)*F(k+3) - 2*F(n+3) - 2*F(k+3) + 2 = 2^(n+1) + A001911(k)*F(n+3) + A234933(k+1) = A234933(n+1) + A234933(k+1) + A143211(n+3,k+3) - 2, F=A000045. - _Ehren Metcalfe_, Dec 27 2018 [Proved in Song (2026). - _Sang-yeon Song_, Aug 09 2026]"
+  ],
+  "whole_table_formula": "Empirical: T(n,k) = 2^(k+1) + 2^(n+1) + F(n+3)*F(k+3) - 2*F(n+3) - 2*F(k+3) + 2 = 2^(n+1) + A001911(k)*F(n+3) + A234933(k+1) = A234933(n+1) + A234933(k+1) + A143211(n+3,k+3) - 2, F=A000045. - _Ehren Metcalfe_, Dec 27 2018 [Proved in Song (2026). - _Sang-yeon Song_, Aug 09 2026]",
+  "whole_table_author_date": "Ehren Metcalfe, Dec 27 2018",
+  "proof_notes": [
+   "[Proved in Song (2026). - _Sang-yeon Song_, Aug 09 2026] (appended to the whole-table formula)"
+  ],
+  "proof_links": [
+   "%H Sang-yeon Song, <a href=\"/A259222/a259222.pdf\">Proof of the empirical formula for T(n,k)</a>"
+  ],
+  "links": [
+   "%H R. H. Hardin, <a href=\"/A259222/b259222.txt\">Table of n, a(n) for n = 1..480</a>"
+  ],
+  "recurrences": [
+   {
+    "which": "diagonal",
+    "order": 7,
+    "coeffs": [
+     6,
+     -10,
+     -2,
+     16,
+     -6,
+     -5,
+     2
+    ]
+   },
+   {
+    "which": "k=1",
+    "order": 3,
+    "coeffs": [
+     3,
+     -1,
+     -2
+    ]
+   },
+   {
+    "which": "k=2",
+    "order": 3,
+    "coeffs": [
+     3,
+     -1,
+     -2
+    ]
+   },
+   {
+    "which": "k=3",
+    "order": 4,
+    "coeffs": [
+     4,
+     -4,
+     -1,
+     2
+    ]
+   },
+   {
+    "which": "k=4",
+    "order": 4,
+    "coeffs": [
+     4,
+     -4,
+     -1,
+     2
+    ]
+   },
+   {
+    "which": "k=5",
+    "order": 4,
+    "coeffs": [
+     4,
+     -4,
+     -1,
+     2
+    ]
+   },
+   {
+    "which": "k=6",
+    "order": 4,
+    "coeffs": [
+     4,
+     -4,
+     -1,
+     2
+    ]
+   },
+   {
+    "which": "k=7",
+    "order": 4,
+    "coeffs": [
+     4,
+     -4,
+     -1,
+     2
+    ]
+   }
+  ],
+  "Y": [
+   "%Y Cf. A259215, A259216, A259217, A259218, A259219, A259220, A259221."
+  ],
+  "members": [
+   {
+    "anum": "A259214",
+    "table": "A259222",
+    "which": "diagonal",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(n+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0011 or 0101.",
+    "terms": [
+     7,
+     23,
+     66,
+     183,
+     487,
+     1278,
+     3319,
+     8591,
+     22210,
+     57455,
+     148815,
+     386046,
+     1002991,
+     2609559,
+     6797794
+    ],
+    "terms_note": "only 15 terms in %S/%T",
+    "F": [
+     "Empirical: a(n) = 6*a(n-1) -10*a(n-2) -2*a(n-3) +16*a(n-4) -6*a(n-5) -5*a(n-6) +2*a(n-7)",
+     "Empirical g.f:  -x*(7-19*x-2*x^2+31*x^3-17*x^4-8*x^5+4*x^6)/(x-1)/(2*x-1)/(1+x)/(x^2-3*x+1)/(x^2+x-1) . - _R. J. Mathar_, Nov 09 2018",
+     "Empirical: a(n) = 18*A001906(n+1)/5 -7*A001906(n)/5 +2 + 4*2^n - 4*A000045(n+3)+2*(-1)^n /5. - _R. J. Mathar_, Nov 09 2018"
+    ],
+    "Y": [
+     "%Y Cf. A259222"
+    ],
+    "author": "R. H. Hardin, Jun 21 2015"
+   },
+   {
+    "anum": "A259215",
+    "table": "A259222",
+    "which": "k=1",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (1+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101.",
+    "terms": [
+     7,
+     13,
+     24,
+     45,
+     85,
+     162,
+     311,
+     601,
+     1168,
+     2281,
+     4473,
+     8802,
+     17371,
+     34365,
+     68120,
+     135253,
+     268909,
+     535234,
+     1066287,
+     2125809
+    ],
+    "F": [
+     "Empirical: a(n) = 3*a(n-1) - a(n-2) - 2*a(n-3).",
+     "Conjectures from _Colin Barker_, Dec 24 2018: (Start)",
+     "G.f.: x*(7 - 8*x - 8*x^2) / ((1 - 2*x)*(1 - x - x^2)).",
+     "a(n) = 2^(1+n) + (2^(-n)*((1-sqrt(5))^n*(-2+sqrt(5)) + (1+sqrt(5))^n*(2+sqrt(5)))) / sqrt(5). (End)",
+     "From _Meghanto Majumder_, Aug 17 2026: (Start)",
+     "The above empirical formulas are correct. [Proved in Song (2026) link in A259222]",
+     "a(n) = 2^(n+1) + A000045(n+3). (End)"
+    ],
+    "proof_notes": [
+     "Meghanto Majumder, Aug 17 2026: The above empirical formulas are correct. [Proved in Song (2026) link in A259222]"
+    ],
+    "Y": [
+     "%Y Column 1 of A259222.",
+     "%Y Cf. A000045, A000079, A003714, A259216."
+    ],
+    "author": "R. H. Hardin, Jun 21 2015"
+   },
+   {
+    "anum": "A259216",
+    "table": "A259222",
+    "which": "k=2",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (2+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101.",
+    "terms": [
+     13,
+     23,
+     40,
+     71,
+     127,
+     230,
+     421,
+     779,
+     1456,
+     2747,
+     5227,
+     10022,
+     19345,
+     37559,
+     73288,
+     143615,
+     282439,
+     557126,
+     1101709,
+     2183123
+    ],
+    "F": [
+     "a(n) = 3*a(n-1) - a(n-2) - 2*a(n-3).",
+     "From _Colin Barker_, Dec 24 2018: (Start)",
+     "G.f.: x*(13 - 16*x - 16*x^2) / ((1 - 2*x)*(1 - x - x^2)).",
+     "a(n) = 2^(1+n) + (3*2^(-n)*((1-sqrt(5))^n*(-2+sqrt(5)) + (1+sqrt(5))^n*(2+sqrt(5)))) / sqrt(5). (End)",
+     "a(n) = 2^(n+1)+3*A000045(n+3). - _R. J. Mathar_, Oct 09 2020",
+     "E.g.f.: 2*exp(2*x) - 8 + 6*exp(x/2)*(5*cosh(sqrt(5)*x/2) + 2*sqrt(5)*sinh(sqrt(5)*x/2))/5. - _Stefano Spezia_, Aug 24 2026"
+    ],
+    "Y": [
+     "%Y Column 2 of A259222."
+    ],
+    "author": "R. H. Hardin, Jun 21 2015"
+   },
+   {
+    "anum": "A259217",
+    "table": "A259222",
+    "which": "k=3",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (3+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101.",
+    "terms": [
+     24,
+     40,
+     66,
+     112,
+     192,
+     334,
+     588,
+     1048,
+     1890,
+     3448,
+     6360,
+     11854,
+     22308,
+     42352,
+     81042,
+     156160,
+     302736,
+     589966,
+     1154844,
+     2269096
+    ],
+    "F": [
+     "a(n) = 4*a(n-1) - 4*a(n-2) - a(n-3) + 2*a(n-4).",
+     "G.f.: 2*x*(12 - 28*x + x^2 + 16*x^3) / ((1 - x)*(1 - 2*x)*(1 - x - x^2)). - _Colin Barker_, Dec 24 2018",
+     "a(n) = 2^(n+1)+2+6*A000045(n+3). - _R. J. Mathar_, Oct 09 2020",
+     "E.g.f.: 2*(exp(x)*(exp(x) + 1) - 8 + 6*exp(x/2)*(5*cosh(sqrt(5)*x/2) + 2*sqrt(5)*sinh(sqrt(5)*x/2))/5). - _Stefano Spezia_, Aug 24 2026"
+    ],
+    "Y": [
+     "%Y Column 3 of A259222."
+    ],
+    "author": "R. H. Hardin, Jun 21 2015"
+   },
+   {
+    "anum": "A259218",
+    "table": "A259222",
+    "which": "k=4",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (4+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101.",
+    "terms": [
+     45,
+     71,
+     112,
+     183,
+     303,
+     510,
+     869,
+     1499,
+     2616,
+     4619,
+     8251,
+     14910,
+     27249,
+     50343,
+     93968,
+     177071,
+     336567,
+     644702,
+     1243405,
+     2412387
+    ],
+    "F": [
+     "a(n) = 4*a(n-1) - 4*a(n-2) - a(n-3) + 2*a(n-4).",
+     "G.f.: x*(45 - 109*x + 8*x^2 + 64*x^3) / ((1 - x)*(1 - 2*x)*(1 - x - x^2)). - _Colin Barker_, Dec 24 2018",
+     "a(n) = 2^(n+1)+8+11*A000045(n+3). - _R. J. Mathar_, Oct 09 2020",
+     "E.g.f.: 2*(exp(x)*(exp(x) + 4) - 16 + 11*exp(x/2)*(5*cosh(sqrt(5)*x/2) + 2*sqrt(5)*sinh(sqrt(5)*x/2))/5). - _Stefano Spezia_, Aug 24 2026"
+    ],
+    "F_note": "recurrence line no longer carries the word Empirical",
+    "Y": [
+     "%Y Column 4 of A259222."
+    ],
+    "author": "R. H. Hardin, Jun 21 2015"
+   },
+   {
+    "anum": "A259219",
+    "table": "A259222",
+    "which": "k=5",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (5+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101.",
+    "terms": [
+     85,
+     127,
+     192,
+     303,
+     487,
+     798,
+     1325,
+     2227,
+     3784,
+     6499,
+     11283,
+     19806,
+     35161,
+     63135,
+     114656,
+     210535,
+     390703,
+     732286,
+     1385109,
+     2641659
+    ],
+    "F": [
+     "a(n) = 4*a(n-1) - 4*a(n-2) - a(n-3) + 2*a(n-4).",
+     "G.f.: x*(85 - 213*x + 24*x^2 + 128*x^3) / ((1 - x)*(1 - 2*x)*(1 - x - x^2)). - _Colin Barker_, Dec 24 2018",
+     "From the above formulae, a(n) = 2^(n+1) + 19*Fibonacci(n+3) + 24. - _Ehren Metcalfe_, Dec 27 2018"
+    ],
+    "Y": [
+     "%Y Column 5 of A259222."
+    ],
+    "author": "R. H. Hardin, Jun 21 2015"
+   },
+   {
+    "anum": "A259220",
+    "table": "A259222",
+    "which": "k=6",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (6+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101.",
+    "terms": [
+     162,
+     230,
+     334,
+     510,
+     798,
+     1278,
+     2078,
+     3422,
+     5694,
+     9566,
+     16222,
+     27774,
+     48030,
+     83934,
+     148286,
+     264926,
+     478686,
+     874622,
+     1615390,
+     3014238
+    ],
+    "F": [
+     "a(n) = 4*a(n-1) - 4*a(n-2) - a(n-3) + 2*a(n-4).",
+     "G.f.: 2*x*(81 - 209*x + 31*x^2 + 128*x^3) / ((1 - x)*(1 - 2*x)*(1 - x - x^2)). - _Colin Barker_, Dec 24 2018",
+     "From the above formulae, a(n) = 2*(2^n + 16*Fibonacci(n+3) + 31). - _Ehren Metcalfe_, Dec 27 2018"
+    ],
+    "Y": [
+     "%Y Column 6 of A259222."
+    ],
+    "author": "R. H. Hardin, Jun 21 2015"
+   },
+   {
+    "anum": "A259221",
+    "table": "A259222",
+    "which": "k=7",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (7+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0101.",
+    "terms": [
+     311,
+     421,
+     588,
+     869,
+     1325,
+     2078,
+     3319,
+     5377,
+     8804,
+     14545,
+     24225,
+     40670,
+     68843,
+     117557,
+     202636,
+     352813,
+     620837,
+     1104574,
+     1987407,
+     3616121
+    ],
+    "F": [
+     "a(n) = 4*a(n-1) - 4*a(n-2) - a(n-3) + 2*a(n-4).",
+     "G.f.: x*(311 - 823*x + 148*x^2 + 512*x^3) / ((1 - x)*(1 - 2*x)*(1 - x - x^2)). - _Colin Barker_, Dec 24 2018",
+     "From the above formulae, a(n) = 2^(n+1) + 53*Fibonacci(n+3) + 148. - _Ehren Metcalfe_, Dec 27 2018"
+    ],
+    "Y": [
+     "%Y Column 7 of A259222."
+    ],
+    "author": "R. H. Hardin, Jun 21 2015"
+   }
+  ]
+ },
+ {
+  "anum": "A259250",
+  "title": "T(n,k)=Number of (n+1)X(k+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0011 or 0111.",
+  "patterns": [
+   "0000",
+   "0011",
+   "0111"
+  ],
+  "offset": "1,1",
+  "author": "R. H. Hardin, Jun 22 2015",
+  "terms": [
+   9,
+   21,
+   21,
+   48,
+   65,
+   48,
+   111,
+   192,
+   192,
+   111,
+   255,
+   581,
+   720,
+   581,
+   255,
+   588,
+   1733,
+   2816,
+   2816,
+   1733,
+   588,
+   1353,
+   5216,
+   10720,
+   14425,
+   10720,
+   5216,
+   1353,
+   3117,
+   15613
+  ],
+  "formulas": [
+   "Empirical for column k:",
+   "k=1: a(n) = a(n-1) +3*a(n-2)",
+   "k=2: a(n) = 3*a(n-1) +4*a(n-2) -11*a(n-3) -3*a(n-4)",
+   "k=3: a(n) = 2*a(n-1) +12*a(n-2) -11*a(n-3) -30*a(n-4)",
+   "k=4: [order 11]",
+   "k=5: [order 17]",
+   "k=6: [order 31]",
+   "k=7: [order 54]"
+  ],
+  "whole_table_formula": null,
+  "proof_notes": [],
+  "proof_links": [],
+  "links": [
+   "%H R. H. Hardin, <a href=\"/A259250/b259250.txt\">Table of n, a(n) for n = 1..449</a>"
+  ],
+  "recurrences": [
+   {
+    "which": "k=1",
+    "order": 2,
+    "coeffs": [
+     1,
+     3
+    ]
+   },
+   {
+    "which": "k=2",
+    "order": 4,
+    "coeffs": [
+     3,
+     4,
+     -11,
+     -3
+    ]
+   },
+   {
+    "which": "k=3",
+    "order": 4,
+    "coeffs": [
+     2,
+     12,
+     -11,
+     -30
+    ]
+   },
+   {
+    "which": "k=4",
+    "order": 11,
+    "coeffs": null,
+    "note": "[order 11] on table page"
+   },
+   {
+    "which": "k=5",
+    "order": 17
+   },
+   {
+    "which": "k=6",
+    "order": 31
+   },
+   {
+    "which": "k=7",
+    "order": 54
+   }
+  ],
+  "Y": [],
+  "source": "oeisdata seq file",
+  "members": [
+   {
+    "anum": "A259242",
+    "table": "A259250",
+    "which": "diagonal",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(n+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0011 or 0111.",
+    "terms": [
+     9,
+     65,
+     720,
+     14425,
+     451481,
+     25462352,
+     2259371001,
+     359730429763,
+     90571705672192,
+     40745743533702439,
+     29115984372311031043,
+     37023356202692415717856,
+     75090733417483065667600023,
+     269938147719275944289836747059
+    ],
+    "F": [],
+    "Y": [
+     "%Y Cf. A259250"
+    ],
+    "author": "R. H. Hardin, Jun 22 2015",
+    "terms_note": "only 14 terms; b-file n=1..15; no %F"
+   },
+   {
+    "anum": "A259243",
+    "table": "A259250",
+    "which": "k=1",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (1+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0111.",
+    "terms": [
+     9,
+     21,
+     48,
+     111,
+     255,
+     588,
+     1353,
+     3117,
+     7176,
+     16527,
+     38055,
+     87636,
+     201801,
+     464709,
+     1070112,
+     2464239,
+     5674575,
+     13067292,
+     30091017,
+     69292893
+    ],
+    "F": [
+     "Empirical: a(n) = a(n-1) + 3*a(n-2).",
+     "Conjectures from _Colin Barker_, Dec 24 2018: (Start)",
+     "G.f.: 3*x*(3 + 4*x) / (1 - x - 3*x^2).",
+     "a(n) = (2^(-n)*((1-sqrt(13))^n*(-7+2*sqrt(13)) + (1+sqrt(13))^n*(7+2*sqrt(13)))) / sqrt(13).",
+     "(End)"
+    ],
+    "Y": [
+     "%Y Column 1 of A259250."
+    ],
+    "author": "R. H. Hardin, Jun 22 2015"
+   },
+   {
+    "anum": "A259244",
+    "table": "A259250",
+    "which": "k=2",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (2+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0111.",
+    "terms": [
+     21,
+     65,
+     192,
+     581,
+     1733,
+     5216,
+     15613,
+     46897,
+     140568,
+     421901,
+     1265269,
+     3796472,
+     11387877,
+     34165857,
+     102492080,
+     307483605,
+     922431077,
+     2767317200,
+     8301880013,
+     24905716177
+    ],
+    "F": [
+     "Empirical: a(n) = 3*a(n-1) + 4*a(n-2) - 11*a(n-3) - 3*a(n-4).",
+     "Empirical g.f.: x*(21 + 2*x - 87*x^2 - 24*x^3) / ((1 - 3*x)*(1 - 4*x^2 - x^3)). - _Colin Barker_, Dec 24 2018"
+    ],
+    "Y": [
+     "%Y Column 2 of A259250."
+    ],
+    "author": "R. H. Hardin, Jun 22 2015"
+   },
+   {
+    "anum": "A259245",
+    "table": "A259250",
+    "which": "k=3",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (3+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0011 or 0111.",
+    "terms": [
+     48,
+     192,
+     720,
+     2816,
+     10720,
+     41552,
+     159168,
+     614560,
+     2360464,
+     9098240,
+     34986848,
+     134750672,
+     518448960,
+     1996103456,
+     7681731600,
+     29571245952,
+     113812664288,
+     438098128720,
+     1686212575424,
+     6490526009760
+    ],
+    "F": [
+     "Empirical: a(n) = 2*a(n-1) + 12*a(n-2) - 11*a(n-3) - 30*a(n-4).",
+     "Empirical g.f.: 16*x*(3 + 6*x - 15*x^2 - 25*x^3) / (1 - 2*x - 12*x^2 + 11*x^3 + 30*x^4). - _Colin Barker_, Dec 24 2018"
+    ],
+    "Y": [
+     "%Y Column 3 of A259250."
+    ],
+    "author": "R. H. Hardin, Jun 22 2015",
+    "order": 4
+   },
+   {
+    "anum": "A259246",
+    "table": "A259250",
+    "which": "k=4",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(4+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0011 or 0111.",
+    "terms": [
+     111,
+     581,
+     2816,
+     14425,
+     71313,
+     361728,
+     1803859,
+     9106657,
+     45601304,
+     229700941,
+     1152550829,
+     5799573000,
+     29129216479,
+     146507741197,
+     736226561792,
+     3702139968817,
+     18608625262249,
+     93565783612448,
+     470365315223067
+    ],
+    "F": [
+     "Empirical: a(n) = 7*a(n-1) +12*a(n-2) -141*a(n-3) +15*a(n-4) +798*a(n-5) -177*a(n-6) -1505*a(n-7) -48*a(n-8) +375*a(n-9) -a(n-10) -6*a(n-11)"
+    ],
+    "Y": [
+     "%Y Cf. A259250"
+    ],
+    "author": "R. H. Hardin, Jun 22 2015",
+    "order": 11,
+    "coeffs": [
+     7,
+     12,
+     -141,
+     15,
+     798,
+     -177,
+     -1505,
+     -48,
+     375,
+     -1,
+     -6
+    ],
+    "terms_note": "19 terms on page"
+   },
+   {
+    "anum": "A259247",
+    "table": "A259250",
+    "which": "k=5",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(5+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0011 or 0111.",
+    "terms": [
+     255,
+     1733,
+     10720,
+     71313,
+     451481,
+     2964676,
+     18970267,
+     123694345,
+     795726064,
+     5169185873,
+     33344636925,
+     216190905756,
+     1396553927379,
+     9045384191389,
+     58474650871712,
+     378535391931953,
+     2448013308032361,
+     15842822807262836
+    ],
+    "F": [
+     "Empirical: a(n) = 6*a(n-1) +49*a(n-2) -268*a(n-3) -920*a(n-4) +4050*a(n-5) +9218*a(n-6) -25662*a(n-7) -49822*a(n-8) +62672*a(n-9) +120020*a(n-10) -35270*a(n-11) -81969*a(n-12) +4820*a(n-13) +15497*a(n-14) -596*a(n-15) -536*a(n-16) +24*a(n-17)"
+    ],
+    "Y": [
+     "%Y Cf. A259250"
+    ],
+    "author": "R. H. Hardin, Jun 22 2015",
+    "order": 17,
+    "terms_note": "18 terms on page"
+   },
+   {
+    "anum": "A259248",
+    "table": "A259250",
+    "which": "k=6",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(6+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0011 or 0111.",
+    "terms": [
+     588,
+     5216,
+     41552,
+     361728,
+     2964676,
+     25462352,
+     211569948,
+     1802996568,
+     15090948960,
+     128059095616,
+     1076133958644,
+     9111215773728,
+     76735453511764,
+     648920372600856,
+     5472076754002096,
+     46246969544401512,
+     390256929158755132
+    ],
+    "F": [
+     "Empirical: a(n) = 18*a(n-1) +4*a(n-2) -1673*a(n-3) +5523*a(n-4) +59794*a(n-5) -285439*a(n-6) -1125159*a(n-7) +6632986*a(n-8) +12721025*a(n-9) -87684501*a(n-10) -94080286*a(n-11) +710791611*a(n-12) +488130615*a(n-13) -3604094066*a(n-14) -1833458263*a(n-15) +11326266573*a(n-16) +4724718346*a(n-17) -21581019805*a(n-18) -7446002885*a(n-19) +24486208594*a(n-20) +6596083231*a(n-21) -16015478187*a(n-22) -3007670078*a(n-23) +5645651298*a(n-24) +594934259*a(n-25) -947418958*a(n-26) -24710432*a(n-27) +60791760*a(n-28) -1899504*a(n-29) -988000*a(n-30) +58880*a(n-31)"
+    ],
+    "Y": [
+     "%Y Cf. A259250"
+    ],
+    "author": "R. H. Hardin, Jun 22 2015",
+    "terms_note": "only 17 terms on page",
+    "order": 31
+   },
+   {
+    "anum": "A259249",
+    "table": "A259250",
+    "which": "k=7",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(7+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0011 or 0111.",
+    "terms": [
+     1353,
+     15613,
+     159168,
+     1803859,
+     18970267,
+     211569948,
+     2259371001,
+     24946035357,
+     268635598788,
+     2948447364239,
+     31900157480147,
+     348917447759080,
+     3785118935837593,
+     41318554169121573,
+     448913396152129472
+    ],
+    "F": [
+     "Empirical recurrence of order 54 (see link above)"
+    ],
+    "Y": [
+     "%Y Cf. A259250"
+    ],
+    "author": "R. H. Hardin, Jun 22 2015",
+    "order": 54,
+    "links": [
+     "%H R. H. Hardin, <a href=\"/A259249/a259249.txt\">Empirical recurrence of order 54</a>"
+    ],
+    "terms_note": "15 terms on page"
+   }
+  ]
+ },
+ {
+  "anum": "A259297",
+  "title": "T(n,k)=Number of (n+1)X(k+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0001 0101 or 0111.",
+  "patterns": [
+   "0001",
+   "0101",
+   "0111"
+  ],
+  "offset": "1,1",
+  "author": "R. H. Hardin, Jun 23 2015",
+  "terms": [
+   10,
+   26,
+   26,
+   66,
+   94,
+   66,
+   170,
+   322,
+   322,
+   170,
+   434,
+   1134,
+   1460,
+   1134,
+   434,
+   1114,
+   3938,
+   6870,
+   6870,
+   3938,
+   1114,
+   2850,
+   13774,
+   31774,
+   43870,
+   31774,
+   13774,
+   2850,
+   7306,
+   48002
+  ],
+  "formulas": [
+   "Empirical for column k:",
+   "k=1: a(n) = a(n-1) +4*a(n-2)",
+   "k=2: a(n) = 3*a(n-1) +4*a(n-2) -8*a(n-3)",
+   "k=3: a(n) = 2*a(n-1) +18*a(n-2) -13*a(n-3) -70*a(n-4) +24*a(n-5) +64*a(n-6)",
+   "k=4: [order 9]",
+   "k=5: [order 20]",
+   "k=6: [order 36]",
+   "k=7: [order 72]"
+  ],
+  "whole_table_formula": null,
+  "proof_notes": [],
+  "proof_links": [],
+  "links": [
+   "%H R. H. Hardin, <a href=\"/A259297/b259297.txt\">Table of n, a(n) for n = 1..364</a>"
+  ],
+  "recurrences": [
+   {
+    "which": "k=1",
+    "order": 2,
+    "coeffs": [
+     1,
+     4
+    ]
+   },
+   {
+    "which": "k=2",
+    "order": 3,
+    "coeffs": [
+     3,
+     4,
+     -8
+    ]
+   },
+   {
+    "which": "k=3",
+    "order": 6,
+    "coeffs": [
+     2,
+     18,
+     -13,
+     -70,
+     24,
+     64
+    ]
+   },
+   {
+    "which": "k=4",
+    "order": 9,
+    "coeffs": null,
+    "note": "table page says [order 9]; coefficients on column page"
+   },
+   {
+    "which": "k=5",
+    "order": 20
+   },
+   {
+    "which": "k=6",
+    "order": 36
+   },
+   {
+    "which": "k=7",
+    "order": 72
+   }
+  ],
+  "Y": [],
+  "source": "raw.githubusercontent.com/oeis/oeisdata seq file",
+  "members": [
+   {
+    "anum": "A259289",
+    "table": "A259297",
+    "which": "diagonal",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(n+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0001 0101 or 0111.",
+    "terms": [
+     10,
+     94,
+     1460,
+     43870,
+     2293928,
+     224879224,
+     39630793526,
+     12907069546270,
+     7658473109336548,
+     8358931948086081568,
+     16708747158923511120478,
+     61372969404995540219424992,
+     413745383754977580838956886918
+    ],
+    "F": [],
+    "Y": [
+     "%Y Cf. A259297"
+    ],
+    "author": "R. H. Hardin, Jun 23 2015",
+    "terms_note": "13 terms; no %F; no b-file"
+   },
+   {
+    "anum": "A259290",
+    "table": "A259297",
+    "which": "k=1",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (1+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0001 0101 or 0111.",
+    "terms": [
+     10,
+     26,
+     66,
+     170,
+     434,
+     1114,
+     2850,
+     7306,
+     18706,
+     47930,
+     122754,
+     314474,
+     805490,
+     2063386,
+     5285346,
+     13538890,
+     34680274,
+     88835834,
+     227556930,
+     582900266
+    ],
+    "F": [
+     "Empirical: a(n) = a(n-1) + 4*a(n-2).",
+     "Conjectures from _Colin Barker_, Dec 25 2018: (Start)",
+     "G.f.: 2*x*(5 + 8*x) / (1 - x - 4*x^2).",
+     "a(n) = (2^(1-n)*((1-sqrt(17))^n*(-4+sqrt(17)) + (1+sqrt(17))^n*(4+sqrt(17)))) / sqrt(17).",
+     "(End)"
+    ],
+    "Y": [
+     "%Y Column 1 of A259297."
+    ],
+    "author": "R. H. Hardin, Jun 23 2015",
+    "order": 2,
+    "coeffs": [
+     1,
+     4
+    ]
+   },
+   {
+    "anum": "A259291",
+    "table": "A259297",
+    "which": "k=2",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (2+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0001 0101 or 0111.",
+    "terms": [
+     26,
+     94,
+     322,
+     1134,
+     3938,
+     13774,
+     48002,
+     167598,
+     584610,
+     2040206,
+     7118274,
+     24838766,
+     86667746,
+     302412110,
+     1055197186,
+     3681898030,
+     12847185954,
+     44827572494,
+     156416277058,
+     545781633518
+    ],
+    "F": [
+     "Empirical: a(n) = 3*a(n-1) + 4*a(n-2) - 8*a(n-3).",
+     "Empirical g.f.: 2*x*(13 + 8*x - 32*x^2) / (1 - 3*x - 4*x^2 + 8*x^3). - _Colin Barker_, Dec 25 2018"
+    ],
+    "Y": [
+     "%Y Column 2 of A259297."
+    ],
+    "author": "R. H. Hardin, Jun 23 2015",
+    "order": 3,
+    "coeffs": [
+     3,
+     4,
+     -8
+    ]
+   },
+   {
+    "anum": "A259292",
+    "table": "A259297",
+    "which": "k=3",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (3+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0001 0101 or 0111.",
+    "terms": [
+     66,
+     322,
+     1460,
+     6870,
+     31774,
+     148296,
+     688966,
+     3208946,
+     14925572,
+     69477150,
+     323263318,
+     1504482808,
+     7000820878,
+     32580094938,
+     151610945124,
+     705543988390,
+     3283282733102,
+     15279114925736,
+     71102455854262,
+     330882014413154
+    ],
+    "F": [
+     "Empirical: a(n) = 2*a(n-1) + 18*a(n-2) - 13*a(n-3) - 70*a(n-4) + 24*a(n-5) + 64*a(n-6).",
+     "Empirical g.f.: 2*x*(33 + 95*x - 186*x^2 - 494*x^3 + 280*x^4 + 512*x^5) / ((1 + 2*x)*(1 - 4*x - 10*x^2 + 33*x^3 + 4*x^4 - 32*x^5)). - _Colin Barker_, Dec 25 2018"
+    ],
+    "Y": [
+     "%Y Column 3 of A259297."
+    ],
+    "author": "R. H. Hardin, Jun 23 2015",
+    "order": 6,
+    "coeffs": [
+     2,
+     18,
+     -13,
+     -70,
+     24,
+     64
+    ]
+   },
+   {
+    "anum": "A259293",
+    "table": "A259297",
+    "which": "k=4",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(4+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0001 0101 or 0111.",
+    "terms": [
+     170,
+     1134,
+     6870,
+     43870,
+     273686,
+     1729342,
+     10862998,
+     68457998,
+     430748742,
+     2712658334,
+     17075833814,
+     107515278574,
+     676872277478,
+     4261590661054,
+     26830077308662,
+     168919683740686,
+     1063492160890502,
+     6695618320318430
+    ],
+    "F": [
+     "Empirical: a(n) = 5*a(n-1) +26*a(n-2) -98*a(n-3) -188*a(n-4) +580*a(n-5) +392*a(n-6) -1024*a(n-7) -256*a(n-8) +512*a(n-9)"
+    ],
+    "Y": [
+     "%Y Cf. A259297"
+    ],
+    "author": "R. H. Hardin, Jun 23 2015",
+    "order": 9,
+    "coeffs": [
+     5,
+     26,
+     -98,
+     -188,
+     580,
+     392,
+     -1024,
+     -256,
+     512
+    ],
+    "terms_note": "18 terms on page"
+   },
+   {
+    "anum": "A259294",
+    "table": "A259297",
+    "which": "k=5",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(5+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0001 0101 or 0111.",
+    "terms": [
+     434,
+     3938,
+     31774,
+     273686,
+     2293928,
+     19528726,
+     165147350,
+     1402044186,
+     11882217182,
+     100805628896,
+     854788219326,
+     7250421894706,
+     61489557032118,
+     521532393880894,
+     4423217189081992,
+     37515428883279070,
+     318180075628925406
+    ],
+    "F": [
+     "Empirical: a(n) = 4*a(n-1) +94*a(n-2) -260*a(n-3) -3104*a(n-4) +6922*a(n-5) +48854*a(n-6) -94118*a(n-7) -411428*a(n-8) +687376*a(n-9) +1991983*a(n-10) -2792826*a(n-11) -5747356*a(n-12) +6404184*a(n-13) +9882208*a(n-14) -8117120*a(n-15) -9774592*a(n-16) +5218304*a(n-17) +5062656*a(n-18) -1310720*a(n-19) -1048576*a(n-20)"
+    ],
+    "Y": [
+     "%Y Cf. A259297"
+    ],
+    "author": "R. H. Hardin, Jun 23 2015",
+    "order": 20,
+    "terms_note": "17 terms on page"
+   },
+   {
+    "anum": "A259295",
+    "table": "A259297",
+    "which": "k=6",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(6+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0001 0101 or 0111.",
+    "terms": [
+     1114,
+     13774,
+     148296,
+     1729342,
+     19528726,
+     224879224,
+     2569298018,
+     29500968894,
+     338055313800,
+     3878896990174,
+     44483223452862,
+     510316949991536,
+     5853542348939354,
+     67149326597585790,
+     770274713475362632
+    ],
+    "F": [
+     "Empirical: a(n) = 17*a(n-1) +68*a(n-2) -2331*a(n-3) +2715*a(n-4) +127282*a(n-5) -407543*a(n-6) -3552923*a(n-7) +16967238*a(n-8) +53329851*a(n-9) -373159393*a(n-10) -374852552*a(n-11) +5020944360*a(n-12) -530953324*a(n-13) -44088857196*a(n-14) +35340877520*a(n-15) +260439199152*a(n-16) -343900816832*a(n-17) -1042238954144*a(n-18) +1873164312128*a(n-19) +2773317482368*a(n-20) -6583718366464*a(n-21) -4584267066368*a(n-22) +15516200251392*a(n-23) +3621536735232*a(n-24) -24598780526592*a(n-25) +1537459224576*a(n-26) +25766309396480*a(n-27) -6673413963776*a(n-28) -17180213116928*a(n-29) +6712291491840*a(n-30) +6848728006656*a(n-31) -3277395591168*a(n-32) -1448477720576*a(n-33) +776315338752*a(n-34) +120259084288*a(n-35) -68719476736*a(n-36)"
+    ],
+    "Y": [
+     "%Y Cf. A259297"
+    ],
+    "author": "R. H. Hardin, Jun 23 2015",
+    "order": 36,
+    "terms_note": "15 terms on page"
+   },
+   {
+    "anum": "A259296",
+    "table": "A259297",
+    "which": "k=7",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(7+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0001 0101 or 0111.",
+    "terms": [
+     2850,
+     48002,
+     688966,
+     10862998,
+     165147350,
+     2569298018,
+     39630793526,
+     614892766122,
+     9520588610288,
+     147638975405998,
+     2288282428291294,
+     35481706382671702,
+     550094139974674302,
+     8529516121257973378
+    ],
+    "F": [
+     "Empirical recurrence of order 72 (see link above)"
+    ],
+    "Y": [
+     "%Y Cf. A259297"
+    ],
+    "author": "R. H. Hardin, Jun 23 2015",
+    "order": 72,
+    "links": [
+     "%H R. H. Hardin, <a href=\"/A259296/a259296.txt\">Empirical recurrence of order 72</a>"
+    ],
+    "terms_note": "14 terms on page"
+   }
+  ]
+ },
+ {
+  "anum": "A259427",
+  "title": "T(n,k)=Number of (n+1)X(k+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 or 0111.",
+  "patterns": [
+   "0000",
+   "0001",
+   "0011",
+   "0111"
+  ],
+  "offset": "1,1",
+  "author": "R. H. Hardin, Jun 26 2015",
+  "terms": [
+   13,
+   43,
+   43,
+   142,
+   243,
+   142,
+   469,
+   1366,
+   1366,
+   469,
+   1549,
+   7695,
+   12953,
+   7695,
+   1549,
+   5116,
+   43347,
+   123306,
+   123306,
+   43347,
+   5116,
+   16897,
+   244228,
+   1172659,
+   1990133,
+   1172659,
+   244228,
+   16897,
+   55807,
+   1376077
+  ],
+  "formulas": [
+   "Empirical for column k:",
+   "k=1: a(n) = 3*a(n-1) +a(n-2)",
+   "k=2: a(n) = 6*a(n-1) +2*a(n-2) -22*a(n-3) -6*a(n-4) +6*a(n-5) +a(n-6)",
+   "k=3: [order 8]",
+   "k=4: [order 20]",
+   "k=5: [order 32]",
+   "k=6: [order 62]"
+  ],
+  "whole_table_formula": null,
+  "proof_notes": [],
+  "proof_links": [],
+  "links": [
+   "%H R. H. Hardin, <a href=\"/A259427/b259427.txt\">Table of n, a(n) for n = 1..391</a>"
+  ],
+  "recurrences": [
+   {
+    "which": "k=1",
+    "order": 2,
+    "coeffs": [
+     3,
+     1
+    ]
+   },
+   {
+    "which": "k=2",
+    "order": 6,
+    "coeffs": [
+     6,
+     2,
+     -22,
+     -6,
+     6,
+     1
+    ]
+   },
+   {
+    "which": "k=3",
+    "order": 8,
+    "coeffs": null,
+    "note": "[order 8] on table page"
+   },
+   {
+    "which": "k=4",
+    "order": 20
+   },
+   {
+    "which": "k=5",
+    "order": 32
+   },
+   {
+    "which": "k=6",
+    "order": 62
+   }
+  ],
+  "Y": [
+   "%Y Column 1 is A003688(n+2)"
+  ],
+  "source": "oeisdata seq file",
+  "members": [
+   {
+    "anum": "A259420",
+    "table": "A259427",
+    "which": "diagonal",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(n+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 or 0111.",
+    "terms": [
+     13,
+     243,
+     12953,
+     1990133,
+     873754597,
+     1101527291223,
+     3975872829274865,
+     41147590225188806309,
+     1220087829652769318601383,
+     103689338398592714772850061461,
+     25251868912730969096083539641411367
+    ],
+    "F": [],
+    "Y": [
+     "%Y Cf. A259427"
+    ],
+    "author": "R. H. Hardin, Jun 26 2015",
+    "terms_note": "11 terms; b-file n=1..14; no %F"
+   },
+   {
+    "anum": "A259421",
+    "table": "A259427",
+    "which": "k=2",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (2+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0011 or 0111.",
+    "terms": [
+     43,
+     243,
+     1366,
+     7695,
+     43347,
+     244228,
+     1376077,
+     7753553,
+     43687910,
+     246163281,
+     1387029593,
+     7815349472,
+     44036333771,
+     248126951851,
+     1398095180302,
+     7877701886559,
+     44387669863035,
+     250106600625676,
+     1409249728938893
+    ],
+    "F": [
+     "Empirical: a(n) = 6*a(n-1) + 2*a(n-2) - 22*a(n-3) - 6*a(n-4) + 6*a(n-5) + a(n-6).",
+     "Empirical g.f.: x*(43 - 15*x - 178*x^2 - 41*x^3 + 49*x^4 + 8*x^5) / (1 - 6*x - 2*x^2 + 22*x^3 + 6*x^4 - 6*x^5 - x^6). - _Colin Barker_, Dec 25 2018"
+    ],
+    "Y": [
+     "%Y Column 2 of A259427."
+    ],
+    "author": "R. H. Hardin, Jun 26 2015",
+    "order": 6,
+    "coeffs": [
+     6,
+     2,
+     -22,
+     -6,
+     6,
+     1
+    ],
+    "terms_note": "19 terms on page"
+   },
+   {
+    "anum": "A259422",
+    "table": "A259427",
+    "which": "k=3",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(3+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 or 0111.",
+    "terms": [
+     142,
+     1366,
+     12953,
+     123306,
+     1172659,
+     11155819,
+     106118138,
+     1009466878,
+     9602626846,
+     91346008647,
+     868937609248,
+     8265855103277,
+     78629755083895,
+     747973270226802,
+     7115169104694298,
+     67683744437222992,
+     643848260656503313
+    ],
+    "F": [
+     "Empirical: a(n) = 6*a(n-1) +41*a(n-2) -44*a(n-3) -278*a(n-4) +51*a(n-5) +426*a(n-6) +36*a(n-7) -131*a(n-8)"
+    ],
+    "Y": [
+     "%Y Cf. A259427"
+    ],
+    "author": "R. H. Hardin, Jun 26 2015",
+    "order": 8,
+    "coeffs": [
+     6,
+     41,
+     -44,
+     -278,
+     51,
+     426,
+     36,
+     -131
+    ],
+    "terms_note": "17 terms on page"
+   },
+   {
+    "anum": "A259423",
+    "table": "A259427",
+    "which": "k=4",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(4+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 or 0111.",
+    "terms": [
+     469,
+     7695,
+     123306,
+     1990133,
+     32060569,
+     516880938,
+     8331704179,
+     134312969201,
+     2165188798924,
+     34904319329031,
+     562681121125617,
+     9070816244710226,
+     146227977764091271,
+     2357299291195098509,
+     38001348653396589778
+    ],
+    "F": [
+     "Empirical: a(n) = 18*a(n-1) +34*a(n-2) -1078*a(n-3) -384*a(n-4) +17595*a(n-5) -3702*a(n-6) -104436*a(n-7) +47348*a(n-8) +254812*a(n-9) -155015*a(n-10) -240597*a(n-11) +170095*a(n-12) +72147*a(n-13) -60513*a(n-14) -2266*a(n-15) +6147*a(n-16) -594*a(n-17) -142*a(n-18) +25*a(n-19) -a(n-20)"
+    ],
+    "Y": [
+     "%Y Cf. A259427"
+    ],
+    "author": "R. H. Hardin, Jun 26 2015",
+    "order": 20,
+    "terms_note": "15 terms on page"
+   },
+   {
+    "anum": "A259424",
+    "table": "A259427",
+    "which": "k=5",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(5+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 or 0111.",
+    "terms": [
+     1549,
+     43347,
+     1172659,
+     32060569,
+     873754597,
+     23840819225,
+     650266054724,
+     17738788220867,
+     483879193637566,
+     13199512190239893,
+     360061200620900555,
+     9821906273427713517,
+     267926042549856960624,
+     7308600191006157186258
+    ],
+    "F": [
+     "Empirical: a(n) = 17*a(n-1) +441*a(n-2) -2594*a(n-3) -55555*a(n-4) +94770*a(n-5) +2585643*a(n-6) -1145599*a(n-7) -55087536*a(n-8) +10831019*a(n-9) +631423949*a(n-10) -174158787*a(n-11) -4164795233*a(n-12) +1850730317*a(n-13) +16079853013*a(n-14) -9710486208*a(n-15) -36305345879*a(n-16) +26374670314*a(n-17) +47459843513*a(n-18) -38661167718*a(n-19) -35383831131*a(n-20) +31279885514*a(n-21) +14561656988*a(n-22) -13867836147*a(n-23) -3157779772*a(n-24) +3250604408*a(n-25) +358449417*a(n-26) -383837702*a(n-27) -21174776*a(n-28) +20439633*a(n-29) +365875*a(n-30) -355511*a(n-31) +15624*a(n-32)"
+    ],
+    "Y": [
+     "%Y Cf. A259427"
+    ],
+    "author": "R. H. Hardin, Jun 26 2015",
+    "order": 32,
+    "terms_note": "14 terms on page"
+   },
+   {
+    "anum": "A259425",
+    "table": "A259427",
+    "which": "k=6",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(6+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 or 0111.",
+    "terms": [
+     5116,
+     244228,
+     11155819,
+     516880938,
+     23840819225,
+     1101527291223,
+     50866278137234,
+     2349427850331898,
+     108508759637883502,
+     5011650686139055977,
+     231469252522568886300,
+     10690739165994474824625,
+     493766694363268100694125
+    ],
+    "F": [
+     "Empirical recurrence of order 62 (see link above)"
+    ],
+    "Y": [
+     "%Y Cf. A259427"
+    ],
+    "author": "R. H. Hardin, Jun 26 2015",
+    "order": 62,
+    "links": [
+     "%H R. H. Hardin, <a href=\"/A259425/a259425.txt\">Empirical recurrence of order 62</a>"
+    ],
+    "terms_note": "13 terms on page"
+   },
+   {
+    "anum": "A259426",
+    "table": "A259427",
+    "which": "k=7",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (7+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0011 or 0111.",
+    "terms": [
+     16897,
+     1376077,
+     106118138,
+     8331704179,
+     650266054724,
+     50866278137234,
+     3975872829274865,
+     310861903249642571,
+     24302876708094703188,
+     1900054647395205833528,
+     148548577603845580636430
+    ],
+    "F": [],
+    "Y": [
+     "%Y Cf. A259427."
+    ],
+    "author": "R. H. Hardin, Jun 26 2015",
+    "terms_note": "11 terms; b-file n=1..210; no %F (no recurrence stated; table lists only k=1..6)"
+   }
+  ]
+ },
+ {
+  "anum": "A259515",
+  "title": "T(n,k)=Number of (n+1)X(k+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0101 0111.",
+  "patterns": [
+   "0000",
+   "0001",
+   "0101",
+   "0111"
+  ],
+  "offset": "1,1",
+  "author": "R. H. Hardin, Jun 29 2015",
+  "title_note": "title has no 'or' before last pattern (as quoted by the page reader)",
+  "terms": [
+   11,
+   31,
+   31,
+   87,
+   129,
+   87,
+   245,
+   533,
+   533,
+   245,
+   689,
+   2219,
+   3270,
+   2219,
+   689,
+   1939,
+   9227,
+   20293,
+   20293,
+   9227,
+   1939,
+   5455,
+   38409,
+   126045,
+   189211,
+   126045,
+   38409,
+   5455,
+   15349,
+   159845
+  ],
+  "formulas": [
+   "Empirical for column k:",
+   "k=1: a(n) = 2*a(n-1) +3*a(n-2) -2*a(n-3)",
+   "k=2: a(n) = 2*a(n-1) +11*a(n-2) -4*a(n-3) -18*a(n-4)",
+   "k=3: [order 10]",
+   "k=4: [order 14]",
+   "k=5: [order 36]",
+   "k=6: [order 56]"
+  ],
+  "whole_table_formula": null,
+  "proof_notes": [],
+  "proof_links": [],
+  "links": [
+   "%H R. H. Hardin, <a href=\"/A259515/b259515.txt\">Table of n, a(n) for n = 1..419</a>"
+  ],
+  "recurrences": [
+   {
+    "which": "k=1",
+    "order": 3,
+    "coeffs": [
+     2,
+     3,
+     -2
+    ]
+   },
+   {
+    "which": "k=2",
+    "order": 4,
+    "coeffs": [
+     2,
+     11,
+     -4,
+     -18
+    ]
+   },
+   {
+    "which": "k=3",
+    "order": 10,
+    "coeffs": null,
+    "note": "[order 10] on table page"
+   },
+   {
+    "which": "k=4",
+    "order": 14
+   },
+   {
+    "which": "k=5",
+    "order": 36
+   },
+   {
+    "which": "k=6",
+    "order": 56
+   }
+  ],
+  "Y": [],
+  "source": "oeis.org internal page",
+  "members": [
+   {
+    "anum": "A259507",
+    "table": "A259515",
+    "which": "diagonal",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(n+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0101 0111.",
+    "terms": [
+     11,
+     129,
+     3270,
+     189211,
+     25009044,
+     7648655920,
+     5419416491691,
+     8914474231755265,
+     34039639215186145019,
+     301765460087856679774300,
+     6209472935212672846469197010,
+     296556812586707699012345431324530
+    ],
+    "F": [],
+    "Y": [
+     "%Y Cf. A259515"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "terms_note": "12 terms; b-file n=1..14; no %F"
+   },
+   {
+    "anum": "A259508",
+    "table": "A259515",
+    "which": "k=1",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (1+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0101 0111.",
+    "terms": [
+     11,
+     31,
+     87,
+     245,
+     689,
+     1939,
+     5455,
+     15349,
+     43185,
+     121507,
+     341871,
+     961893,
+     2706385,
+     7614707,
+     21424783,
+     60280917,
+     169606769,
+     477206723,
+     1342671919,
+     3777750469
+    ],
+    "F": [
+     "Empirical: a(n) = 2*a(n-1) + 3*a(n-2) - 2*a(n-3).",
+     "Empirical g.f.: x*(11 + 9*x - 8*x^2) / (1 - 2*x - 3*x^2 + 2*x^3). - _Colin Barker_, Dec 25 2018"
+    ],
+    "Y": [
+     "%Y Column 1 of A259515."
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 3,
+    "coeffs": [
+     2,
+     3,
+     -2
+    ]
+   },
+   {
+    "anum": "A259509",
+    "table": "A259515",
+    "which": "k=2",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (2+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0101 0111.",
+    "terms": [
+     31,
+     129,
+     533,
+     2219,
+     9227,
+     38409,
+     159845,
+     665339,
+     2769251,
+     11526489,
+     47976173,
+     199690619,
+     831166667,
+     3459548649,
+     14399597045,
+     59935131419,
+     249466635731,
+     1038349453209,
+     4321898626973,
+     17988942330779
+    ],
+    "F": [
+     "Empirical: a(n) = 2*a(n-1) + 11*a(n-2) - 4*a(n-3) - 18*a(n-4).",
+     "Empirical g.f.: x*(31 + 67*x - 66*x^2 - 142*x^3) / ((1 - 2*x^2)*(1 - 2*x - 9*x^2)). - _Colin Barker_, Dec 25 2018"
+    ],
+    "Y": [
+     "%Y Column 2 of A259515."
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 4,
+    "coeffs": [
+     2,
+     11,
+     -4,
+     -18
+    ]
+   },
+   {
+    "anum": "A259510",
+    "table": "A259515",
+    "which": "k=3",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(3+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0101 0111.",
+    "terms": [
+     87,
+     533,
+     3270,
+     20293,
+     126045,
+     784130,
+     4879059,
+     30366347,
+     189000090,
+     1176388523,
+     7322185101,
+     45575811794,
+     283679519673,
+     1765722127481,
+     10990478900276,
+     68408656100315,
+     425799800891931,
+     2650329642920874,
+     16496595246904901
+    ],
+    "F": [
+     "Empirical: a(n) = 5*a(n-1) +20*a(n-2) -68*a(n-3) -97*a(n-4) +234*a(n-5) +159*a(n-6) -238*a(n-7) -94*a(n-8) +56*a(n-9) +8*a(n-10)"
+    ],
+    "Y": [
+     "%Y Cf. A259515"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 10,
+    "coeffs": [
+     5,
+     20,
+     -68,
+     -97,
+     234,
+     159,
+     -238,
+     -94,
+     56,
+     8
+    ],
+    "terms_note": "19 terms on page"
+   },
+   {
+    "anum": "A259511",
+    "table": "A259515",
+    "which": "k=4",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(4+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0101 0111.",
+    "terms": [
+     245,
+     2219,
+     20293,
+     189211,
+     1769635,
+     16602297,
+     155863519,
+     1464104971,
+     13754727159,
+     129236342101,
+     1214294685989,
+     11409748154969,
+     107208173420527,
+     1007356261075135,
+     9465372066487451,
+     88939216552231467,
+     835696481415998163
+    ],
+    "F": [
+     "Empirical: a(n) = 8*a(n-1) +61*a(n-2) -432*a(n-3) -936*a(n-4) +7415*a(n-5) +3311*a(n-6) -51997*a(n-7) +14878*a(n-8) +156464*a(n-9) -95087*a(n-10) -197708*a(n-11) +149042*a(n-12) +84334*a(n-13) -69090*a(n-14)"
+    ],
+    "Y": [
+     "%Y Cf. A259515"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 14,
+    "terms_note": "17 terms on page"
+   },
+   {
+    "anum": "A259512",
+    "table": "A259515",
+    "which": "k=5",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(5+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0101 0111.",
+    "terms": [
+     689,
+     9227,
+     126045,
+     1769635,
+     25009044,
+     355119489,
+     5050441910,
+     71892362811,
+     1023722858631,
+     14580213573278,
+     207670950496698,
+     2958047253018009,
+     42134766083598488,
+     600177800077956164,
+     8549101075136347880
+    ],
+    "F": [
+     "Empirical: a(n) = 13*a(n-1) +150*a(n-2) -1839*a(n-3) -7337*a(n-4) +97344*a(n-5) +144584*a(n-6) -2601960*a(n-7) -588305*a(n-8) +39116878*a(n-9) -20332011*a(n-10) -347204803*a(n-11) +349046520*a(n-12) +1868665667*a(n-13) -2556742075*a(n-14) -6133493750*a(n-15) +10484944500*a(n-16) +11994133580*a(n-17) -25911862138*a(n-18) -12782872195*a(n-19) +39615238737*a(n-20) +4674887706*a(n-21) -37646826390*a(n-22) +4380964181*a(n-23) +21928503270*a(n-24) -6080186298*a(n-25) -7490471276*a(n-26) +3060886380*a(n-27) +1334826496*a(n-28) -755438296*a(n-29) -80164896*a(n-30) +84756256*a(n-31) -4591488*a(n-32) -2857344*a(n-33) +222976*a(n-34) +31232*a(n-35) -1024*a(n-36)"
+    ],
+    "Y": [
+     "%Y Cf. A259515"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 36,
+    "terms_note": "15 terms on page"
+   },
+   {
+    "anum": "A259513",
+    "table": "A259515",
+    "which": "k=6",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(6+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0101 0111.",
+    "terms": [
+     1939,
+     38409,
+     784130,
+     16602297,
+     355119489,
+     7648655920,
+     165145291429,
+     3570854380319,
+     77252441141038,
+     1671822431529063,
+     36183987347406927,
+     783203835623251972,
+     16952835485122685135,
+     366959278189068079729
+    ],
+    "F": [
+     "Empirical recurrence of order 56 (see link above)"
+    ],
+    "Y": [
+     "%Y Cf. A259515"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 56,
+    "links": [
+     "%H R. H. Hardin, <a href=\"/A259513/a259513.txt\">Empirical recurrence of order 56</a>"
+    ],
+    "terms_note": "14 terms on page"
+   },
+   {
+    "anum": "A259514",
+    "table": "A259515",
+    "which": "k=7",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (7+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0101 0111.",
+    "terms": [
+     5455,
+     159845,
+     4879059,
+     155863519,
+     5050441910,
+     165145291429,
+     5419416491691,
+     178189978426775,
+     5863673028670869,
+     193037954503379878,
+     6356162616151817217,
+     209309725547903232235,
+     6892887914526552330337,
+     226998362243741163894455
+    ],
+    "F": [],
+    "Y": [
+     "%Y Cf. A259515."
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "terms_note": "14 terms; no %F (no recurrence stated)"
+   }
+  ]
+ },
+ {
+  "anum": "A259524",
+  "title": "T(n,k)=Number of (n+1)X(k+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+  "patterns": [
+   "0000",
+   "0001",
+   "0011",
+   "0101",
+   "1111"
+  ],
+  "offset": "1,1",
+  "author": "R. H. Hardin, Jun 29 2015",
+  "terms": [
+   12,
+   38,
+   38,
+   120,
+   208,
+   120,
+   380,
+   1122,
+   1122,
+   380,
+   1204,
+   6100,
+   10148,
+   6100,
+   1204,
+   3816,
+   33162,
+   93028,
+   93028,
+   33162,
+   3816,
+   12096,
+   180370,
+   851604,
+   1447270,
+   851604,
+   180370,
+   12096,
+   38344,
+   981092
+  ],
+  "formulas": [
+   "Empirical for column k:",
+   "k=1: a(n) = 4*a(n-1) -2*a(n-2) -2*a(n-3)",
+   "k=2: a(n) = 7*a(n-1) -7*a(n-2) -10*a(n-3) +10*a(n-4) +2*a(n-5)",
+   "k=3: [order 10]",
+   "k=4: [order 19]",
+   "k=5: [order 36]",
+   "k=6: [order 71]"
+  ],
+  "whole_table_formula": null,
+  "proof_notes": [],
+  "proof_links": [],
+  "links": [
+   "%H R. H. Hardin, <a href=\"/A259524/b259524.txt\">Table of n, a(n) for n = 1..364</a>"
+  ],
+  "recurrences": [
+   {
+    "which": "k=1",
+    "order": 3,
+    "coeffs": [
+     4,
+     -2,
+     -2
+    ]
+   },
+   {
+    "which": "k=2",
+    "order": 5,
+    "coeffs": [
+     7,
+     -7,
+     -10,
+     10,
+     2
+    ]
+   },
+   {
+    "which": "k=3",
+    "order": 10,
+    "coeffs": null,
+    "note": "[order 10] on table page"
+   },
+   {
+    "which": "k=4",
+    "order": 19
+   },
+   {
+    "which": "k=5",
+    "order": 36
+   },
+   {
+    "which": "k=6",
+    "order": 71
+   }
+  ],
+  "Y": [],
+  "source": "oeisdata seq file",
+  "members": [
+   {
+    "anum": "A259516",
+    "table": "A259524",
+    "which": "diagonal",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(n+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+    "terms": [
+     12,
+     208,
+     10148,
+     1447270,
+     589476522,
+     690701197282,
+     2319907090839600,
+     22358169205318921642,
+     618015376234777766725512,
+     49001406150402919507454031696,
+     11144067669109506484357454122890578
+    ],
+    "F": [],
+    "Y": [
+     "%Y Cf. A259524"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "terms_note": "11 terms; b-file n=1..13; no %F"
+   },
+   {
+    "anum": "A259517",
+    "table": "A259524",
+    "which": "k=1",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (1+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+    "terms": [
+     12,
+     38,
+     120,
+     380,
+     1204,
+     3816,
+     12096,
+     38344,
+     121552,
+     385328,
+     1221520,
+     3872320,
+     12275584,
+     38914656,
+     123362816,
+     391070784,
+     1239728192,
+     3930045568,
+     12458584320,
+     39494789760
+    ],
+    "F": [
+     "Empirical: a(n) = 4*a(n-1) - 2*a(n-2) - 2*a(n-3).",
+     "Empirical g.f.: 2*x*(2 + x)*(3 - 4*x) / (1 - 4*x + 2*x^2 + 2*x^3). - _Colin Barker_, Dec 25 2018"
+    ],
+    "Y": [
+     "%Y Column 1 of A259524."
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 3,
+    "coeffs": [
+     4,
+     -2,
+     -2
+    ]
+   },
+   {
+    "anum": "A259518",
+    "table": "A259524",
+    "which": "k=2",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (2+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+    "terms": [
+     38,
+     208,
+     1122,
+     6100,
+     33162,
+     180370,
+     981092,
+     5336678,
+     29029222,
+     157906912,
+     858948710,
+     4672329330,
+     25415560796,
+     138250260726,
+     752024907134,
+     4090708107616,
+     22251780062734,
+     121040588343338,
+     658411326480860
+    ],
+    "F": [
+     "Empirical: a(n) = 7*a(n-1) - 7*a(n-2) - 10*a(n-3) + 10*a(n-4) + 2*a(n-5).",
+     "Empirical g.f.: 2*x*(19 - 29*x - 34*x^2 + 41*x^3 + 8*x^4) / (1 - 7*x + 7*x^2 + 10*x^3 - 10*x^4 - 2*x^5). - _Colin Barker_, Dec 25 2018"
+    ],
+    "Y": [
+     "%Y Column 2 of A259524."
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 5,
+    "coeffs": [
+     7,
+     -7,
+     -10,
+     10,
+     2
+    ],
+    "terms_note": "19 terms on page"
+   },
+   {
+    "anum": "A259519",
+    "table": "A259524",
+    "which": "k=3",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(3+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+    "terms": [
+     120,
+     1122,
+     10148,
+     93028,
+     851604,
+     7802386,
+     71482990,
+     654942820,
+     6000746068,
+     54980553426,
+     503747889040,
+     4615487155540,
+     42288462097532,
+     387459445851174,
+     3550018521891070,
+     32526324212267086,
+     298015844551102894
+    ],
+    "F": [
+     "Empirical: a(n) = 14*a(n-1) -45*a(n-2) -18*a(n-3) +249*a(n-4) -239*a(n-5) -128*a(n-6) +184*a(n-7) +10*a(n-8) -20*a(n-9) -2*a(n-10)"
+    ],
+    "Y": [
+     "%Y Cf. A259524"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 10,
+    "coeffs": [
+     14,
+     -45,
+     -18,
+     249,
+     -239,
+     -128,
+     184,
+     10,
+     -20,
+     -2
+    ],
+    "terms_note": "17 terms on page"
+   },
+   {
+    "anum": "A259520",
+    "table": "A259524",
+    "which": "k=4",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(4+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+    "terms": [
+     380,
+     6100,
+     93028,
+     1447270,
+     22453286,
+     348802846,
+     5417785744,
+     84159480298,
+     1307320968014,
+     20307866257912,
+     315461519753608,
+     4900368198470600,
+     76122150981402540,
+     1182478924960407640,
+     18368587834267497600
+    ],
+    "F": [
+     "Empirical: a(n) = 25*a(n-1) -152*a(n-2) -109*a(n-3) +3368*a(n-4) -6811*a(n-5) -12971*a(n-6) +49951*a(n-7) -9491*a(n-8) -92048*a(n-9) +49214*a(n-10) +74086*a(n-11) -38089*a(n-12) -32429*a(n-13) +8846*a(n-14) +6910*a(n-15) -139*a(n-16) -458*a(n-17) -58*a(n-18) -2*a(n-19)"
+    ],
+    "Y": [
+     "%Y Cf. A259524"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 19,
+    "terms_note": "15 terms on page"
+   },
+   {
+    "anum": "A259521",
+    "table": "A259524",
+    "which": "k=5",
+    "offset": "1,1",
+    "title": "Number of (n+1)X(5+1) 0..1 arrays with each 2X2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+    "terms": [
+     1204,
+     33162,
+     851604,
+     22453286,
+     589476522,
+     15503669216,
+     407656116320,
+     10720344908210,
+     281914700860322,
+     7413627501305340,
+     194959116068482708,
+     5126921239618282672,
+     134824786575257866732,
+     3545543860883412901370
+    ],
+    "F": [
+     "Empirical: a(n) = 51*a(n-1) -805*a(n-2) +3209*a(n-3) +37453*a(n-4) -417551*a(n-5) +815341*a(n-6) +7216861*a(n-7) -40290699*a(n-8) +24318580*a(n-9) +307333858*a(n-10) -684397564*a(n-11) -709536075*a(n-12) +3625174740*a(n-13) -763760119*a(n-14) -9155414619*a(n-15) +6719109756*a(n-16) +12902695893*a(n-17) -13865362580*a(n-18) -10797221393*a(n-19) +14735900778*a(n-20) +5612692485*a(n-21) -9068116073*a(n-22) -1937157517*a(n-23) +3292107469*a(n-24) +482465491*a(n-25) -683386889*a(n-26) -85241972*a(n-27) +75921724*a(n-28) +9085136*a(n-29) -4088944*a(n-30) -500115*a(n-31) +86878*a(n-32) +11224*a(n-33) -398*a(n-34) -78*a(n-35) -2*a(n-36)"
+    ],
+    "Y": [
+     "%Y Cf. A259524"
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 36,
+    "terms_note": "14 terms on page"
+   },
+   {
+    "anum": "A259522",
+    "table": "A259524",
+    "which": "k=6",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (6+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+    "terms": [
+     3816,
+     180370,
+     7802386,
+     348802846,
+     15503669216,
+     690701197282,
+     30760063948568,
+     1370113260798484,
+     61026150956984294,
+     2718196509534712330,
+     121072404917335019622,
+     5392745165174671566554,
+     240200883776268055011402
+    ],
+    "F": [
+     "Empirical recurrence of order 71 (see link above)."
+    ],
+    "Y": [
+     "%Y Cf. A259524."
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "order": 71,
+    "links": [
+     "%H R. H. Hardin, <a href=\"/A259522/a259522.txt\">Empirical recurrence of order 71</a>"
+    ],
+    "terms_note": "13 terms on page"
+   },
+   {
+    "anum": "A259523",
+    "table": "A259524",
+    "which": "k=7",
+    "offset": "1,1",
+    "title": "Number of (n+1) X (7+1) 0..1 arrays with each 2 X 2 subblock having clockwise pattern 0000 0001 0011 0101 or 1111.",
+    "terms": [
+     12096,
+     981092,
+     71482990,
+     5417785744,
+     407656116320,
+     30760063948568,
+     2319907090839600,
+     175002064330576058,
+     13200853335762678450,
+     995789443731005584732,
+     75115949821301822140996,
+     5666270721518268054510606
+    ],
+    "F": [],
+    "Y": [
+     "%Y Cf. A259524."
+    ],
+    "author": "R. H. Hardin, Jun 29 2015",
+    "terms_note": "12 terms; no %F (no recurrence stated)"
+   }
+  ]
+ }
+]

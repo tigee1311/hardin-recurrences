@@ -1,0 +1,843 @@
+[
+ {
+  "table": "A316808",
+  "k": 1,
+  "d": 1,
+  "onset": 2,
+  "D_full": 4,
+  "D_lumped": 1,
+  "claimed_states": 4,
+  "claimed_lumped": 1,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [2,3] (CH window [3,3], length 1)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A316808",
+  "k": 2,
+  "d": 1,
+  "onset": 2,
+  "D_full": 16,
+  "D_lumped": 1,
+  "claimed_states": 16,
+  "claimed_lumped": 1,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [2,3] (CH window [3,3], length 1)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   2,
+   8,
+   32,
+   128,
+   512,
+   2048,
+   8192,
+   32768
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A316808",
+  "k": 3,
+  "d": 4,
+  "onset": 5,
+  "D_full": 64,
+  "D_lumped": 4,
+  "claimed_states": 64,
+  "claimed_lumped": 4,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [5,9] (CH window [6,9], length 4)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   4,
+   32,
+   247,
+   1905,
+   14711,
+   113606,
+   877309,
+   6774916
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A316808",
+  "k": 4,
+  "d": 7,
+  "onset": 8,
+  "D_full": 256,
+  "D_lumped": 11,
+  "claimed_states": 256,
+  "claimed_lumped": 11,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [8,19] (CH window [9,19], length 11)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   8,
+   128,
+   1905,
+   28248,
+   420345,
+   6256258,
+   93109949,
+   1385723098
+  ],
+  "secs": 0.01
+ },
+ {
+  "table": "A316808",
+  "k": 5,
+  "d": 22,
+  "onset": 23,
+  "D_full": 1024,
+  "D_lumped": 42,
+  "claimed_states": 1024,
+  "claimed_lumped": 42,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [23,65] (CH window [24,65], length 42)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   16,
+   512,
+   14711,
+   420345,
+   12075849,
+   347046960,
+   9972851339,
+   286582122564
+  ],
+  "secs": 0.07
+ },
+ {
+  "table": "A316808",
+  "k": 6,
+  "d": 59,
+  "onset": 60,
+  "D_full": 4096,
+  "D_lumped": 138,
+  "claimed_states": 4096,
+  "claimed_lumped": 138,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [60,198] (CH window [61,198], length 138)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   32,
+   2048,
+   113606,
+   6256258,
+   347046960,
+   19261290694,
+   1068884675914,
+   59316329979368
+  ],
+  "secs": 0.62
+ },
+ {
+  "table": "A318214",
+  "k": 1,
+  "d": 2,
+  "onset": 3,
+  "D_full": 4,
+  "D_lumped": 2,
+  "claimed_states": 4,
+  "claimed_lumped": 2,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [3,5] (CH window [4,5], length 2)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   0,
+   1,
+   1,
+   2,
+   3,
+   5,
+   8,
+   13
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A318214",
+  "k": 2,
+  "d": 8,
+  "onset": 9,
+  "D_full": 15,
+  "D_lumped": 8,
+  "claimed_states": 15,
+  "claimed_lumped": 8,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [9,17] (CH window [10,17], length 8)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   1,
+   3,
+   6,
+   10,
+   21,
+   46,
+   102,
+   220
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A318214",
+  "k": 3,
+  "d": 32,
+  "onset": 34,
+  "D_full": 64,
+  "D_lumped": 32,
+  "claimed_states": 64,
+  "claimed_lumped": 32,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [34,65] (CH window [34,65], length 32)",
+  "onset_check": "minimal (fails at onset-1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   1,
+   6,
+   4,
+   21,
+   47,
+   125,
+   329,
+   842
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A303727",
+  "k": 1,
+  "d": 1,
+  "onset": 2,
+  "D_full": 4,
+  "D_lumped": 1,
+  "claimed_states": 4,
+  "claimed_lumped": 1,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [2,3] (CH window [3,3], length 1)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A303727",
+  "k": 2,
+  "d": 4,
+  "onset": 6,
+  "D_full": 16,
+  "D_lumped": 4,
+  "claimed_states": 16,
+  "claimed_lumped": 4,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [6,9] (CH window [6,9], length 4)",
+  "onset_check": "minimal (fails at onset-1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   2,
+   8,
+   21,
+   49,
+   120,
+   293,
+   719,
+   1774
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A303727",
+  "k": 3,
+  "d": 6,
+  "onset": 10,
+  "D_full": 38,
+  "D_lumped": 9,
+  "claimed_states": 38,
+  "claimed_lumped": 9,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [10,18] (CH window [10,18], length 9)",
+  "onset_check": "minimal (fails at onset-1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   4,
+   21,
+   23,
+   46,
+   77,
+   151,
+   294,
+   549
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A303727",
+  "k": 4,
+  "d": 6,
+  "onset": 9,
+  "D_full": 113,
+  "D_lumped": 12,
+  "claimed_states": 113,
+  "claimed_lumped": 12,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [9,20] (CH window [9,20], length 12)",
+  "onset_check": "minimal (fails at onset-1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   8,
+   49,
+   46,
+   84,
+   133,
+   221,
+   406,
+   743
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A303727",
+  "k": 5,
+  "d": 8,
+  "onset": 13,
+  "D_full": 340,
+  "D_lumped": 19,
+  "claimed_states": 340,
+  "claimed_lumped": 19,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [13,31] (CH window [13,31], length 19)",
+  "onset_check": "minimal (fails at onset-1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   16,
+   120,
+   77,
+   133,
+   219,
+   345,
+   564,
+   974
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A303727",
+  "k": 6,
+  "d": 9,
+  "onset": 16,
+  "D_full": 1026,
+  "D_lumped": 31,
+  "claimed_states": 1026,
+  "claimed_lumped": 31,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [16,46] (CH window [16,46], length 31)",
+  "onset_check": "minimal (fails at onset-1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   32,
+   293,
+   151,
+   221,
+   345,
+   569,
+   894,
+   1402
+  ],
+  "secs": 0.02
+ },
+ {
+  "table": "A303727",
+  "k": 7,
+  "d": 10,
+  "onset": 19,
+  "D_full": 3168,
+  "D_lumped": 53,
+  "claimed_states": 3168,
+  "claimed_lumped": 53,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [19,71] (CH window [19,71], length 53)",
+  "onset_check": "minimal (fails at onset-1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   64,
+   719,
+   294,
+   406,
+   564,
+   894,
+   1476,
+   2252
+  ],
+  "secs": 0.09
+ },
+ {
+  "table": "A317525",
+  "k": 1,
+  "d": 1,
+  "onset": 2,
+  "D_full": 4,
+  "D_lumped": 1,
+  "claimed_states": 4,
+  "claimed_lumped": 1,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [2,3] (CH window [3,3], length 1)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A317525",
+  "k": 2,
+  "d": 1,
+  "onset": 2,
+  "D_full": 16,
+  "D_lumped": 1,
+  "claimed_states": 16,
+  "claimed_lumped": 1,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [2,3] (CH window [3,3], length 1)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   2,
+   8,
+   32,
+   128,
+   512,
+   2048,
+   8192,
+   32768
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A317525",
+  "k": 3,
+  "d": 4,
+  "onset": 5,
+  "D_full": 64,
+  "D_lumped": 4,
+  "claimed_states": 64,
+  "claimed_lumped": 4,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [5,9] (CH window [6,9], length 4)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   4,
+   32,
+   248,
+   1921,
+   14892,
+   115446,
+   894961,
+   6937925
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A317525",
+  "k": 4,
+  "d": 7,
+  "onset": 8,
+  "D_full": 256,
+  "D_lumped": 11,
+  "claimed_states": 256,
+  "claimed_lumped": 11,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [8,19] (CH window [9,19], length 11)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   8,
+   128,
+   1921,
+   28760,
+   431529,
+   6475106,
+   97158833,
+   1457871738
+  ],
+  "secs": 0.01
+ },
+ {
+  "table": "A317525",
+  "k": 5,
+  "d": 22,
+  "onset": 23,
+  "D_full": 1024,
+  "D_lumped": 42,
+  "claimed_states": 1024,
+  "claimed_lumped": 42,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [23,65] (CH window [24,65], length 42)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   16,
+   512,
+   14892,
+   431529,
+   12547746,
+   364882328,
+   10610584063,
+   308552557709
+  ],
+  "secs": 0.07
+ },
+ {
+  "table": "A317525",
+  "k": 6,
+  "d": 59,
+  "onset": 60,
+  "D_full": 4096,
+  "D_lumped": 138,
+  "claimed_states": 4096,
+  "claimed_lumped": 138,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [60,198] (CH window [61,198], length 138)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   32,
+   2048,
+   115446,
+   6475106,
+   364882328,
+   20564214798,
+   1158965686460,
+   65318143510572
+  ],
+  "secs": 0.6
+ },
+ {
+  "table": "A317517",
+  "k": 1,
+  "d": 1,
+  "onset": 2,
+  "D_full": 4,
+  "D_lumped": 1,
+  "claimed_states": 4,
+  "claimed_lumped": 1,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [2,3] (CH window [3,3], length 1)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A317517",
+  "k": 2,
+  "d": 1,
+  "onset": 2,
+  "D_full": 16,
+  "D_lumped": 1,
+  "claimed_states": 16,
+  "claimed_lumped": 1,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [2,3] (CH window [3,3], length 1)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   2,
+   8,
+   32,
+   128,
+   512,
+   2048,
+   8192,
+   32768
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A317517",
+  "k": 3,
+  "d": 3,
+  "onset": 4,
+  "D_full": 64,
+  "D_lumped": 3,
+  "claimed_states": 64,
+  "claimed_lumped": 3,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [4,7] (CH window [5,7], length 3)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   4,
+   32,
+   255,
+   2032,
+   16193,
+   129042,
+   1028335,
+   8194796
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A317517",
+  "k": 4,
+  "d": 3,
+  "onset": 4,
+  "D_full": 256,
+  "D_lumped": 4,
+  "claimed_states": 256,
+  "claimed_lumped": 4,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [4,8] (CH window [5,8], length 4)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   8,
+   128,
+   2032,
+   32256,
+   512096,
+   8130048,
+   129072576,
+   2049155072
+  ],
+  "secs": 0.0
+ },
+ {
+  "table": "A317517",
+  "k": 5,
+  "d": 8,
+  "onset": 9,
+  "D_full": 1024,
+  "D_lumped": 9,
+  "claimed_states": 1024,
+  "claimed_lumped": 9,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [9,18] (CH window [10,18], length 9)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   16,
+   512,
+   16193,
+   512096,
+   16198017,
+   512358002,
+   16206294085,
+   512618027974
+  ],
+  "secs": 0.04
+ },
+ {
+  "table": "A317517",
+  "k": 6,
+  "d": 15,
+  "onset": 16,
+  "D_full": 4096,
+  "D_lumped": 17,
+  "claimed_states": 4096,
+  "claimed_lumped": 17,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [16,33] (CH window [17,33], length 17)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   32,
+   2048,
+   129042,
+   8130048,
+   512358002,
+   32289056648,
+   2034862700902,
+   128237436273216
+  ],
+  "secs": 0.45
+ },
+ {
+  "table": "A317517",
+  "k": 7,
+  "d": 34,
+  "onset": 35,
+  "D_full": 16384,
+  "D_lumped": 37,
+  "claimed_states": 16384,
+  "claimed_lumped": 37,
+  "PASS": true,
+  "detail": "b(n)=0 for n in [35,72] (CH window [36,72], length 37)",
+  "onset_check": "vacuous (onset-1 < d+1)",
+  "mutations_accepted": {
+   "q[0]+1": false,
+   "q[-1]-1": false,
+   "onset-1": false
+  },
+  "a_first": [
+   64,
+   8192,
+   1028335,
+   129072576,
+   16206294085,
+   2034862700902,
+   255495837970145,
+   32079862886682262
+  ],
+  "secs": 4.07
+ }
+]

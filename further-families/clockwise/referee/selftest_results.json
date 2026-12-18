@@ -1,0 +1,546 @@
+{
+ "results": [
+  {
+   "table": "A259250",
+   "k": 1,
+   "d": 2,
+   "D": 4,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 2,
+   "nterms": 28
+  },
+  {
+   "table": "A259250",
+   "k": 2,
+   "d": 4,
+   "D": 8,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 4,
+   "nterms": 36
+  },
+  {
+   "table": "A259250",
+   "k": 3,
+   "d": 4,
+   "D": 16,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 4,
+   "nterms": 52
+  },
+  {
+   "table": "A259297",
+   "k": 1,
+   "d": 2,
+   "D": 4,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 2,
+   "nterms": 28
+  },
+  {
+   "table": "A259297",
+   "k": 2,
+   "d": 3,
+   "D": 8,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 3,
+   "nterms": 36
+  },
+  {
+   "table": "A259297",
+   "k": 3,
+   "d": 6,
+   "D": 16,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 6,
+   "nterms": 52
+  },
+  {
+   "table": "A259427",
+   "k": 1,
+   "d": 2,
+   "D": 4,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 2,
+   "nterms": 28
+  },
+  {
+   "table": "A259427",
+   "k": 2,
+   "d": 6,
+   "D": 8,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 6,
+   "nterms": 36
+  },
+  {
+   "table": "A259427",
+   "k": 3,
+   "d": 8,
+   "D": 16,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 8,
+   "nterms": 52
+  },
+  {
+   "table": "A259515",
+   "k": 1,
+   "d": 3,
+   "D": 4,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 3,
+   "nterms": 28
+  },
+  {
+   "table": "A259515",
+   "k": 2,
+   "d": 4,
+   "D": 8,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 4,
+   "nterms": 36
+  },
+  {
+   "table": "A259515",
+   "k": 3,
+   "d": 10,
+   "D": 16,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 10,
+   "nterms": 52
+  },
+  {
+   "table": "A259524",
+   "k": 1,
+   "d": 3,
+   "D": 4,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 3,
+   "nterms": 28
+  },
+  {
+   "table": "A259524",
+   "k": 2,
+   "d": 5,
+   "D": 8,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 5,
+   "nterms": 36
+  },
+  {
+   "table": "A259524",
+   "k": 3,
+   "d": 10,
+   "D": 16,
+   "proved": true,
+   "fail_at": null,
+   "minimal": true,
+   "minimal_reason": "det H(1) != 0 mod 2^61-1",
+   "bm_order_mod_p_tail": 10,
+   "nterms": 52
+  }
+ ],
+ "mutations": [
+  {
+   "claim": 6,
+   "table": "A259427",
+   "k": 1,
+   "pos": 1,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 6,
+   "table": "A259427",
+   "k": 1,
+   "pos": 1,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 6,
+   "table": "A259427",
+   "k": 1,
+   "pos": 2,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 6,
+   "table": "A259427",
+   "k": 1,
+   "pos": 2,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 11,
+   "table": "A259515",
+   "k": 3,
+   "pos": 1,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 11,
+   "table": "A259515",
+   "k": 3,
+   "pos": 1,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 11,
+   "table": "A259515",
+   "k": 3,
+   "pos": 6,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 11,
+   "table": "A259515",
+   "k": 3,
+   "pos": 6,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 11,
+   "table": "A259515",
+   "k": 3,
+   "pos": 10,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 11,
+   "table": "A259515",
+   "k": 3,
+   "pos": 10,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 0,
+   "table": "A259250",
+   "k": 1,
+   "pos": 1,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 0,
+   "table": "A259250",
+   "k": 1,
+   "pos": 1,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 0,
+   "table": "A259250",
+   "k": 1,
+   "pos": 2,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 0,
+   "table": "A259250",
+   "k": 1,
+   "pos": 2,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 4,
+   "table": "A259297",
+   "k": 2,
+   "pos": 1,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 4
+  },
+  {
+   "claim": 4,
+   "table": "A259297",
+   "k": 2,
+   "pos": 1,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 4
+  },
+  {
+   "claim": 4,
+   "table": "A259297",
+   "k": 2,
+   "pos": 2,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 4
+  },
+  {
+   "claim": 4,
+   "table": "A259297",
+   "k": 2,
+   "pos": 2,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 4
+  },
+  {
+   "claim": 4,
+   "table": "A259297",
+   "k": 2,
+   "pos": 3,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 4
+  },
+  {
+   "claim": 4,
+   "table": "A259297",
+   "k": 2,
+   "pos": 3,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 4
+  },
+  {
+   "claim": 5,
+   "table": "A259297",
+   "k": 3,
+   "pos": 1,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 7
+  },
+  {
+   "claim": 5,
+   "table": "A259297",
+   "k": 3,
+   "pos": 1,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 7
+  },
+  {
+   "claim": 5,
+   "table": "A259297",
+   "k": 3,
+   "pos": 3,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 7
+  },
+  {
+   "claim": 5,
+   "table": "A259297",
+   "k": 3,
+   "pos": 3,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 7
+  },
+  {
+   "claim": 5,
+   "table": "A259297",
+   "k": 3,
+   "pos": 6,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 7
+  },
+  {
+   "claim": 5,
+   "table": "A259297",
+   "k": 3,
+   "pos": 6,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 7
+  },
+  {
+   "claim": 3,
+   "table": "A259297",
+   "k": 1,
+   "pos": 1,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 3,
+   "table": "A259297",
+   "k": 1,
+   "pos": 1,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 3,
+   "table": "A259297",
+   "k": 1,
+   "pos": 2,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 3,
+   "table": "A259297",
+   "k": 1,
+   "pos": 2,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 3
+  },
+  {
+   "claim": 13,
+   "table": "A259524",
+   "k": 2,
+   "pos": 1,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 6
+  },
+  {
+   "claim": 13,
+   "table": "A259524",
+   "k": 2,
+   "pos": 1,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 6
+  },
+  {
+   "claim": 13,
+   "table": "A259524",
+   "k": 2,
+   "pos": 5,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 6
+  },
+  {
+   "claim": 13,
+   "table": "A259524",
+   "k": 2,
+   "pos": 5,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 6
+  },
+  {
+   "claim": 14,
+   "table": "A259524",
+   "k": 3,
+   "pos": 1,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 14,
+   "table": "A259524",
+   "k": 3,
+   "pos": 1,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 14,
+   "table": "A259524",
+   "k": 3,
+   "pos": 9,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 14,
+   "table": "A259524",
+   "k": 3,
+   "pos": 9,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 14,
+   "table": "A259524",
+   "k": 3,
+   "pos": 10,
+   "delta": 1,
+   "accepted": false,
+   "fail_at": 11
+  },
+  {
+   "claim": 14,
+   "table": "A259524",
+   "k": 3,
+   "pos": 10,
+   "delta": -1,
+   "accepted": false,
+   "fail_at": 11
+  }
+ ]
+}

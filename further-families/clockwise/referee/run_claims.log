@@ -1,0 +1,88 @@
+0 A259250 1 d=2 D=4 PROVED minimal BM=2 0.0s
+1 A259297 1 d=2 D=4 PROVED minimal BM=2 0.0s
+2 A259427 1 d=2 D=4 PROVED minimal BM=2 0.0s
+3 A259515 1 d=3 D=4 PROVED minimal BM=3 0.0s
+4 A259524 1 d=3 D=4 PROVED minimal BM=3 0.0s
+5 A259250 2 d=4 D=8 PROVED minimal BM=4 0.0s
+6 A259297 2 d=3 D=8 PROVED minimal BM=3 0.0s
+7 A259427 2 d=6 D=8 PROVED minimal BM=6 0.0s
+8 A259524 2 d=5 D=8 PROVED minimal BM=5 0.0s
+9 A259250 3 d=4 D=16 PROVED minimal BM=4 0.0s
+10 A259515 2 d=4 D=8 PROVED minimal BM=4 0.0s
+11 A259297 3 d=6 D=16 PROVED minimal BM=6 0.0s
+12 A259515 3 d=10 D=16 PROVED minimal BM=10 0.0s
+13 A259427 3 d=8 D=16 PROVED minimal BM=8 0.0s
+14 A259524 3 d=10 D=16 PROVED minimal BM=10 0.0s
+15 A259297 4 d=9 D=32 PROVED minimal BM=9 0.0s
+16 A259250 4 d=11 D=32 PROVED minimal BM=11 0.0s
+17 A259515 4 d=14 D=32 PROVED minimal BM=14 0.0s
+18 A259427 4 d=20 D=32 PROVED minimal BM=20 0.0s
+19 A259524 4 d=19 D=32 PROVED minimal BM=19 0.0s
+20 A259250 5 d=17 D=64 PROVED minimal BM=17 0.1s
+21 A259297 5 d=20 D=64 PROVED minimal BM=20 0.1s
+22 A259515 5 d=36 D=64 PROVED minimal BM=36 0.1s
+23 A259427 5 d=32 D=64 PROVED minimal BM=32 0.1s
+24 A259524 5 d=36 D=64 PROVED minimal BM=36 0.1s
+25 A259250 6 d=31 D=128 PROVED minimal BM=31 0.2s
+26 A259297 6 d=36 D=128 PROVED minimal BM=36 0.2s
+27 A259515 6 d=56 D=128 PROVED minimal BM=56 0.3s
+28 A259524 6 d=71 D=128 PROVED minimal BM=71 0.4s
+29 A259427 6 d=62 D=128 PROVED minimal BM=62 0.5s
+30 A259250 7 d=54 D=256 PROVED minimal BM=54 0.7s
+31 A259297 7 d=72 D=256 PROVED minimal BM=72 0.9s
+32 A259515 7 d=136 D=256 PROVED minimal BM=136 1.4s
+33 A259427 7 d=130 D=256 PROVED minimal BM=130 2.4s
+34 A259524 7 d=136 D=256 PROVED minimal BM=136 3.2s
+35 A259250 8 d=102 D=512 PROVED minimal BM=102 4.0s
+36 A259297 8 d=136 D=512 PROVED minimal BM=136 5.4s
+37 A259515 8 d=200 D=512 PROVED minimal BM=200 8.5s
+38 A259524 8 d=271 D=512 PROVED minimal BM=271 16.0s
+39 A259427 8 d=248 D=512 PROVED minimal BM=248 25.6s
+mutation 26 A259297 6 c_1+1 rejected at n=37
+mutation 26 A259297 6 c_1-1 rejected at n=37
+mutation 26 A259297 6 c_24+1 rejected at n=37
+mutation 26 A259297 6 c_24-1 rejected at n=37
+mutation 26 A259297 6 c_36+1 rejected at n=37
+mutation 26 A259297 6 c_36-1 rejected at n=37
+mutation 0 A259250 1 c_1+1 rejected at n=3
+mutation 0 A259250 1 c_1-1 rejected at n=3
+mutation 0 A259250 1 c_2+1 rejected at n=3
+mutation 0 A259250 1 c_2-1 rejected at n=3
+mutation 19 A259524 4 c_1+1 rejected at n=20
+mutation 19 A259524 4 c_1-1 rejected at n=20
+mutation 19 A259524 4 c_14+1 rejected at n=20
+mutation 19 A259524 4 c_14-1 rejected at n=20
+mutation 19 A259524 4 c_19+1 rejected at n=20
+mutation 19 A259524 4 c_19-1 rejected at n=20
+mutation 23 A259427 5 c_1+1 rejected at n=33
+mutation 23 A259427 5 c_1-1 rejected at n=33
+mutation 23 A259427 5 c_17+1 rejected at n=33
+mutation 23 A259427 5 c_17-1 rejected at n=33
+mutation 23 A259427 5 c_32+1 rejected at n=33
+mutation 23 A259427 5 c_32-1 rejected at n=33
+mutation 12 A259515 3 c_1+1 rejected at n=11
+mutation 12 A259515 3 c_1-1 rejected at n=11
+mutation 12 A259515 3 c_9+1 rejected at n=11
+mutation 12 A259515 3 c_9-1 rejected at n=11
+mutation 12 A259515 3 c_10+1 rejected at n=11
+mutation 12 A259515 3 c_10-1 rejected at n=11
+mutation 17 A259515 4 c_1+1 rejected at n=15
+mutation 17 A259515 4 c_1-1 rejected at n=15
+mutation 17 A259515 4 c_11+1 rejected at n=15
+mutation 17 A259515 4 c_11-1 rejected at n=15
+mutation 17 A259515 4 c_14+1 rejected at n=15
+mutation 17 A259515 4 c_14-1 rejected at n=15
+mutation 27 A259515 6 c_1+1 rejected at n=57
+mutation 27 A259515 6 c_1-1 rejected at n=57
+mutation 27 A259515 6 c_12+1 rejected at n=57
+mutation 27 A259515 6 c_12-1 rejected at n=57
+mutation 27 A259515 6 c_56+1 rejected at n=57
+mutation 27 A259515 6 c_56-1 rejected at n=57
+mutation 10 A259515 2 c_1+1 rejected at n=5
+mutation 10 A259515 2 c_1-1 rejected at n=5
+mutation 10 A259515 2 c_2+1 rejected at n=5
+mutation 10 A259515 2 c_2-1 rejected at n=5
+mutation 10 A259515 2 c_4+1 rejected at n=5
+mutation 10 A259515 2 c_4-1 rejected at n=5
+PROVED 40 FAILED 0 minimal 40 of 40
+mutations accepted 0 of 46

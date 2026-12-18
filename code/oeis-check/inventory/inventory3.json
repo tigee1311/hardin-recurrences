@@ -1,0 +1,4681 @@
+[
+ {
+  "table": "A303800",
+  "S": "0, 1, 2 or 4",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   4,
+   4,
+   8,
+   12,
+   12,
+   8,
+   16,
+   24,
+   17,
+   24,
+   16,
+   32,
+   64,
+   30,
+   30,
+   64,
+   32,
+   64,
+   184,
+   70,
+   90,
+   70,
+   184,
+   64,
+   128,
+   432
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     0,
+     8,
+     -8,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 7,
+    "n_gt": 10,
+    "coeffs": [
+     1,
+     1,
+     2,
+     0,
+     -1,
+     -2,
+     -2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 28,
+    "n_gt": 32
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 18,
+    "n_gt": 24
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 71,
+    "n_gt": 75
+   },
+   {
+    "kind": "column",
+    "k": 7,
+    "order": 63,
+    "n_gt": 71
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2 or 4 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A303808",
+  "S": "0, 1, 3 or 4",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   7,
+   7,
+   5,
+   8,
+   17,
+   9,
+   17,
+   8,
+   13,
+   35,
+   15,
+   15,
+   35,
+   13,
+   21,
+   61,
+   27,
+   38,
+   27,
+   61,
+   21,
+   34,
+   127
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 5,
+    "coeffs": [
+     2,
+     -1,
+     4,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 10,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 20,
+    "n_gt": 24
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 42,
+    "n_gt": 46
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3 or 4 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304270",
+  "S": "0, 1, 5 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   1,
+   3,
+   5,
+   3,
+   3,
+   5,
+   8,
+   5,
+   6,
+   5,
+   8,
+   13,
+   7,
+   10,
+   10,
+   7,
+   13,
+   21,
+   13,
+   19,
+   21,
+   19,
+   13,
+   21,
+   34,
+   23
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 3,
+    "n_gt": 4,
+    "coeffs": [
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 3,
+    "n_gt": 4,
+    "coeffs": [
+     1,
+     0,
+     3
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 6,
+    "n_gt": 7,
+    "coeffs": [
+     1,
+     1,
+     5,
+     1,
+     -3,
+     -3
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 9,
+    "n_gt": 10
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 12,
+    "n_gt": 13
+   },
+   {
+    "kind": "column",
+    "k": 7,
+    "order": 24,
+    "n_gt": 25
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 5 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304427",
+  "S": "1, 2, 3, 4 or 5",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   25,
+   25,
+   2,
+   3,
+   98,
+   124,
+   98,
+   3,
+   5,
+   383,
+   836,
+   836,
+   383,
+   5,
+   8,
+   1493,
+   5227,
+   9304,
+   5227,
+   1493,
+   8,
+   13,
+   5824
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 3,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 9,
+    "n_gt": 10
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 27,
+    "n_gt": 28
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 90,
+    "n_gt": 93
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 4 or 5 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A316383",
+  "S": "1, 2, 3, 4, 6 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   23,
+   23,
+   2,
+   3,
+   86,
+   83,
+   86,
+   3,
+   5,
+   313,
+   464,
+   464,
+   313,
+   5,
+   8,
+   1145,
+   2280,
+   3909,
+   2280,
+   1145,
+   8,
+   13,
+   4184
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 15,
+    "n_gt": 16
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 50,
+    "n_gt": 51
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 4, 6 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A306143",
+  "S": "1, 2, 3, 4, 6 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   23,
+   23,
+   2,
+   3,
+   86,
+   90,
+   86,
+   3,
+   5,
+   313,
+   521,
+   521,
+   313,
+   5,
+   8,
+   1145,
+   2787,
+   4691,
+   2787,
+   1145,
+   8,
+   13,
+   4184
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 15,
+    "n_gt": 16
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 50,
+    "n_gt": 51
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 4, 6 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317376",
+  "S": "1, 2, 3, 4, 6, 7 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   23,
+   23,
+   2,
+   3,
+   86,
+   91,
+   86,
+   3,
+   5,
+   313,
+   529,
+   529,
+   313,
+   5,
+   8,
+   1145,
+   2870,
+   4811,
+   2870,
+   1145,
+   8,
+   13,
+   4184
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 15,
+    "n_gt": 16
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 50,
+    "n_gt": 51
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 4, 6, 7 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A316282",
+  "S": "1, 2, 3, 4, 5 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   25,
+   25,
+   2,
+   3,
+   98,
+   125,
+   98,
+   3,
+   5,
+   383,
+   846,
+   846,
+   383,
+   5,
+   8,
+   1493,
+   5321,
+   9540,
+   5321,
+   1493,
+   8,
+   13,
+   5824
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 3,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 9,
+    "n_gt": 10
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 27,
+    "n_gt": 28
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 95,
+    "n_gt": 97
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 4, 5 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A305961",
+  "S": "1, 2, 3, 4, 5 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   25,
+   25,
+   2,
+   3,
+   98,
+   132,
+   98,
+   3,
+   5,
+   383,
+   919,
+   919,
+   383,
+   5,
+   8,
+   1493,
+   6030,
+   11142,
+   6030,
+   1493,
+   8,
+   13,
+   5824
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 3,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 9,
+    "n_gt": 10
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 28,
+    "n_gt": 29
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 4, 5 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317222",
+  "S": "1, 2, 3, 4, 5, 7 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   25,
+   25,
+   2,
+   3,
+   98,
+   133,
+   98,
+   3,
+   5,
+   383,
+   929,
+   929,
+   383,
+   5,
+   8,
+   1493,
+   6134,
+   11378,
+   6134,
+   1493,
+   8,
+   13,
+   5824
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 3,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 9,
+    "n_gt": 10
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 28,
+    "n_gt": 29
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 4, 5, 7 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317160",
+  "S": "0, 1, 3, 4, 5, 7 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   9,
+   9,
+   5,
+   8,
+   21,
+   14,
+   21,
+   8,
+   13,
+   57,
+   29,
+   29,
+   57,
+   13,
+   21,
+   125,
+   73,
+   105,
+   73,
+   125,
+   21,
+   34,
+   289
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     -1,
+     8,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 18,
+    "n_gt": 20
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 66,
+    "n_gt": 69
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 4, 5, 7 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304355",
+  "S": "0, 1, 3, 4 or 5",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   9,
+   9,
+   5,
+   8,
+   21,
+   13,
+   21,
+   8,
+   13,
+   57,
+   27,
+   27,
+   57,
+   13,
+   21,
+   125,
+   60,
+   101,
+   60,
+   125,
+   21,
+   34,
+   289
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     -1,
+     8,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 18,
+    "n_gt": 20
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 66,
+    "n_gt": 69
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 4 or 5 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A316427",
+  "S": "0, 1, 3, 5, 6 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   9,
+   9,
+   5,
+   8,
+   21,
+   14,
+   21,
+   8,
+   13,
+   53,
+   32,
+   32,
+   53,
+   13,
+   21,
+   105,
+   75,
+   97,
+   75,
+   105,
+   21,
+   34,
+   237
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     0,
+     8,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 12,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 42,
+    "n_gt": 43
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 5, 6 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317429",
+  "S": "0, 1, 3, 5, 6, 7 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   9,
+   9,
+   5,
+   8,
+   21,
+   14,
+   21,
+   8,
+   13,
+   53,
+   32,
+   32,
+   53,
+   13,
+   21,
+   105,
+   75,
+   97,
+   75,
+   105,
+   21,
+   34,
+   237
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     0,
+     8,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 12,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 40,
+    "n_gt": 41
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 5, 6, 7 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A316239",
+  "S": "0, 1, 3, 4, 5 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   9,
+   9,
+   5,
+   8,
+   21,
+   14,
+   21,
+   8,
+   13,
+   57,
+   29,
+   29,
+   57,
+   13,
+   21,
+   125,
+   71,
+   105,
+   71,
+   125,
+   21,
+   34,
+   289
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     -1,
+     8,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 18,
+    "n_gt": 20
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 64,
+    "n_gt": 67
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 4, 5 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317043",
+  "S": "0, 1, 3, 4, 5, 6 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   9,
+   9,
+   5,
+   8,
+   21,
+   14,
+   21,
+   8,
+   13,
+   57,
+   33,
+   33,
+   57,
+   13,
+   21,
+   125,
+   90,
+   141,
+   90,
+   125,
+   21,
+   34,
+   289
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     -1,
+     8,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 17,
+    "n_gt": 19
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 52,
+    "n_gt": 55
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 4, 5, 6 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317697",
+  "S": "0, 1, 3, 4, 5, 6, 7 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   9,
+   9,
+   5,
+   8,
+   21,
+   14,
+   21,
+   8,
+   13,
+   57,
+   33,
+   33,
+   57,
+   13,
+   21,
+   125,
+   92,
+   141,
+   92,
+   125,
+   21,
+   34,
+   289
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     -1,
+     8,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 17,
+    "n_gt": 19
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 52,
+    "n_gt": 55
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 4, 5, 6, 7 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A303896",
+  "S": "1, 2, 3 or 4",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   23,
+   23,
+   2,
+   3,
+   86,
+   54,
+   86,
+   3,
+   5,
+   313,
+   271,
+   271,
+   313,
+   5,
+   8,
+   1145,
+   842,
+   1659,
+   842,
+   1145,
+   8,
+   13,
+   4184
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     1,
+     4,
+     4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 13,
+    "n_gt": 14
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 35,
+    "n_gt": 40
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 92,
+    "n_gt": 98
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3 or 4 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A303969",
+  "S": "0, 1, 3 or 5",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   9,
+   9,
+   5,
+   8,
+   21,
+   13,
+   21,
+   8,
+   13,
+   53,
+   26,
+   26,
+   53,
+   13,
+   21,
+   105,
+   54,
+   73,
+   54,
+   105,
+   21,
+   34,
+   237
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     0,
+     8,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 12,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     0,
+     2,
+     2,
+     1,
+     1,
+     -1,
+     0,
+     0,
+     0,
+     -1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 36,
+    "n_gt": 37
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 24,
+    "n_gt": 35
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3 or 5 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318091",
+  "S": "0, 2, 3 or 5",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   3,
+   2,
+   3,
+   1,
+   1,
+   5,
+   7,
+   7,
+   5,
+   1,
+   1,
+   10,
+   7,
+   47,
+   7,
+   10,
+   1,
+   1,
+   23
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 6,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ]
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 2, 3 or 5 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318068",
+  "S": "1, 2, 3 or 4",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   5,
+   1,
+   2,
+   18,
+   18,
+   2,
+   3,
+   67,
+   98,
+   67,
+   3,
+   5,
+   249,
+   649,
+   649,
+   249,
+   5,
+   8,
+   925,
+   4003,
+   7170,
+   4003,
+   925,
+   8,
+   13,
+   3437
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     3,
+     -1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 11,
+    "n_gt": 12
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 39,
+    "n_gt": null
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3 or 4 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318016",
+  "S": "0, 1, 2 or 3",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   8,
+   4,
+   8,
+   28,
+   28,
+   8,
+   16,
+   97,
+   118,
+   97,
+   16,
+   32,
+   338,
+   508,
+   508,
+   338,
+   32,
+   64,
+   1178,
+   2130,
+   3062,
+   2130,
+   1178,
+   64,
+   128,
+   4105
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     4,
+     -2,
+     1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 11,
+    "n_gt": 14
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 26,
+    "n_gt": 29
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 61,
+    "n_gt": 65
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2 or 3 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318075",
+  "S": "0, 1, 2 or 5",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   6,
+   4,
+   8,
+   10,
+   10,
+   8,
+   16,
+   20,
+   18,
+   20,
+   16,
+   32,
+   42,
+   41,
+   41,
+   42,
+   32,
+   64,
+   89,
+   81,
+   73,
+   81,
+   89,
+   64,
+   128,
+   190
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 6,
+    "n_gt": 10,
+    "coeffs": [
+     2,
+     1,
+     1,
+     -3,
+     -6,
+     6
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 18,
+    "n_gt": 21
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 29,
+    "n_gt": 33
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 56,
+    "n_gt": 61
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2 or 5 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318343",
+  "S": "0, 1, 2 or 6",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   6,
+   4,
+   8,
+   10,
+   10,
+   8,
+   16,
+   20,
+   20,
+   20,
+   16,
+   32,
+   42,
+   36,
+   36,
+   42,
+   32,
+   64,
+   89,
+   76,
+   67,
+   76,
+   89,
+   64,
+   128,
+   190
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     2,
+     -3,
+     -2,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 8,
+    "n_gt": 9
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 15,
+    "n_gt": 18
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 23,
+    "n_gt": 27
+   },
+   {
+    "kind": "column",
+    "k": 7,
+    "order": 36,
+    "n_gt": 41
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2 or 6 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318024",
+  "S": "0, 1, 2 or 4",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   6,
+   4,
+   8,
+   14,
+   14,
+   8,
+   16,
+   35,
+   45,
+   35,
+   16,
+   32,
+   95,
+   133,
+   133,
+   95,
+   32,
+   64,
+   257,
+   419,
+   569,
+   419,
+   257,
+   64,
+   128,
+   700
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 7,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     3,
+     -2,
+     -2,
+     0,
+     -1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 18,
+    "n_gt": 23
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 70,
+    "n_gt": 74
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2 or 4 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A320409",
+  "S": "0, 1, 2, 4 or 5",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   6,
+   4,
+   8,
+   14,
+   14,
+   8,
+   16,
+   35,
+   47,
+   35,
+   16,
+   32,
+   95,
+   156,
+   156,
+   95,
+   32,
+   64,
+   257,
+   548,
+   786,
+   548,
+   257,
+   64,
+   128,
+   700
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 7,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     3,
+     -2,
+     -2,
+     0,
+     -1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 23,
+    "n_gt": 25
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 83,
+    "n_gt": 85
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 4 or 5 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A320364",
+  "S": "2, 3, 4 or 6",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   2,
+   4,
+   2,
+   0,
+   0,
+   5,
+   13,
+   13,
+   5,
+   0,
+   0,
+   16,
+   60,
+   97,
+   60,
+   16,
+   0,
+   0,
+   45
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 18,
+    "n_gt": 20
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 56,
+    "n_gt": 58
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 2, 3, 4 or 6 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318552",
+  "S": "1, 2, 4 or 6",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   3,
+   1,
+   2,
+   6,
+   6,
+   2,
+   3,
+   10,
+   5,
+   10,
+   3,
+   5,
+   21,
+   21,
+   21,
+   21,
+   5,
+   8,
+   46,
+   44,
+   64,
+   44,
+   46,
+   8,
+   13,
+   102
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 8,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     4,
+     -2,
+     -2,
+     1,
+     -4,
+     4,
+     -1
+    ]
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 4 or 6 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A306129",
+  "S": "0, 1, 3, 4, 6 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   7,
+   7,
+   5,
+   8,
+   17,
+   9,
+   17,
+   8,
+   13,
+   35,
+   19,
+   19,
+   35,
+   13,
+   21,
+   61,
+   39,
+   70,
+   39,
+   61,
+   21,
+   34,
+   127
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 5,
+    "coeffs": [
+     2,
+     -1,
+     4,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 13,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 67,
+    "n_gt": 68
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 4, 6 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304019",
+  "S": "1, 2, 3 or 5",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   16,
+   16,
+   2,
+   3,
+   45,
+   38,
+   45,
+   3,
+   5,
+   120,
+   103,
+   103,
+   120,
+   5,
+   8,
+   333,
+   281,
+   370,
+   281,
+   333,
+   8,
+   13,
+   928
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     5,
+     -2,
+     -12,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 20,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     4,
+     3,
+     -13,
+     -20,
+     6,
+     -21,
+     23,
+     63,
+     36,
+     14,
+     -55,
+     -43,
+     -7,
+     26,
+     25,
+     -6,
+     4,
+     0,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 66,
+    "n_gt": 67
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3 or 5 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304479",
+  "S": "0, 1, 2, 4 or 6",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   4,
+   4,
+   8,
+   12,
+   12,
+   8,
+   16,
+   24,
+   19,
+   24,
+   16,
+   32,
+   64,
+   37,
+   37,
+   64,
+   32,
+   64,
+   184,
+   94,
+   110,
+   94,
+   184,
+   64,
+   128,
+   432
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     0,
+     8,
+     -8,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 12,
+    "n_gt": 13
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 65,
+    "n_gt": 67
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 4 or 6 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A303314",
+  "S": "0, 1, 4, 5 or 6",
+  "adjacency": "horizontally, diagonally or antidiagonally",
+  "unequal": false,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   3,
+   4,
+   5,
+   3,
+   4,
+   8,
+   8,
+   5,
+   12,
+   6,
+   16,
+   13,
+   7,
+   17,
+   11,
+   9,
+   32,
+   21,
+   13,
+   24,
+   36,
+   19,
+   14,
+   64,
+   34,
+   23
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 3,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     0,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 4,
+    "n_gt": 7,
+    "coeffs": [
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 7,
+    "n_gt": 10,
+    "coeffs": [
+     1,
+     1,
+     3,
+     2,
+     -1,
+     -2,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 9,
+    "n_gt": 12,
+    "coeffs": [
+     1,
+     0,
+     9,
+     2,
+     4,
+     -10,
+     -6,
+     0,
+     4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 8,
+    "n_gt": 11
+   },
+   {
+    "kind": "column",
+    "k": 7,
+    "order": 20,
+    "n_gt": 23
+   },
+   {
+    "kind": "row",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "row",
+    "k": 2,
+    "order": 3,
+    "n_gt": 5,
+    "coeffs": [
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "kind": "row",
+    "k": 3,
+    "order": 4,
+    "n_gt": 7,
+    "coeffs": [
+     1,
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "kind": "row",
+    "k": 4,
+    "order": 7,
+    "n_gt": 11,
+    "coeffs": [
+     1,
+     1,
+     5,
+     9,
+     -3,
+     -7,
+     -2
+    ]
+   },
+   {
+    "kind": "row",
+    "k": 5,
+    "order": 12,
+    "n_gt": 16
+   },
+   {
+    "kind": "row",
+    "k": 6,
+    "order": 23,
+    "n_gt": 28
+   },
+   {
+    "kind": "row",
+    "k": 7,
+    "order": 46,
+    "n_gt": 51
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element equal to 0, 1, 4, 5 or 6 horizontally, diagonally or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317902",
+  "S": "2, 3 or 6",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   2,
+   1,
+   2,
+   0,
+   0,
+   4,
+   3,
+   3,
+   4,
+   0,
+   0,
+   9,
+   2,
+   13,
+   2,
+   9,
+   0,
+   0,
+   22
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 6,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 10,
+    "n_gt": 13
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 30,
+    "n_gt": 34
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 61,
+    "n_gt": 69
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 2, 3 or 6 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317896",
+  "S": "2, 3 or 4",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
+   1,
+   0,
+   0,
+   2,
+   4,
+   2,
+   0,
+   0,
+   5,
+   13,
+   13,
+   5,
+   0,
+   0,
+   16,
+   59,
+   82,
+   59,
+   16,
+   0,
+   0,
+   45
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     1,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 16,
+    "n_gt": 18
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 54,
+    "n_gt": 56
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 2, 3 or 4 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318037",
+  "S": "0, 1, 3 or 4",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   5,
+   6,
+   6,
+   5,
+   8,
+   11,
+   9,
+   11,
+   8,
+   13,
+   22,
+   25,
+   25,
+   22,
+   13,
+   21,
+   46,
+   58,
+   69,
+   58,
+   46,
+   21,
+   34,
+   91
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 6,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     0,
+     4,
+     0,
+     1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 30,
+    "n_gt": 33
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3 or 4 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317815",
+  "S": "0, 2 or 3",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   3,
+   2,
+   3,
+   1,
+   1,
+   5,
+   4,
+   4,
+   5,
+   1,
+   1,
+   10,
+   5,
+   7,
+   5,
+   10,
+   1,
+   1,
+   23
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 6,
+    "n_gt": null,
+    "coeffs": [
+     2,
+     1,
+     1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 17,
+    "n_gt": 19
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 48,
+    "n_gt": 52
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 2 or 3 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317764",
+  "S": "0, 1 or 2",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   6,
+   4,
+   8,
+   10,
+   10,
+   8,
+   16,
+   20,
+   16,
+   20,
+   16,
+   32,
+   42,
+   28,
+   28,
+   42,
+   32,
+   64,
+   89,
+   52,
+   43,
+   52,
+   89,
+   64,
+   128,
+   190
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     1,
+     -1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 2,
+    "n_gt": 3,
+    "coeffs": [
+     3,
+     -2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     1,
+     -2,
+     -1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 4,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 7,
+    "n_gt": 10,
+    "coeffs": [
+     2,
+     1,
+     -2,
+     -1,
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 7,
+    "order": 7,
+    "n_gt": 11,
+    "coeffs": [
+     3,
+     -2,
+     0,
+     -1,
+     1,
+     -1,
+     1
+    ]
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1 or 2 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318082",
+  "S": "0, 1, 3 or 5",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   5,
+   4,
+   4,
+   5,
+   8,
+   7,
+   5,
+   7,
+   8,
+   13,
+   11,
+   11,
+   11,
+   11,
+   13,
+   21,
+   18,
+   18,
+   22,
+   18,
+   18,
+   21,
+   34,
+   30
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 6,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     0,
+     2,
+     0,
+     0,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 24,
+    "n_gt": null
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3 or 5 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A318045",
+  "S": "0, 2, 3 or 4",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   1,
+   1,
+   3,
+   8,
+   3,
+   1,
+   1,
+   6,
+   21,
+   21,
+   6,
+   1,
+   1,
+   17,
+   86,
+   140,
+   86,
+   17,
+   1,
+   1,
+   46
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 6,
+    "n_gt": 7,
+    "coeffs": [
+     3,
+     -1,
+     1,
+     1,
+     -2,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 21,
+    "n_gt": 23
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 72,
+    "n_gt": 74
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 2, 3 or 4 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A316620",
+  "S": "0, 2, 3, 5, 7 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   1,
+   1,
+   1,
+   4,
+   1,
+   1,
+   7,
+   7,
+   1,
+   1,
+   13,
+   13,
+   13,
+   1,
+   1,
+   26,
+   21,
+   21,
+   26,
+   1,
+   1,
+   49,
+   29,
+   26,
+   29,
+   49,
+   1,
+   1,
+   99
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 5,
+    "coeffs": [
+     1,
+     3,
+     0,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 18,
+    "n_gt": 19
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 70,
+    "n_gt": 71
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 2, 3, 5, 7 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304926",
+  "S": "0, 1, 2, 5 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   4,
+   4,
+   8,
+   5,
+   5,
+   8,
+   16,
+   9,
+   15,
+   9,
+   16,
+   32,
+   22,
+   31,
+   31,
+   22,
+   32,
+   64,
+   45,
+   73,
+   87,
+   73,
+   45,
+   64,
+   128,
+   101
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 6,
+    "coeffs": [
+     1,
+     3,
+     0,
+     -2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 7,
+    "n_gt": 9,
+    "coeffs": [
+     1,
+     2,
+     4,
+     2,
+     -2,
+     -7,
+     -6
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 13,
+    "n_gt": 18
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 34,
+    "n_gt": 41
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 96,
+    "n_gt": 103
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 5 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A306060",
+  "S": "0, 1, 2, 4, 6 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   4,
+   4,
+   8,
+   12,
+   12,
+   8,
+   16,
+   24,
+   27,
+   24,
+   16,
+   32,
+   64,
+   58,
+   58,
+   64,
+   32,
+   64,
+   184,
+   189,
+   164,
+   189,
+   184,
+   64,
+   128,
+   432
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     0,
+     8,
+     -8,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 13,
+    "n_gt": 14
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 65,
+    "n_gt": 67
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 4, 6 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A316815",
+  "S": "0, 1, 2, 3, 4, 5 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   8,
+   4,
+   8,
+   32,
+   32,
+   8,
+   16,
+   128,
+   227,
+   128,
+   16,
+   32,
+   512,
+   1603,
+   1603,
+   512,
+   32,
+   64,
+   2048,
+   11339,
+   19816,
+   11339,
+   2048,
+   64,
+   128,
+   8192
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     6,
+     10,
+     -7,
+     -64,
+     -51
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 17,
+    "n_gt": 18
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 62,
+    "n_gt": 63
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 3, 4, 5 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A305040",
+  "S": "0, 1, 2, 6 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   4,
+   4,
+   8,
+   3,
+   3,
+   8,
+   16,
+   5,
+   7,
+   5,
+   16,
+   32,
+   8,
+   7,
+   7,
+   8,
+   32,
+   64,
+   13,
+   13,
+   19,
+   13,
+   13,
+   64,
+   128,
+   21
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 2,
+    "n_gt": 4,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 3,
+    "n_gt": 6,
+    "coeffs": [
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 7,
+    "n_gt": 11,
+    "coeffs": [
+     1,
+     0,
+     5,
+     1,
+     0,
+     -4,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 7,
+    "n_gt": 11,
+    "coeffs": [
+     1,
+     0,
+     9,
+     2,
+     0,
+     -14,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 13,
+    "n_gt": 19
+   },
+   {
+    "kind": "column",
+    "k": 7,
+    "order": 46,
+    "n_gt": 51
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 6 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304156",
+  "S": "2, 3, 4 or 6",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   5,
+   5,
+   0,
+   0,
+   18,
+   4,
+   18,
+   0,
+   0,
+   61,
+   42,
+   42,
+   61,
+   0,
+   0,
+   209,
+   130,
+   346,
+   130,
+   209,
+   0,
+   0,
+   702
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     3,
+     1,
+     2,
+     -2,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 18,
+    "n_gt": 19
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 66,
+    "n_gt": 67
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 2, 3, 4 or 6 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A305182",
+  "S": "1, 2, 5, 6 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   3,
+   1,
+   2,
+   2,
+   2,
+   2,
+   3,
+   1,
+   8,
+   1,
+   3,
+   5,
+   8,
+   9,
+   9,
+   8,
+   5,
+   8,
+   5,
+   14,
+   10,
+   14,
+   5,
+   8,
+   13,
+   22
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 6,
+    "coeffs": [
+     0,
+     3,
+     2,
+     -2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 10,
+    "n_gt": 13,
+    "coeffs": [
+     0,
+     0,
+     4,
+     4,
+     0,
+     -1,
+     -8,
+     0,
+     -2,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 11,
+    "n_gt": 18
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 43,
+    "n_gt": 50
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 5, 6 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304010",
+  "S": "0, 2, 3 or 5",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   1,
+   1,
+   1,
+   4,
+   1,
+   1,
+   7,
+   7,
+   1,
+   1,
+   13,
+   13,
+   13,
+   1,
+   1,
+   26,
+   21,
+   21,
+   26,
+   1,
+   1,
+   49,
+   27,
+   26,
+   27,
+   49,
+   1,
+   1,
+   99
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 5,
+    "coeffs": [
+     1,
+     3,
+     0,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 16,
+    "n_gt": 17
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 67,
+    "n_gt": 70
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 2, 3 or 5 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A320371",
+  "S": "0, 1, 2, 3 or 4",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   8,
+   4,
+   8,
+   32,
+   32,
+   8,
+   16,
+   128,
+   228,
+   128,
+   16,
+   32,
+   512,
+   1612,
+   1612,
+   512,
+   32,
+   64,
+   2048,
+   11396,
+   19840,
+   11396,
+   2048,
+   64,
+   128,
+   8192
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 3,
+    "n_gt": null,
+    "coeffs": [
+     8,
+     -7,
+     3
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 9,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 25,
+    "n_gt": 26
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 70,
+    "n_gt": 73
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 3 or 4 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A320402",
+  "S": "0, 1, 2, 3 or 5",
+  "adjacency": "horizontally, vertically or antidiagonally",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   8,
+   4,
+   8,
+   28,
+   28,
+   8,
+   16,
+   97,
+   142,
+   97,
+   16,
+   32,
+   338,
+   732,
+   732,
+   338,
+   32,
+   64,
+   1178,
+   3694,
+   5956,
+   3694,
+   1178,
+   64,
+   128,
+   4105
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": null,
+    "coeffs": [
+     4,
+     -2,
+     1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 12,
+    "n_gt": 14
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 40,
+    "n_gt": 41
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 3 or 5 horizontally, vertically or antidiagonally adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304133",
+  "S": "0, 1, 3 or 6",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   7,
+   7,
+   5,
+   8,
+   17,
+   9,
+   17,
+   8,
+   13,
+   31,
+   19,
+   19,
+   31,
+   13,
+   21,
+   49,
+   33,
+   44,
+   33,
+   49,
+   21,
+   34,
+   103
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 5,
+    "coeffs": [
+     1,
+     0,
+     4,
+     -2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 3,
+    "n_gt": 7,
+    "coeffs": [
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 10,
+    "n_gt": 13,
+    "coeffs": [
+     1,
+     0,
+     3,
+     0,
+     1,
+     -1,
+     -5,
+     -2,
+     0,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 16,
+    "n_gt": 22
+   },
+   {
+    "kind": "column",
+    "k": 6,
+    "order": 45,
+    "n_gt": 48
+   },
+   {
+    "kind": "column",
+    "k": 7,
+    "order": 79,
+    "n_gt": 87
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3 or 6 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A304544",
+  "S": "0, 1, 3, 4 or 6",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   3,
+   5,
+   3,
+   5,
+   7,
+   7,
+   5,
+   8,
+   17,
+   9,
+   17,
+   8,
+   13,
+   35,
+   19,
+   19,
+   35,
+   13,
+   21,
+   61,
+   37,
+   70,
+   37,
+   61,
+   21,
+   34,
+   127
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 4,
+    "n_gt": 5,
+    "coeffs": [
+     2,
+     -1,
+     4,
+     -4
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 13,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 67,
+    "n_gt": 68
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 3, 4 or 6 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317611",
+  "S": "0, 1, 2, 4, 5, 6, 7 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   1,
+   2,
+   2,
+   4,
+   4,
+   4,
+   8,
+   14,
+   14,
+   8,
+   16,
+   28,
+   38,
+   28,
+   16,
+   32,
+   94,
+   109,
+   109,
+   94,
+   32,
+   64,
+   284,
+   419,
+   472,
+   419,
+   284,
+   64,
+   128,
+   752
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 1,
+    "n_gt": null,
+    "coeffs": [
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     2,
+     6,
+     -10,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 15,
+    "n_gt": 17,
+    "coeffs": [
+     2,
+     5,
+     13,
+     -22,
+     -72,
+     -88,
+     97,
+     314,
+     287,
+     -138,
+     -472,
+     -290,
+     41,
+     93,
+     -9
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 61,
+    "n_gt": 63
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 0, 1, 2, 4, 5, 6, 7 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A316648",
+  "S": "1, 2, 4, 5, 7 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   3,
+   1,
+   2,
+   11,
+   11,
+   2,
+   3,
+   10,
+   15,
+   10,
+   3,
+   5,
+   51,
+   33,
+   33,
+   51,
+   5,
+   8,
+   165,
+   117,
+   42,
+   117,
+   165,
+   8,
+   13,
+   306
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     1,
+     3,
+     8,
+     -4,
+     -16
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 17,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 69,
+    "n_gt": 70
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 4, 5, 7 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A305367",
+  "S": "1, 2, 3, 5 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   16,
+   16,
+   2,
+   3,
+   45,
+   39,
+   45,
+   3,
+   5,
+   120,
+   107,
+   107,
+   120,
+   5,
+   8,
+   333,
+   310,
+   398,
+   310,
+   333,
+   8,
+   13,
+   928
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     2,
+     5,
+     -2,
+     -12,
+     -8
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 18,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 66,
+    "n_gt": 68
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 5 or 8 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A305015",
+  "S": "1, 2, 4, 5 or 7",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   3,
+   1,
+   2,
+   11,
+   11,
+   2,
+   3,
+   10,
+   14,
+   10,
+   3,
+   5,
+   51,
+   31,
+   31,
+   51,
+   5,
+   8,
+   165,
+   99,
+   42,
+   99,
+   165,
+   8,
+   13,
+   306
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 5,
+    "n_gt": 6,
+    "coeffs": [
+     1,
+     3,
+     8,
+     -4,
+     -16
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 17,
+    "n_gt": 18
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 69,
+    "n_gt": 70
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 4, 5 or 7 king-move adjacent elements, with upper left element zero."
+ },
+ {
+  "table": "A317072",
+  "S": "1, 2, 3, 4, 5, 6 or 8",
+  "adjacency": "king-move",
+  "unequal": true,
+  "data_first30": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   2,
+   25,
+   25,
+   2,
+   3,
+   98,
+   153,
+   98,
+   3,
+   5,
+   383,
+   1161,
+   1161,
+   383,
+   5,
+   8,
+   1493,
+   8529,
+   16910,
+   8529,
+   1493,
+   8,
+   13,
+   5824
+  ],
+  "empirical": [
+   {
+    "kind": "column",
+    "k": 1,
+    "order": 2,
+    "n_gt": null,
+    "coeffs": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 2,
+    "order": 3,
+    "n_gt": null,
+    "coeffs": [
+     3,
+     3,
+     2
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 3,
+    "order": 8,
+    "n_gt": null,
+    "coeffs": [
+     6,
+     9,
+     8,
+     1,
+     -5,
+     -2,
+     -1,
+     -1
+    ]
+   },
+   {
+    "kind": "column",
+    "k": 4,
+    "order": 17,
+    "n_gt": null
+   },
+   {
+    "kind": "column",
+    "k": 5,
+    "order": 52,
+    "n_gt": null
+   }
+  ],
+  "name": "T(n,k)=Number of nXk 0..1 arrays with every element unequal to 1, 2, 3, 4, 5, 6 or 8 king-move adjacent elements, with upper left element zero."
+ }
+]

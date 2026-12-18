@@ -1,0 +1,417 @@
+A297823 king [1, 2, 3] equal terms 21 MATCH
+A297858 king [1, 2, 4] equal terms 21 MATCH
+A297889 king [0, 1, 2, 4] equal terms 21 MATCH
+A297907 king [0, 1, 3, 4] equal terms 21 MATCH
+A297915 king [0, 2, 3, 4] equal terms 21 MATCH
+A297923 king [1, 2, 3, 4] equal terms 21 MATCH
+A297943 king [0, 2, 3, 5] equal terms 21 MATCH
+A297951 king [1, 2, 3, 5] equal terms 21 MATCH
+A297959 king [1, 2, 4, 5] equal terms 21 MATCH
+A297978 king [2, 3, 4, 5] equal terms 21 MATCH
+A297993 king [1, 2, 3, 6] equal terms 21 MATCH
+A298055 king [1, 2, 4, 6] equal terms 21 MATCH
+A298093 king [1, 2, 4, 7] equal terms 21 MATCH
+A298154 king [0, 1, 3, 4, 5, 8] equal terms 21 MATCH
+A298195 king [0, 1, 2, 3, 5] equal terms 21 MATCH
+A298221 king [0, 1, 2, 4, 5] equal terms 21 MATCH
+A298230 king [0, 1, 3, 4, 5] equal terms 21 MATCH
+A298240 king [0, 2, 3, 4, 5] equal terms 21 MATCH
+A298280 king [1, 2, 3, 4, 5] equal terms 21 MATCH
+A298287 king [0, 1, 2, 3, 6] equal terms 21 MATCH
+A298294 king [0, 1, 2, 4, 6] equal terms 21 MATCH
+A298320 king [0, 1, 3, 4, 6] equal terms 21 MATCH
+A298328 king [0, 2, 3, 4, 6] equal terms 21 MATCH
+A298337 king [1, 2, 3, 4, 6] equal terms 21 MATCH
+A298382 king [0, 2, 3, 5, 6] equal terms 21 MATCH
+A298389 king [1, 2, 3, 5, 6] equal terms 21 MATCH
+A298396 king [1, 2, 4, 5, 6] equal terms 21 MATCH
+A298454 king [1, 3, 4, 5, 6] equal terms 21 MATCH
+A298461 king [2, 3, 4, 5, 6] equal terms 21 MATCH
+A298494 king [0, 1, 2, 4, 7] equal terms 21 MATCH
+A298501 king [0, 1, 3, 4, 7] equal terms 21 MATCH
+A298508 king [0, 2, 3, 4, 7] equal terms 21 MATCH
+A298547 king [1, 2, 3, 4, 7] equal terms 21 MATCH
+A298554 king [0, 2, 3, 5, 7] equal terms 21 MATCH
+A298560 king [1, 2, 3, 5, 7] equal terms 21 MATCH
+A298575 king [0, 2, 4, 5, 7] equal terms 21 MATCH
+A298582 king [1, 2, 4, 5, 7] equal terms 21 MATCH
+A298622 king [1, 3, 4, 5, 7] equal terms 21 MATCH
+A298629 king [2, 3, 4, 5, 7] equal terms 21 MATCH
+A298653 king [1, 2, 3, 6, 7] equal terms 21 MATCH
+A298660 king [1, 2, 4, 6, 7] equal terms 21 MATCH
+A298727 king [0, 2, 3, 5, 8] equal terms 21 MATCH
+A298770 king [1, 2, 3, 5, 8] equal terms 21 MATCH
+A298775 king [1, 2, 4, 5, 8] equal terms 21 MATCH
+A298834 king [1, 3, 4, 5, 8] equal terms 21 MATCH
+A298841 king [2, 3, 4, 5, 8] equal terms 21 MATCH
+A298846 king [1, 2, 3, 6, 8] equal terms 21 MATCH
+A298888 king [1, 2, 4, 6, 8] equal terms 21 MATCH
+A298924 king [1, 3, 5, 7, 8] equal terms 21 MATCH
+A298970 king [0, 1, 2, 3, 4, 5] equal terms 21 MATCH
+A299001 king [0, 1, 2, 3, 4, 6] equal terms 21 MATCH
+A299008 king [0, 1, 2, 3, 5, 6] equal terms 21 MATCH
+A299015 king [0, 1, 2, 4, 5, 6] equal terms 21 MATCH
+A299052 king [0, 1, 3, 4, 5, 6] equal terms 21 MATCH
+A299060 king [0, 2, 3, 4, 5, 6] equal terms 21 MATCH
+A299067 king [1, 2, 3, 4, 5, 6] equal terms 21 MATCH
+A299081 king [0, 1, 2, 3, 4, 7] equal terms 21 MATCH
+A299089 king [0, 1, 2, 3, 5, 7] equal terms 21 MATCH
+A299097 king [0, 1, 2, 4, 5, 7] equal terms 21 MATCH
+A299128 king [0, 1, 3, 4, 5, 7] equal terms 21 MATCH
+A299135 king [0, 2, 3, 4, 5, 7] equal terms 21 MATCH
+A299142 king [1, 2, 3, 4, 5, 7] equal terms 21 MATCH
+A299180 king [0, 1, 2, 3, 6, 7] equal terms 21 MATCH
+A299187 king [0, 1, 2, 4, 6, 7] equal terms 21 MATCH
+A299194 king [0, 1, 3, 4, 6, 7] equal terms 21 MATCH
+A299221 king [0, 2, 3, 4, 6, 7] equal terms 21 MATCH
+A299228 king [1, 2, 3, 4, 6, 7] equal terms 21 MATCH
+A299249 king [0, 2, 3, 5, 6, 7] equal terms 21 MATCH
+A299307 king [1, 2, 3, 5, 6, 7] equal terms 21 MATCH
+A299314 king [1, 2, 4, 5, 6, 7] equal terms 21 MATCH
+A299334 king [2, 3, 4, 5, 6, 7] equal terms 21 MATCH
+A299345 king [0, 1, 2, 3, 5, 8] equal terms 21 MATCH
+A299350 king [0, 1, 2, 4, 5, 8] equal terms 21 MATCH
+A299359 king [0, 1, 2, 3, 6, 8] equal terms 21 MATCH
+A299366 king [0, 2, 3, 4, 5, 8] equal terms 21 MATCH
+A299373 king [1, 2, 3, 4, 5, 8] equal terms 21 MATCH
+A299388 king [0, 1, 2, 4, 6, 8] equal terms 21 MATCH
+A299393 king [0, 1, 3, 4, 6, 8] equal terms 21 MATCH
+A299398 king [1, 2, 3, 4, 6, 8] equal terms 21 MATCH
+A299451 king [0, 1, 3, 5, 6, 8] equal terms 21 MATCH
+A299458 king [0, 2, 3, 5, 6, 8] equal terms 21 MATCH
+A299465 king [1, 2, 3, 5, 6, 8] equal terms 21 MATCH
+A299514 king [1, 2, 4, 5, 6, 8] equal terms 21 MATCH
+A299521 king [0, 3, 4, 5, 6, 8] equal terms 21 MATCH
+A299528 king [1, 3, 4, 5, 6, 8] equal terms 21 MATCH
+A299554 king [2, 3, 4, 5, 6, 8] equal terms 21 MATCH
+A299561 king [0, 2, 3, 5, 7, 8] equal terms 21 MATCH
+A299567 king [1, 2, 3, 5, 7, 8] equal terms 21 MATCH
+A299574 king [1, 2, 4, 5, 7, 8] equal terms 21 MATCH
+A299581 king [0, 3, 4, 5, 7, 8] equal terms 21 MATCH
+A299588 king [1, 3, 4, 5, 7, 8] equal terms 21 MATCH
+A299595 hva [0, 1, 4] unequal terms 21 MATCH
+A299602 king [2, 3, 4, 5, 7, 8] equal terms 21 MATCH
+A299607 king [1, 2, 3, 6, 7, 8] equal terms 21 MATCH
+A299612 king [1, 2, 4, 6, 7, 8] equal terms 21 MATCH
+A299654 king [0, 1, 2, 3, 4, 5, 6] equal terms 21 MATCH
+A299661 king [0, 1, 2, 3, 4, 5, 7] equal terms 21 MATCH
+A299668 king [0, 1, 2, 3, 4, 6, 7] equal terms 21 MATCH
+A299675 king [0, 1, 2, 3, 5, 6, 7] equal terms 21 MATCH
+A299682 king [0, 1, 2, 4, 5, 6, 7] equal terms 21 MATCH
+A299689 king [0, 1, 3, 4, 5, 6, 7] equal terms 21 MATCH
+A299721 king [0, 2, 3, 4, 5, 6, 7] equal terms 21 MATCH
+A299728 king [1, 2, 3, 4, 5, 6, 7] equal terms 21 MATCH
+A299740 king [0, 1, 2, 3, 4, 5, 8] equal terms 21 MATCH
+A299746 king [0, 1, 2, 3, 4, 6, 8] equal terms 21 MATCH
+A299753 king [0, 1, 2, 3, 5, 6, 8] equal terms 21 MATCH
+A299806 king [0, 1, 2, 4, 5, 6, 8] equal terms 21 MATCH
+A299814 king [0, 1, 3, 4, 5, 6, 8] equal terms 21 MATCH
+A299821 king [0, 2, 3, 4, 5, 6, 8] equal terms 21 MATCH
+A299839 king [1, 2, 3, 4, 5, 6, 8] equal terms 21 MATCH
+A299844 king [0, 1, 2, 3, 4, 7, 8] equal terms 21 MATCH
+A299852 king [0, 1, 2, 3, 5, 7, 8] equal terms 21 MATCH
+A299879 king [0, 1, 2, 4, 5, 7, 8] equal terms 21 MATCH
+A299886 king [0, 1, 3, 4, 5, 7, 8] equal terms 21 MATCH
+A299893 king [0, 2, 3, 4, 5, 7, 8] equal terms 21 MATCH
+A299937 king [1, 2, 3, 4, 5, 7, 8] equal terms 21 MATCH
+A299942 king [0, 1, 2, 3, 6, 7, 8] equal terms 21 MATCH
+A299948 king [0, 1, 2, 4, 6, 7, 8] equal terms 21 MATCH
+A300030 king [0, 1, 3, 4, 6, 7, 8] equal terms 21 MATCH
+A300035 king [0, 2, 3, 4, 6, 7, 8] equal terms 21 MATCH
+A300040 king [1, 2, 3, 4, 6, 7, 8] equal terms 21 MATCH
+A300089 king [0, 1, 3, 5, 6, 7, 8] equal terms 21 MATCH
+A300096 king [0, 2, 3, 5, 6, 7, 8] equal terms 21 MATCH
+A300108 king [1, 2, 3, 5, 6, 7, 8] equal terms 21 MATCH
+A300115 king [1, 2, 4, 5, 6, 7, 8] equal terms 21 MATCH
+A300146 king [1, 3, 4, 5, 6, 7, 8] equal terms 21 MATCH
+A300175 king [2, 3, 4, 5, 6, 7, 8] equal terms 21 MATCH
+A300208 king [0, 1, 2, 3, 4, 5, 6, 8] equal terms 21 MATCH
+A300215 king [0, 1, 2, 3, 4, 5, 7, 8] equal terms 21 MATCH
+A300259 king [0, 1, 2, 3, 4, 6, 7, 8] equal terms 21 MATCH
+A300267 king [0, 1, 2, 3, 5, 6, 7, 8] equal terms 21 MATCH
+A300314 king [0, 1, 2, 4, 5, 6, 7, 8] equal terms 21 MATCH
+A300321 king [0, 1, 3, 4, 5, 6, 7, 8] equal terms 21 MATCH
+A300342 king [0, 2, 3, 4, 5, 6, 7, 8] equal terms 21 MATCH
+A300372 hva [2, 3] equal terms 21 MATCH
+A300380 hva [0, 2, 3] equal terms 21 MATCH
+A300427 hva [1, 2, 3] equal terms 21 MATCH
+A300435 hva [1, 2, 4] equal terms 21 MATCH
+A300465 hva [2, 3, 4] equal terms 21 MATCH
+A300472 hva [0, 1, 2, 3] equal terms 21 MATCH
+A300498 hva [0, 1, 2, 4] equal terms 21 MATCH
+A300506 hva [0, 1, 3, 4] equal terms 21 MATCH
+A300539 hva [0, 2, 3, 4] equal terms 21 MATCH
+A300546 hva [1, 2, 3, 4] equal terms 21 MATCH
+A300605 hva [0, 2, 3, 5] equal terms 21 MATCH
+A300612 hva [1, 2, 3, 5] equal terms 21 MATCH
+A300646 hva [2, 3, 4, 5] equal terms 21 MATCH
+A300682 hva [0, 2, 3, 6] equal terms 21 MATCH
+A300689 hva [1, 2, 3, 6] equal terms 21 MATCH
+A300769 hva [1, 2, 4, 6] equal terms 21 MATCH
+A300776 hva [2, 3, 4, 6] equal terms 21 MATCH
+A300804 hva [0, 1, 2, 3, 4] equal terms 21 MATCH
+A300811 hva [0, 1, 2, 3, 5] equal terms 21 MATCH
+A300881 hva [0, 1, 2, 4, 5] equal terms 21 MATCH
+A300888 hva [0, 1, 3, 4, 5] equal terms 21 MATCH
+A300923 hva [0, 2, 3, 4, 5] equal terms 21 MATCH
+A300930 hva [1, 2, 3, 4, 5] equal terms 21 MATCH
+A300937 hva [0, 1, 2, 4, 6] equal terms 21 MATCH
+A300944 hva [0, 1, 3, 4, 6] equal terms 21 MATCH
+A300966 hva [0, 2, 3, 4, 6] equal terms 21 MATCH
+A300973 hva [1, 2, 3, 4, 6] equal terms 21 MATCH
+A301323 hva [0, 1, 2, 5, 6] equal terms 21 MATCH
+A301330 hva [0, 2, 3, 5, 6] equal terms 21 MATCH
+A301354 hva [1, 2, 3, 5, 6] equal terms 21 MATCH
+A301400 hva [2, 3, 4, 5, 6] equal terms 21 MATCH
+A301407 hva [0, 1, 2, 3, 4, 5] equal terms 21 MATCH
+A301443 hva [0, 1, 2, 3, 4, 6] equal terms 21 MATCH
+A301450 hva [0, 1, 2, 3, 5, 6] equal terms 21 MATCH
+A301491 hva [0, 1, 2, 4, 5, 6] equal terms 21 MATCH
+A301498 hva [0, 1, 3, 4, 5, 6] equal terms 21 MATCH
+A301531 hva [0, 2, 3, 4, 5, 6] equal terms 21 MATCH
+A301541 hv [0, 1, 3] equal terms 21 MATCH
+A301608 hv [0, 2, 3] equal terms 21 MATCH
+A301615 hv [1, 2, 3] equal terms 21 MATCH
+A301662 hv [0, 1, 4] equal terms 21 MATCH
+A301669 hv [1, 2, 4] equal terms 21 MATCH
+A301784 hv [0, 1, 2, 3] equal terms 21 MATCH
+A301790 ha [0, 1] equal terms 21 MATCH
+A301823 ha [1, 2] equal terms 21 MATCH
+A301841 ha [0, 1, 2] equal terms 21 MATCH
+A301884 ha [0, 1, 3] equal terms 21 MATCH
+A301906 ha [0, 2, 3] equal terms 21 MATCH
+A301951 ha [1, 2, 3] equal terms 21 MATCH
+A301964 ha [0, 1, 4] equal terms 21 MATCH
+A301999 ha [1, 2, 4] equal terms 21 MATCH
+A302010 ha [0, 1, 2, 3] equal terms 21 MATCH
+A302069 ha [0, 1, 2, 4] equal terms 21 MATCH
+A302081 ha [0, 1, 3, 4] equal terms 21 MATCH
+A302150 ha [0, 2, 3, 4] equal terms 21 MATCH
+A302163 hda [0, 1, 3] equal terms 21 MATCH
+A302212 hda [0, 2, 3] equal terms 21 MATCH
+A302224 hda [1, 2, 3] equal terms 21 MATCH
+A302265 hda [0, 1, 2, 3] equal terms 21 MATCH
+A302278 hda [1, 2, 4] equal terms 21 MATCH
+A302309 hda [0, 1, 3, 4] equal terms 21 MATCH
+A302322 hda [0, 1, 2, 4] equal terms 21 MATCH
+A302367 hda [0, 2, 3, 4] equal terms 21 MATCH
+A302381 hda [1, 2, 3, 4] equal terms 21 MATCH
+A302415 hda [0, 1, 2, 5] equal terms 21 MATCH
+A302427 hda [0, 1, 3, 5] equal terms 21 MATCH
+A302460 hda [0, 2, 3, 5] equal terms 21 MATCH
+A302472 hda [1, 2, 3, 5] equal terms 21 MATCH
+A302515 hda [0, 1, 4, 5] equal terms 21 MATCH
+A302528 hda [1, 2, 4, 5] equal terms 21 MATCH
+A302623 hda [0, 1, 2, 6] equal terms 21 MATCH
+A302635 hda [0, 1, 3, 6] equal terms 21 MATCH
+A302670 hda [1, 2, 3, 6] equal terms 21 MATCH
+A302680 hda [0, 1, 4, 6] equal terms 21 MATCH
+A302728 hda [1, 2, 4, 6] equal terms 21 MATCH
+A302736 hda [0, 1, 2, 3, 4] equal single column k = 3 terms 10 MATCH
+A302741 hda [0, 1, 2, 3, 4] equal terms 21 MATCH
+A302808 hda [0, 1, 2, 3, 5] equal terms 21 MATCH
+A302820 hda [0, 1, 2, 4, 5] equal terms 21 MATCH
+A302877 hda [0, 1, 3, 4, 5] equal terms 21 MATCH
+A302889 hda [0, 2, 3, 4, 5] equal terms 21 MATCH
+A302953 hda [1, 2, 3, 4, 5] equal terms 21 MATCH
+A302965 hda [0, 1, 2, 3, 6] equal terms 21 MATCH
+A303016 hda [0, 1, 2, 4, 6] equal terms 21 MATCH
+A303040 hda [0, 1, 3, 4, 6] equal terms 21 MATCH
+A303084 hda [0, 2, 3, 4, 6] equal terms 21 MATCH
+A303102 hda [1, 2, 3, 4, 6] equal terms 21 MATCH
+A303182 hda [0, 1, 2, 5, 6] equal terms 21 MATCH
+A303197 hda [0, 1, 3, 5, 6] equal terms 21 MATCH
+A303242 hda [0, 2, 3, 5, 6] equal terms 21 MATCH
+A303254 hda [1, 2, 3, 5, 6] equal terms 21 MATCH
+A303314 hda [0, 1, 4, 5, 6] equal terms 21 MATCH
+A303325 hda [0, 2, 4, 5, 6] equal terms 21 MATCH
+A303410 hda [1, 2, 4, 5, 6] equal terms 21 MATCH
+A303416 hda [0, 1, 2, 3, 4, 5] equal single column k = 3 terms 10 MATCH
+A303421 hda [0, 1, 2, 3, 4, 5] equal terms 21 MATCH
+A303456 hda [0, 1, 2, 3, 4, 6] equal terms 21 MATCH
+A303469 hda [0, 1, 2, 3, 5, 6] equal terms 21 MATCH
+A303513 hda [0, 1, 2, 4, 5, 6] equal terms 21 MATCH
+A303525 hda [0, 1, 3, 4, 5, 6] equal terms 21 MATCH
+A303624 hda [0, 2, 3, 4, 5, 6] equal terms 21 MATCH
+A303682 king [0, 1, 3] unequal terms 21 MATCH
+A303690 king [2, 3, 4] unequal terms 21 MATCH
+A303719 king [0, 1, 5] unequal terms 21 MATCH
+A303727 king [0, 1, 2, 3] unequal terms 21 MATCH
+A303800 king [0, 1, 2, 4] unequal terms 21 MATCH
+A303808 king [0, 1, 3, 4] unequal terms 21 MATCH
+A303896 king [1, 2, 3, 4] unequal terms 21 MATCH
+A303961 king [0, 1, 2, 5] unequal terms 21 MATCH
+A303969 king [0, 1, 3, 5] unequal terms 21 MATCH
+A304010 king [0, 2, 3, 5] unequal terms 21 MATCH
+A304019 king [1, 2, 3, 5] unequal terms 21 MATCH
+A304058 king [1, 2, 4, 5] unequal terms 21 MATCH
+A304065 king [2, 3, 4, 5] unequal terms 21 MATCH
+A304133 king [0, 1, 3, 6] unequal terms 21 MATCH
+A304141 king [0, 2, 3, 6] unequal terms 21 MATCH
+A304149 king [1, 2, 3, 6] unequal terms 21 MATCH
+A304156 king [2, 3, 4, 6] unequal terms 21 MATCH
+A304221 king [0, 1, 3, 8] unequal terms 21 MATCH
+A304230 king [0, 1, 2, 7] unequal terms 21 MATCH
+A304270 king [0, 1, 5, 8] unequal terms 21 MATCH
+A304302 king [1, 2, 5, 8] unequal terms 21 MATCH
+A304310 king [0, 1, 2, 3, 5] unequal terms 21 MATCH
+A304347 king [0, 1, 2, 4, 5] unequal terms 21 MATCH
+A304355 king [0, 1, 3, 4, 5] unequal terms 21 MATCH
+A304427 king [1, 2, 3, 4, 5] unequal terms 21 MATCH
+A304472 king [0, 1, 2, 3, 6] unequal terms 21 MATCH
+A304479 king [0, 1, 2, 4, 6] unequal terms 21 MATCH
+A304544 king [0, 1, 3, 4, 6] unequal terms 21 MATCH
+A304597 king [1, 2, 3, 4, 6] unequal terms 21 MATCH
+A304604 king [0, 1, 2, 5, 6] unequal terms 21 MATCH
+A304669 king [0, 1, 3, 5, 6] unequal terms 21 MATCH
+A304676 king [0, 2, 3, 5, 6] unequal terms 21 MATCH
+A304697 king [1, 2, 3, 5, 6] unequal terms 21 MATCH
+A304704 king [1, 2, 4, 5, 6] unequal terms 21 MATCH
+A304767 king [2, 3, 4, 5, 6] unequal terms 21 MATCH
+A304775 king [0, 1, 2, 3, 7] unequal terms 21 MATCH
+A304848 king [0, 1, 2, 4, 7] unequal terms 21 MATCH
+A304855 king [0, 1, 3, 4, 7] unequal terms 21 MATCH
+A304901 king [1, 2, 3, 4, 7] unequal terms 21 MATCH
+A304926 king [0, 1, 2, 5, 7] unequal terms 21 MATCH
+A304931 king [0, 1, 3, 5, 7] unequal terms 21 MATCH
+A304952 king [0, 2, 3, 5, 7] unequal terms 21 MATCH
+A304959 king [1, 2, 3, 5, 7] unequal terms 21 MATCH
+A305015 king [1, 2, 4, 5, 7] unequal terms 21 MATCH
+A305022 king [2, 3, 4, 5, 7] unequal terms 21 MATCH
+A305040 king [0, 1, 2, 6, 7] unequal terms 21 MATCH
+A305047 king [0, 2, 3, 6, 7] unequal terms 21 MATCH
+A305089 king [1, 2, 3, 6, 7] unequal terms 21 MATCH
+A305097 king [1, 2, 4, 6, 7] unequal terms 21 MATCH
+A305175 king [2, 3, 4, 6, 7] unequal terms 21 MATCH
+A305182 king [1, 2, 5, 6, 7] unequal terms 21 MATCH
+A305230 king [0, 1, 2, 3, 8] unequal terms 21 MATCH
+A305245 king [0, 1, 2, 4, 8] unequal terms 21 MATCH
+A305252 king [0, 1, 3, 4, 8] unequal terms 21 MATCH
+A305288 king [1, 2, 3, 4, 8] unequal terms 21 MATCH
+A305340 king [0, 1, 2, 5, 8] unequal terms 21 MATCH
+A305347 king [0, 1, 3, 5, 8] unequal terms 21 MATCH
+A305360 king [0, 2, 3, 5, 8] unequal terms 21 MATCH
+A305367 king [1, 2, 3, 5, 8] unequal terms 21 MATCH
+A305452 king [1, 2, 4, 5, 8] unequal terms 21 MATCH
+A305457 king [2, 3, 4, 5, 8] unequal terms 21 MATCH
+A305482 king [0, 1, 3, 6, 8] unequal terms 21 MATCH
+A305489 king [1, 2, 3, 6, 8] unequal terms 21 MATCH
+A305509 king [2, 3, 4, 6, 8] unequal terms 21 MATCH
+A305516 king [1, 2, 5, 6, 8] unequal terms 21 MATCH
+A305523 king [0, 1, 2, 3, 4, 5] unequal terms 21 MATCH
+A305530 king [0, 1, 2, 3, 4, 6] unequal terms 21 MATCH
+A305586 king [0, 1, 2, 7, 8] unequal terms 21 MATCH
+A305593 king [0, 1, 2, 3, 5, 6] unequal terms 21 MATCH
+A305642 king [0, 1, 2, 4, 5, 6] unequal terms 21 MATCH
+A305649 king [0, 1, 3, 4, 5, 6] unequal terms 21 MATCH
+A305692 king [1, 2, 3, 4, 5, 6] unequal terms 21 MATCH
+A305769 king [0, 1, 2, 3, 4, 7] unequal terms 21 MATCH
+A305776 king [0, 1, 2, 3, 5, 7] unequal terms 21 MATCH
+A305911 king [0, 1, 2, 4, 5, 7] unequal terms 21 MATCH
+A305918 king [0, 1, 3, 4, 5, 7] unequal terms 21 MATCH
+A305961 king [1, 2, 3, 4, 5, 7] unequal terms 21 MATCH
+A306053 king [0, 1, 2, 3, 6, 7] unequal terms 21 MATCH
+A306060 king [0, 1, 2, 4, 6, 7] unequal terms 21 MATCH
+A306129 king [0, 1, 3, 4, 6, 7] unequal terms 21 MATCH
+A306143 king [1, 2, 3, 4, 6, 7] unequal terms 21 MATCH
+A306166 king [0, 1, 2, 5, 6, 7] unequal terms 21 MATCH
+A306172 king [0, 1, 3, 5, 6, 7] unequal terms 21 MATCH
+A316123 king [0, 2, 3, 5, 6, 7] unequal terms 21 MATCH
+A316130 king [1, 2, 3, 5, 6, 7] unequal terms 21 MATCH
+A316176 king [1, 2, 4, 5, 6, 7] unequal terms 21 MATCH
+A316183 king [0, 1, 2, 3, 4, 8] unequal terms 21 MATCH
+A316209 king [0, 1, 2, 3, 5, 8] unequal terms 21 MATCH
+A316218 king [0, 1, 2, 4, 5, 8] unequal terms 21 MATCH
+A316239 king [0, 1, 3, 4, 5, 8] unequal terms 21 MATCH
+A316282 king [1, 2, 3, 4, 5, 8] unequal terms 21 MATCH
+A316289 king [0, 1, 2, 3, 6, 8] unequal terms 21 MATCH
+A316304 king [0, 1, 2, 4, 6, 8] unequal terms 21 MATCH
+A316311 king [0, 1, 3, 4, 6, 8] unequal terms 21 MATCH
+A316383 king [1, 2, 3, 4, 6, 8] unequal terms 21 MATCH
+A316420 king [0, 1, 2, 5, 6, 8] unequal terms 21 MATCH
+A316427 king [0, 1, 3, 5, 6, 8] unequal terms 21 MATCH
+A316448 king [1, 2, 3, 5, 6, 8] unequal terms 21 MATCH
+A316455 king [1, 2, 4, 5, 6, 8] unequal terms 21 MATCH
+A316511 king [2, 3, 4, 5, 6, 8] unequal terms 21 MATCH
+A316518 king [0, 1, 2, 3, 7, 8] unequal terms 21 MATCH
+A316545 king [0, 1, 2, 4, 7, 8] unequal terms 21 MATCH
+A316552 king [0, 1, 3, 4, 7, 8] unequal terms 21 MATCH
+A316583 king [1, 2, 3, 4, 7, 8] unequal terms 21 MATCH
+A316615 king [0, 1, 3, 5, 7, 8] unequal terms 21 MATCH
+A316620 king [0, 2, 3, 5, 7, 8] unequal terms 21 MATCH
+A316641 king [1, 2, 3, 5, 7, 8] unequal terms 21 MATCH
+A316648 king [1, 2, 4, 5, 7, 8] unequal terms 21 MATCH
+A316686 king [2, 3, 4, 5, 7, 8] unequal terms 21 MATCH
+A316693 king [0, 1, 2, 6, 7, 8] unequal terms 21 MATCH
+A316733 king [0, 2, 3, 6, 7, 8] unequal terms 21 MATCH
+A316740 king [1, 2, 3, 6, 7, 8] unequal terms 21 MATCH
+A316757 king [1, 2, 4, 6, 7, 8] unequal terms 21 MATCH
+A316763 king [2, 3, 4, 6, 7, 8] unequal terms 21 MATCH
+A316808 king [0, 1, 2, 3, 4, 5, 6] unequal terms 21 MATCH
+A316815 king [0, 1, 2, 3, 4, 5, 7] unequal terms 21 MATCH
+A316822 king [0, 1, 2, 3, 4, 6, 7] unequal terms 21 MATCH
+A316876 king [0, 1, 2, 3, 5, 6, 7] unequal terms 21 MATCH
+A316883 king [0, 1, 2, 4, 5, 6, 7] unequal terms 21 MATCH
+A316925 king [0, 1, 3, 4, 5, 6, 7] unequal terms 21 MATCH
+A316953 king [1, 2, 3, 4, 5, 6, 7] unequal terms 21 MATCH
+A316960 king [0, 1, 2, 3, 4, 5, 8] unequal terms 21 MATCH
+A317004 king [0, 1, 2, 3, 4, 6, 8] unequal terms 21 MATCH
+A317011 king [0, 1, 2, 3, 5, 6, 8] unequal terms 21 MATCH
+A317036 king [0, 1, 2, 4, 5, 6, 8] unequal terms 21 MATCH
+A317043 king [0, 1, 3, 4, 5, 6, 8] unequal terms 21 MATCH
+A317072 king [1, 2, 3, 4, 5, 6, 8] unequal terms 21 MATCH
+A317118 king [0, 1, 2, 3, 4, 7, 8] unequal terms 21 MATCH
+A317125 king [0, 1, 2, 3, 5, 7, 8] unequal terms 21 MATCH
+A317153 king [0, 1, 2, 4, 5, 7, 8] unequal terms 21 MATCH
+A317160 king [0, 1, 3, 4, 5, 7, 8] unequal terms 21 MATCH
+A317222 king [1, 2, 3, 4, 5, 7, 8] unequal terms 21 MATCH
+A317230 king [0, 1, 2, 3, 6, 7, 8] unequal terms 21 MATCH
+A317238 king [0, 1, 2, 4, 6, 7, 8] unequal terms 21 MATCH
+A317266 king [0, 1, 3, 4, 6, 7, 8] unequal terms 21 MATCH
+A317376 king [1, 2, 3, 4, 6, 7, 8] unequal terms 21 MATCH
+A317383 king [0, 1, 2, 5, 6, 7, 8] unequal terms 21 MATCH
+A317429 king [0, 1, 3, 5, 6, 7, 8] unequal terms 21 MATCH
+A317436 king [1, 2, 3, 5, 6, 7, 8] unequal terms 21 MATCH
+A317458 king [1, 2, 4, 5, 6, 7, 8] unequal terms 21 MATCH
+A317465 king [2, 3, 4, 5, 6, 7, 8] unequal terms 21 MATCH
+A317517 king [0, 1, 2, 3, 4, 5, 6, 7] unequal terms 21 MATCH
+A317525 king [0, 1, 2, 3, 4, 5, 6, 8] unequal terms 21 MATCH
+A317565 king [0, 1, 2, 3, 4, 5, 7, 8] unequal terms 21 MATCH
+A317572 king [0, 1, 2, 3, 4, 6, 7, 8] unequal terms 21 MATCH
+A317604 king [0, 1, 2, 3, 5, 6, 7, 8] unequal terms 21 MATCH
+A317611 king [0, 1, 2, 4, 5, 6, 7, 8] unequal terms 21 MATCH
+A317697 king [0, 1, 3, 4, 5, 6, 7, 8] unequal terms 21 MATCH
+A317733 king [1, 2, 3, 4, 5, 6, 7, 8] unequal terms 21 MATCH
+A317741 hva [2, 3] unequal terms 21 MATCH
+A317764 hva [0, 1, 2] unequal terms 21 MATCH
+A317773 hva [0, 1, 3] unequal terms 21 MATCH
+A317815 hva [0, 2, 3] unequal terms 21 MATCH
+A317823 hva [1, 2, 3] unequal terms 21 MATCH
+A317863 hva [1, 2, 4] unequal terms 21 MATCH
+A317871 hva [2, 3, 5] unequal terms 21 MATCH
+A317896 hva [2, 3, 4] unequal terms 21 MATCH
+A317902 hva [2, 3, 6] unequal terms 21 MATCH
+A318016 hva [0, 1, 2, 3] unequal terms 21 MATCH
+A318024 hva [0, 1, 2, 4] unequal terms 21 MATCH
+A318037 hva [0, 1, 3, 4] unequal terms 21 MATCH
+A318045 hva [0, 2, 3, 4] unequal terms 21 MATCH
+A318068 hva [1, 2, 3, 4] unequal terms 21 MATCH
+A318075 hva [0, 1, 2, 5] unequal terms 21 MATCH
+A318082 hva [0, 1, 3, 5] unequal terms 21 MATCH
+A318091 hva [0, 2, 3, 5] unequal terms 21 MATCH
+A318098 hva [1, 2, 3, 5] unequal terms 21 MATCH
+A318214 hva [1, 2, 4, 5] unequal terms 21 MATCH
+A318222 hva [2, 3, 4, 5] unequal terms 21 MATCH
+A318343 hva [0, 1, 2, 6] unequal terms 21 MATCH
+A318350 hva [0, 1, 3, 6] unequal terms 21 MATCH
+A318423 hva [0, 2, 3, 6] unequal terms 21 MATCH
+A318430 hva [1, 2, 3, 6] unequal terms 21 MATCH
+A318545 hva [0, 1, 4, 6] unequal terms 21 MATCH
+A318552 hva [1, 2, 4, 6] unequal terms 21 MATCH
+A320364 hva [2, 3, 4, 6] unequal terms 21 MATCH
+A320371 hva [0, 1, 2, 3, 4] unequal terms 21 MATCH
+A320402 hva [0, 1, 2, 3, 5] unequal terms 21 MATCH
+A320409 hva [0, 1, 2, 4, 5] unequal terms 21 MATCH
+A326105 hva [0, 1, 2, 3, 6] equal terms 21 MATCH
+A326165 hva [0, 1, 3, 4, 5] unequal terms 21 MATCH
+tables 416 match 21 terms 414 match one column 2 differ 0 no data 0
